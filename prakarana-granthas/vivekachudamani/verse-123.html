@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 123 — Ādi Śaṅkarācārya: “माया मायाकार्यं सर्वं महदादिदेहपर्यन्तम् ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 123 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 123</span>
+</div>
+<h1>Verse 123</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Āryā (mātrā-vṛtta)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">माया मायाकार्यं सर्वं महदादिदेहपर्यन्तम् ।<br>असदिदमनात्मतत्त्वं विद्धि त्वं मरुमरीचिकाकल्पम् ॥</div>
+  <div class="verse-iast">māyā māyākāryaṃ sarvaṃ mahadādidehaparyantam /<br>asad idam anātmatattvaṃ viddhi tvaṃ marumarīcikākalpam //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">माया मायाकार्यम् सर्वम् महदादिदेहपर्यन्तम् ।<br>असत् इदम् अनात्मतत्त्वम् विद्धि त्वम् मरुमरीचिकाकल्पम् ॥</div><div class="vig-iast">māyā māyākāryam sarvam mahadādidehaparyantam /<br>asat idam anātmatattvam viddhi tvam marumarīcikākalpam //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">त्वम् माया महदादिदेहपर्यन्तम् सर्वम् मायाकार्यम् इदम् अनात्मतत्त्वम् असत् मरुमरीचिकाकल्पम् विद्धि ॥</div><div class="vig-iast">tvam māyā mahadādidehaparyantam sarvam māyākāryam idam anātmatattvam asat marumarīcikākalpam viddhi ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>From Mahat down to the gross body everything is the effect of Māyā. These and Māyā itself know thou to be the non-Self, and therefore unreal like the mirage in a desert.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>महत्तत्त्वापासून स्थूल देहापर्यंत सर्व मायेचे कार्य आहे. हे आणि माया स्वतःही अनात्मतत्त्व व असत्, वाळवंटातील मृगजळासारखे आहे, असे तू जाण.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माया</span>
+    <span class="word-iast">māyā</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: माया</div>
+  <p class="word-meaning lang-en">Māyā, the projecting/veiling power</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माया</p>
+  <div class="word-usage">
+    <div class="deva">माया विश्वं जनयति ।</div>
+    <div class="usage-iast">māyā viśvaṃ janayati.</div>
+    <div class="usage-meaning lang-en">Māyā generates the universe.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माया विश्व उत्पन्न करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मायाकार्य</span>
+    <span class="word-iast">māyākārya</span>
+  </div>
+  <div><span class="word-grammar">compound noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: मायाकार्यम्</div>
+  <p class="word-meaning lang-en">the effect of Māyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मायेचे कार्य</p>
+  <div class="word-usage">
+    <div class="deva">सर्वं मायाकार्यम् ।</div>
+    <div class="usage-iast">sarvaṃ māyākāryam.</div>
+    <div class="usage-meaning lang-en">Everything is Māyā&#x27;s effect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व मायेचे कार्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">pronoun/adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: सर्वम्</div>
+  <p class="word-meaning lang-en">everything, all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+  <div class="word-usage">
+    <div class="deva">सर्वं असत् इदम् ।</div>
+    <div class="usage-iast">sarvaṃ asat idam.</div>
+    <div class="usage-meaning lang-en">All this is unreal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सर्व असत् आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महदादिदेहपर्यन्त</span>
+    <span class="word-iast">mahadādidehaparyanta</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: महदादिदेहपर्यन्तम्</div>
+  <p class="word-meaning lang-en">from Mahat down to the body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महत्तत्त्वापासून देहापर्यंतचे</p>
+  <div class="word-usage">
+    <div class="deva">महदादिदेहपर्यन्तं मायाकार्यम् ।</div>
+    <div class="usage-iast">mahadādidehaparyantaṃ māyākāryam.</div>
+    <div class="usage-meaning lang-en">From Mahat to the body is Māyā&#x27;s effect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महत्तत्त्वापासून देहापर्यंतचे मायेचे कार्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असत्</span>
+    <span class="word-iast">asat</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: असत्</div>
+  <p class="word-meaning lang-en">unreal, non-existent</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असत्; अवास्तव</p>
+  <div class="word-usage">
+    <div class="deva">मृगजलं असत् ।</div>
+    <div class="usage-iast">mṛgajalaṃ asat.</div>
+    <div class="usage-meaning lang-en">Mirage-water is unreal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मृगजळ असत् आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">pronoun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: इदम्</div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">इदं अनात्मतत्त्वम् ।</div>
+    <div class="usage-iast">idaṃ anātmatattvam.</div>
+    <div class="usage-meaning lang-en">This is non-Self in nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे अनात्मतत्त्व आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनात्मतत्त्व</span>
+    <span class="word-iast">anātmatattva</span>
+  </div>
+  <div><span class="word-grammar">compound noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: अनात्मतत्त्वम्</div>
+  <p class="word-meaning lang-en">non-Self in essence/nature</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनात्मतत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">इदं अनात्मतत्त्वं विद्धि ।</div>
+    <div class="usage-iast">idaṃ anātmatattvaṃ viddhi.</div>
+    <div class="usage-meaning lang-en">Know this as non-Self in essence.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे अनात्मतत्त्व आहे असे जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्</span>
+    <span class="word-iast">vid</span>
+  </div>
+  <div><span class="word-grammar">verb · 2nd person singular imperative</span></div>
+  <div class="word-form">In this verse: विद्धि</div>
+  <p class="word-meaning lang-en">know! understand!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाण</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं विद्धि ।</div>
+    <div class="usage-iast">satyaṃ viddhi.</div>
+    <div class="usage-meaning lang-en">Know the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्वम्</span>
+    <span class="word-iast">tvam</span>
+  </div>
+  <div><span class="word-grammar">pronoun · 2nd person nominative singular</span></div>
+  <div class="word-form">In this verse: त्वम्</div>
+  <p class="word-meaning lang-en">you, thou</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू</p>
+  <div class="word-usage">
+    <div class="deva">त्वं आत्मा असि ।</div>
+    <div class="usage-iast">tvaṃ ātmā asi.</div>
+    <div class="usage-meaning lang-en">You are the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू आत्मा आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मरुमरीचिकाकल्प</span>
+    <span class="word-iast">marumarīcikākalpa</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: मरुमरीचिकाकल्पम्</div>
+  <p class="word-meaning lang-en">like a mirage in a desert</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाळवंटातील मृगजळासारखे</p>
+  <div class="word-usage">
+    <div class="deva">विश्वं मरुमरीचिकाकल्पम् ।</div>
+    <div class="usage-iast">viśvaṃ marumarīcikākalpam.</div>
+    <div class="usage-meaning lang-en">The universe is like a desert mirage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विश्व वाळवंटातील मृगजळासारखे आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Not only the effects but māyā herself is placed on the non-Self side: cause and effect alike are mirage — vividly appearing, yet asat when examined, like water in a desert.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>केवळ कार्येच नव्हे, तर माया स्वतःही अनात्म्याच्या बाजूला ठेवली आहे: कारण व कार्य दोन्ही मृगजळासारखे — स्पष्ट भासणारे, पण तपासल्यावर असत्, वाळवंटातील पाण्यासारखे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>अन्तिमकार्यप्रभृति आदिमपरिणाम्युपादानपर्यन्तं सर्वमनात्मेत्युक्तम् । तद्वैपरीत्येन आदिमपरिणाम्युपादानादन्तिमकार्यपर्यन्तं सर्वं तथेति दार्ढ्यार्थं वदन् तस्य मिथ्यात्वमपि कथयति । मायेति ।</p><p>माया मूलप्रकृतिः, महत् महत्तत्त्वं &#x27;तदैक्षत&#x27; इति श्रुतिसिद्धमीक्षणं तदादि यस्य देहपर्यन्तस्य मायाकार्यस्य तन्महदादि । अहंकार ईश्वरसङ्कल्पः &#x27;सोऽकामयत&#x27; इति श्रुतिसिद्धः । ततः पञ्च सूक्ष्मभूतानि, ततः पञ्चीकृतानि स्थूलभूतानि, ततो ब्रह्माण्डं, तत्र चतुर्दशभुवनानि तदन्तर्वर्तिस्थूलदेहादयः एतत्सर्वं देहपर्यन्तं मायाकार्यं त्वमिदं मायां मायाकार्यं च अनात्मतत्त्वमात्मव्यतिरिक्तपदार्थं कोऽसावनात्मेति प्रश्नोत्तरविषयमसत् सद्रूपात्मभिन्नम् । अत एव पूर्वोक्तशुद्धाद्वयब्रह्मविबोधनाश्यत्वादिहेतुना मरुमरीचिकाकल्पं मृगतृष्णिकासदृशं दृष्टनष्टस्वरूपत्वेन मिथ्याभूतं विद्धि जानीहि । घर्मकाले मरुभूमौ मिहिरमरीचयः पतिता महावारिप्रवाहबुद्धिं जनयन्ति । वस्तुतस्तु विशेषदर्शने तत्र जलं किञ्चिदपि नास्ति । तथा ब्रह्मज्ञानात्प्राक् माया तत्कार्यं च भासते । तत्साक्षात्कारे च प्रबोधे स्वप्नवत्सर्वं सहमूलं विनश्यतीति दृष्टनष्टस्वरूपत्वं तेषां, ततो मरुमरीचिकावन्मिथ्यात्वम् । मरुषु मरीचिका मरुमरीचिकाः । उक्तार्थमिदं पदम् ॥१२५॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>From final effect to primal transforming material cause all is not-Self — so was said. In reverse of that, from primal transforming material cause to final effect all is so, saying for firmness, he states its falsity too, beginning &#x27;māyā&#x27;.</p><p>&#x27;Māyā&#x27; is root-prakṛti; &#x27;great&#x27;, great principle, seeing established by śruti &#x27;That saw&#x27;, that is beginning of which effect of māyā ending with body, that is beginning with great. Egoity is Īśvara&#x27;s resolve, established by śruti &#x27;He desired&#x27;. Then five subtle elements, then quintuplicated gross elements, then cosmos, there fourteen worlds, gross bodies and the rest within it — all this effect of māyā ending with body, you, this māyā and effect of māyā, &#x27;not-Self reality&#x27;, thing distinct from Self, object of answer to question &#x27;Who is this not-Self?&#x27;, &#x27;non-existent&#x27;, different from existent-form Self. Hence by reason stated before, destructibility by awakening to pure non-dual Brahman and the rest, &#x27;like mirage in desert&#x27;, similar to deer-thirst, false through seen-destroyed nature, &#x27;know&#x27;. In hot season sun-rays fallen in desert land produce notion of great water-flow; in reality, however, on special seeing there is no water at all there. So before Brahman-knowledge māyā and its effect appear; at its direct realisation, however, on awakening, like dream all perishes with root — thus their seen-destroyed nature, therefore falsity like mirage in desert. Mirages in deserts are desert-mirages. This word has meaning stated.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अन्तिमकार्यप्रभृती आदिमपरिणाम्युपादानपर्यन्त सर्व अनात्मा आहे असे उक्त आहे. तद्वैपरीत्याने आदिमपरिणाम्युपादानापासून अन्तिमकार्यपर्यन्त सर्व तसे आहे, दार्ढ्यार्थ सांगत त्याचे मिथ्यात्वही &#x27;माया&#x27; इत्यादीने कथन करतात.</p><p>&#x27;माया&#x27; मूलप्रकृती; &#x27;महत्&#x27; महत्तत्त्व, &#x27;तदैक्षत&#x27; या श्रुतिसिद्ध ईक्षण, ते आदि ज्याचे देहपर्यन्त मायाकार्याचे ते महदादि आहे. अहंकार ईश्वरसंकल्प, &#x27;सोऽकामयत&#x27; या श्रुतिसिद्ध. नंतर पंच सूक्ष्मभुते, नंतर पंचीकृत स्थूलभुते, नंतर ब्रह्माण्ड, तेथे चतुर्दशभुवने, तदन्तर्वर्ती स्थूलदेहादी — हे सर्व देहपर्यन्त मायाकार्य, तू हे माया व मायाकार्य &#x27;अनात्मतत्त्वम्&#x27; आत्मव्यतिरिक्त पदार्थ, &#x27;कोऽसावनात्मा&#x27; या प्रश्नोत्तरविषय, &#x27;असत्&#x27; सद्रूपात्मभिन्न, जाण. म्हणूनच पूर्वोक्त शुद्धाद्वयब्रह्मविबोधनाश्यत्वादी हेतूने &#x27;मरुमरीचिकाकल्पम्&#x27; मृगतृष्णिकासदृश, दृष्टनष्टस्वरूपत्वाने मिथ्याभूत, &#x27;विद्धि&#x27; जाण. घर्मकाळात मरुभूमीत मिहिरमरीची पडून महावारिप्रवाहबुद्धी उत्पन्न करतात; वस्तुतः मात्र विशेषदर्शनात तेथे जल काहीही नाही. तसे ब्रह्मज्ञानापूर्वी माया व तत्कार्य भासते; तत्साक्षात्कारात मात्र प्रबोधात स्वप्नवत् सर्व सहमूल विनष्ट होते, असे त्यांचे दृष्टनष्टस्वरूपत्व, म्हणून मरुमरीचिकावत् मिथ्यात्व आहे. मरूंत मरीचिका मरुमरीचिका आहेत. या पदाचा अर्थ उक्त आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Mahat = cosmic intelligence, first evolute of prakṛti/māyā. Vyākhyā recovery: OCR दादूर्याथं read दार्ढ्यार्थं; OCR घर्मकाके read घर्मकाले.</div>
+
+<div class="pagenav"><a href="verse-122.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 122</div></a><a class="next" href="verse-124.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 124</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

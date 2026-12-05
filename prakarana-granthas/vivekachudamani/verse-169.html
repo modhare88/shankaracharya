@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 169 — Ādi Śaṅkarācārya: “न ह्यस्त्यविद्या मनसोऽतिरिक्ता” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 169 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 169</span>
+</div>
+<h1>Verse 169</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">श्रीगुरुः</span> &middot; the Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; the disciple</div><div class="metre">Chandas &middot; <span class="deva">Mixed Upajāti/Vaṃśastha (pāda counts 11, 11, 11, 12)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">न ह्यस्त्यविद्या मनसोऽतिरिक्ता<br>मनो ह्यविद्या भवबन्धहेतुः ।<br>तस्मिन्विनष्टे सकलं विनष्टं<br>विजृम्भितेऽस्मिन्सकलं विजृम्भते ॥</div>
+  <div class="verse-iast">na hy asty avidyā manaso&#x27;tiriktā<br>mano hy avidyā bhavabandhahetuḥ |<br>tasmin vinaṣṭe sakalaṃ vinaṣṭaṃ<br>vijṛmbhite&#x27;smin sakalaṃ vijṛmbhate ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">न हि अस्ति अविद्या मनसः अतिरिक्ता ।<br>मनः हि अविद्या भवबन्धहेतुः ।<br>तस्मिन् विनष्टे सकलम् विनष्टम् ।<br>विजृम्भिते अस्मिन् सकलम् विजृम्भते ॥</div><div class="vig-iast">na hi asti avidyā manasaḥ atiriktā |<br>manaḥ hi avidyā bhavabandhahetuḥ |<br>tasmin vinaṣṭe sakalam vinaṣṭam |<br>vijṛmbhite asmin sakalam vijṛmbhate ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">मनसः अतिरिक्ता अविद्या न हि अस्ति । मनः हि अविद्या भवबन्धहेतुः (अस्ति) । तस्मिन् विनष्टे सकलम् विनष्टम् (भवति) । अस्मिन् विजृम्भिते सकलम् विजृम्भते ॥</div><div class="vig-iast">manasaḥ atiriktā avidyā na hi asti | manaḥ hi avidyā bhavabandhahetuḥ (asti) | tasmin vinaṣṭe sakalam vinaṣṭam (bhavati) | asmin vijṛmbhite sakalam vijṛmbhate ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>There is no ignorance (Avidyā) outside the mind. The mind alone is Avidyā, the cause of the bondage of transmigration. When that is destroyed, all else is destroyed, and when it is manifested, everything else is manifested.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मनाबाहेर अविद्या नाहीच; मनच अविद्या आहे, भवबंधनाचा हेतू आहे. ते विनष्ट झाले की सर्व विनष्ट होते आणि ते प्रकट झाले की सर्व प्रकट होते.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable negative particle</span></div>
+  <div class="word-form">In this verse: न</div>
+  <p class="word-meaning lang-en">not, no</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही; न</p>
+  <div class="word-usage">
+    <div class="deva">न अस्ति अविद्या मनसः बहिः ।</div>
+    <div class="usage-iast">na asti avidyā manasaḥ bahiḥ.</div>
+    <div class="usage-meaning lang-en">There is no ignorance outside the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनाबाहेर अविद्या नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable emphatic particle</span></div>
+  <div class="word-form">In this verse: हि</div>
+  <p class="word-meaning lang-en">indeed, for</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च; खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">मनः हि अविद्या ।</div>
+    <div class="usage-iast">manaḥ hi avidyā.</div>
+    <div class="usage-meaning lang-en">The mind indeed is ignorance.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनच अविद्या आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्</span>
+    <span class="word-iast">as</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present</span></div>
+  <div class="word-form">In this verse: अस्ति</div>
+  <p class="word-meaning lang-en">is, exists</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहे</p>
+  <div class="word-usage">
+    <div class="deva">अविद्या न अस्ति ज्ञाने ।</div>
+    <div class="usage-iast">avidyā na asti jñāne.</div>
+    <div class="usage-meaning lang-en">Ignorance does not exist in knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानात अविद्या नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अविद्या</span>
+    <span class="word-iast">avidyā</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: अविद्या</div>
+  <p class="word-meaning lang-en">ignorance, Avidyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविद्या</p>
+  <div class="word-usage">
+    <div class="deva">अविद्या बन्धस्य हेतुः ।</div>
+    <div class="usage-iast">avidyā bandhasya hetuḥ.</div>
+    <div class="usage-meaning lang-en">Ignorance is the cause of bondage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविद्या बंधाचा हेतू आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनस्</span>
+    <span class="word-iast">manas</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · ablative singular</span></div>
+  <div class="word-form">In this verse: मनसः</div>
+  <p class="word-meaning lang-en">than/from the mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनापेक्षा; मनाबाहेर</p>
+  <div class="word-usage">
+    <div class="deva">मनसः अतिरिक्ता अविद्या न अस्ति ।</div>
+    <div class="usage-iast">manasaḥ atiriktā avidyā na asti.</div>
+    <div class="usage-meaning lang-en">There is no ignorance apart from the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनाबाहेर अविद्या नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अतिरिक्ता</span>
+    <span class="word-iast">atiriktā</span>
+  </div>
+  <div><span class="word-grammar">adjective · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: अतिरिक्ता</div>
+  <p class="word-meaning lang-en">apart, outside, additional</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाहेरची; वेगळी</p>
+  <div class="word-usage">
+    <div class="deva">अतिरिक्ता अविद्या न अस्ति ।</div>
+    <div class="usage-iast">atiriktā avidyā na asti.</div>
+    <div class="usage-meaning lang-en">There is no separate ignorance.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेगळी अविद्या नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनस्</span>
+    <span class="word-iast">manas</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: मनः</div>
+  <p class="word-meaning lang-en">the mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+  <div class="word-usage">
+    <div class="deva">मनः अविद्या एव ।</div>
+    <div class="usage-iast">manaḥ avidyā eva.</div>
+    <div class="usage-meaning lang-en">The mind alone is ignorance.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनच अविद्या आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवबन्धहेतु</span>
+    <span class="word-iast">bhavabandhahetu</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: भवबन्धहेतुः</div>
+  <p class="word-meaning lang-en">the cause of the bondage of transmigration</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भवबंधनाचा हेतू</p>
+  <div class="word-usage">
+    <div class="deva">मनः भवबन्धहेतुः ।</div>
+    <div class="usage-iast">manaḥ bhavabandhahetuḥ.</div>
+    <div class="usage-meaning lang-en">The mind is the cause of saṃsāra&#x27;s bondage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन भवबंधनाचा हेतू आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · neuter · locative singular</span></div>
+  <div class="word-form">In this verse: तस्मिन्</div>
+  <p class="word-meaning lang-en">when that (mind)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते (मन) असता</p>
+  <div class="word-usage">
+    <div class="deva">तस्मिन् विनष्टे सकलं विनष्टम् ।</div>
+    <div class="usage-iast">tasmin vinaṣṭe sakalaṃ vinaṣṭam.</div>
+    <div class="usage-meaning lang-en">When that is destroyed, all is destroyed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते विनष्ट झाले की सर्व विनष्ट होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विनष्ट</span>
+    <span class="word-iast">vinaṣṭa</span>
+  </div>
+  <div><span class="word-grammar">past passive participle · neuter · locative singular (locative absolute)</span></div>
+  <div class="word-form">In this verse: विनष्टे</div>
+  <p class="word-meaning lang-en">when destroyed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विनष्ट झाले असता</p>
+  <div class="word-usage">
+    <div class="deva">विनष्टे मनसि बन्धः न अस्ति ।</div>
+    <div class="usage-iast">vinaṣṭe manasi bandhaḥ na asti.</div>
+    <div class="usage-meaning lang-en">When the mind is destroyed, there is no bondage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन विनष्ट झाले की बंध नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकल</span>
+    <span class="word-iast">sakala</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: सकलम्</div>
+  <p class="word-meaning lang-en">all, everything</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व; सगळे</p>
+  <div class="word-usage">
+    <div class="deva">सकलं मनसा कल्पितम् ।</div>
+    <div class="usage-iast">sakalaṃ manasā kalpitam.</div>
+    <div class="usage-meaning lang-en">All is imagined by the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व मनाने कल्पिलेले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विनष्ट</span>
+    <span class="word-iast">vinaṣṭa</span>
+  </div>
+  <div><span class="word-grammar">past passive participle · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: विनष्टम्</div>
+  <p class="word-meaning lang-en">destroyed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विनष्ट झालेले</p>
+  <div class="word-usage">
+    <div class="deva">सकलं विनष्टं भवति ।</div>
+    <div class="usage-iast">sakalaṃ vinaṣṭaṃ bhavati.</div>
+    <div class="usage-meaning lang-en">All becomes destroyed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व विनष्ट होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विजृम्भित</span>
+    <span class="word-iast">vijṛmbhita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle · neuter · locative singular (locative absolute)</span></div>
+  <div class="word-form">In this verse: विजृम्भिते</div>
+  <p class="word-meaning lang-en">when manifested/expanded</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकट झाले असता</p>
+  <div class="word-usage">
+    <div class="deva">विजृम्भिते मनसि जगत् भाति ।</div>
+    <div class="usage-iast">vijṛmbhite manasi jagat bhāti.</div>
+    <div class="usage-meaning lang-en">When the mind manifests, the world appears.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन प्रकट झाले की जग भासते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">pronoun · neuter · locative singular</span></div>
+  <div class="word-form">In this verse: अस्मिन्</div>
+  <p class="word-meaning lang-en">when this (mind)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे (मन) असता</p>
+  <div class="word-usage">
+    <div class="deva">अस्मिन् विजृम्भिते सकलं विजृम्भते ।</div>
+    <div class="usage-iast">asmin vijṛmbhite sakalaṃ vijṛmbhate.</div>
+    <div class="usage-meaning lang-en">When this manifests, all manifests.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे प्रकट झाले की सर्व प्रकट होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विजृम्भ्</span>
+    <span class="word-iast">vijṛmbh</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present (ātmanepada)</span></div>
+  <div class="word-form">In this verse: विजृम्भते</div>
+  <p class="word-meaning lang-en">manifests, is manifested</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकट होते</p>
+  <div class="word-usage">
+    <div class="deva">सकलं विजृम्भते मनसा ।</div>
+    <div class="usage-iast">sakalaṃ vijṛmbhate manasā.</div>
+    <div class="usage-meaning lang-en">All manifests through the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व मनामुळे प्रकट होते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Avidyā is not a cosmic substance elsewhere; it is this mind in its projecting mode. Hence the whole universe rises and falls with one thing — destroy the mind&#x27;s projection and all is destroyed with it, let it manifest and everything manifests.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अविद्या ही इतरत्र असलेले वैश्विक द्रव्य नाही; ती प्रक्षेपण करणारे हेच मन आहे. म्हणून संपूर्ण विश्व एकाच गोष्टीबरोबर उदय-अस्त पावते — मनाचे प्रक्षेपण नष्ट केले की सर्व नष्ट होते, ते प्रकट झाले की सर्व प्रकट होते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>अन्वयव्यतिरेकाभ्यां तस्य बन्धकत्वमाह । न ह्यस्तीति ।</p><p>सुषुप्तौ कारणाविद्यासद्भावेऽपि बन्धस्याभावात् तत्कार्यमनस एव बन्धकत्वं तदा तस्य लीनत्वात् बन्धाभाव इत्यभिप्रेत्य मनसोऽतिरिक्ता अविद्या नास्ति इत्युक्तम् । हि निश्चितम् । हि यतः भवबन्धहेतुः अविद्या तत्कार्यत्वात् मन एव । मनःसत्त्वे देहादावभिमानरूपबन्धात् तदभावे तदभावात् मनोभवबन्धयोः अन्वयव्यतिरेकौ । तदेवोपपादयति तस्मिन् विनष्टे मनसि विशेषेण निर्वासनं नष्टे सकलं विनष्टम् । स्पष्टं हि सुषुप्तौ जगदेव नास्तीति । अस्मिन् विजृम्भिते वर्धमाने सकलं विजृम्भते स्वयमपि वृद्धिमाप्नोतीत्यर्थः ।</p></div><div class="lang-en"><div class="trans-label">English</div><p>By positive and negative concomitance he states its binding nature, beginning &#x27;for there is not&#x27;.</p><p>Intending that, since in deep sleep, though causal ignorance exists, there is no bondage, binding belongs to the mind alone, its effect, and then, through its being dissolved, there is absence of bondage, it is said: &#x27;There is no ignorance apart from the mind.&#x27; &#x27;Hi&#x27; means certain. &#x27;Hi&#x27; because ignorance, the cause of the bondage of existence, is the mind alone, because it is its effect. When the mind exists there is bondage in the form of identification with body and the rest, and in its absence absence of that; thus there are positive and negative concomitances of mind and bondage of existence. He establishes that very point: &#x27;when that is destroyed&#x27;, when the mind is destroyed in a special way, without impressions, &#x27;all is destroyed&#x27;. For it is clear that in deep sleep the world itself does not exist. &#x27;When this expands&#x27;, grows, &#x27;all expands&#x27;, itself too attains growth — this is the sense.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अन्वयव्यतिरेकांनी त्याचे बंधकत्व सांगतात, &#x27;न ह्यस्ति&#x27; इत्यादीने.</p><p>सुषुप्तीत कारणाविद्या असली तरी बंधाचा अभाव असल्यामुळे, त्याचे कार्य मनच बंधक आहे व तेव्हा ते लीन असल्यामुळे बंधाभाव आहे, असे अभिप्रेत करून &#x27;मनसोऽतिरिक्ता अविद्या नास्ति&#x27; असे म्हटले आहे. &#x27;हि&#x27; म्हणजे निश्चित. &#x27;हि&#x27; कारण भवबंधाचा हेतू अविद्या, त्याचे कार्य असल्यामुळे मनच आहे. मन असताना देहादींत अभिमानरूप बंध व त्याच्या अभावात त्याचा अभाव असल्यामुळे मन व भवबंध यांचे अन्वयव्यतिरेक आहेत. तेच उपपादन करतात: &#x27;तस्मिन् विनष्टे&#x27;, मन विशेषपणे निर्वासन नष्ट झाले असताना, &#x27;सकलं विनष्टम्&#x27;. कारण स्पष्ट आहे की सुषुप्तीत जगच नाही. &#x27;अस्मिन् विजृम्भिते&#x27;, वर्धमान असताना, &#x27;सकलं विजृम्भते&#x27;, स्वतःही वृद्धी पावते, असा अर्थ आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">hy asty = hi asti; manaso&#x27;tiriktā = manasaḥ atiriktā. Locative absolutes tasmin vinaṣṭe / asmin vijṛmbhite. Vyākhyā recovery: OCR छीनत्वात् read लीनत्वात्; सकं read सकलम्.</div>
+
+<div class="pagenav"><a href="verse-168.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 168</div></a><a class="next" href="verse-170.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 170</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

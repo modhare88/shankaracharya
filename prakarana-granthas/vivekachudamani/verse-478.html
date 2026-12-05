@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 478 — Ādi Śaṅkarācārya: “वेदान्तसिद्धान्तनिरुक्तिर् एषा” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 478 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 478</span>
+</div>
+<h1>Verse 478</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Upajāti (11 × 4)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">वेदान्तसिद्धान्तनिरुक्तिर् एषा<br>ब्रह्मैव जीवः सकलं जगच् च ।<br>अखण्डरूपस्थितिर् एव मोक्षो<br>ब्रह्माद्वितीये श्रुतयः प्रमाणम् ॥</div>
+  <div class="verse-iast">vedāntasiddhāntaniruktir eṣā<br>brahmaiva jīvaḥ sakalaṃ jagac ca /<br>akhaṇḍarūpasthitir eva mokṣo<br>brahmādvitīye śrutayaḥ pramāṇam //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">वेदान्तसिद्धान्तनिरुक्तिः एषा ।<br>ब्रह्म एव जीवः सकलम् जगत् च ।<br>अखण्डरूपस्थितिः एव मोक्षः ।<br>ब्रह्माद्वितीये श्रुतयः प्रमाणम् ॥</div><div class="vig-iast">vedāntasiddhāntaniruktiḥ eṣā /<br>brahma eva jīvaḥ sakalam jagat ca /<br>akhaṇḍarūpasthitiḥ eva mokṣaḥ /<br>brahmādvitīye śrutayaḥ pramāṇam //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">एषा वेदान्तसिद्धान्तनिरुक्तिः । जीवः सकलं जगत् च ब्रह्म एव । अखण्डरूपस्थितिः एव मोक्षः । ब्रह्माद्वितीये श्रुतयः प्रमाणम् ॥</div><div class="vig-iast">eṣā vedāntasiddhāntaniruktiḥ | jīvaḥ sakalaṃ jagat ca brahma eva | akhaṇḍarūpasthitiḥ eva mokṣaḥ | brahmādvitīye śrutayaḥ pramāṇam ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The verdict of all discussions on Vedānta is that the Jīva and the whole universe are nothing but Brahman, and that liberation means abiding in Brahman, the indivisible Entity. The Śrutis themselves are authority for the statement that Brahman is One without a second.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वेदान्तसिद्धान्ताची ही निरुक्ती आहे: जीव व संपूर्ण जग ब्रह्मच आहे, अखंडरूपस्थितीच मोक्ष आहे, आणि ब्रह्म अद्वितीय आहे याविषयी श्रुती प्रमाण आहेत.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेदान्तसिद्धान्तनिरुक्ति</span>
+    <span class="word-iast">vedāntasiddhāntanirukti</span>
+  </div>
+  <div><span class="word-grammar">compound noun · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: वेदान्तसिद्धान्तनिरुक्तिः</div>
+  <p class="word-meaning lang-en">the verdict/statement of the Vedāntic conclusion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदान्तसिद्धान्ताची निरुक्ती; निर्णय</p>
+  <div class="word-usage">
+    <div class="deva">एषा वेदान्तसिद्धान्तनिरुक्तिः.</div>
+    <div class="usage-iast">eṣā vedāntasiddhāntaniruktiḥ.</div>
+    <div class="usage-meaning lang-en">This is the verdict of Vedānta&#x27;s conclusion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही वेदान्तसिद्धान्ताची निरुक्ती आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतद्</span>
+    <span class="word-iast">etad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: एषा</div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही</p>
+  <div class="word-usage">
+    <div class="deva">एषा निरुक्तिः सत्या.</div>
+    <div class="usage-iast">eṣā niruktiḥ satyā.</div>
+    <div class="usage-meaning lang-en">This verdict is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही निरुक्ती सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मन्</span>
+    <span class="word-iast">brahman</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: ब्रह्म</div>
+  <p class="word-meaning lang-en">Brahman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म</p>
+  <div class="word-usage">
+    <div class="deva">जीवो ब्रह्म एव.</div>
+    <div class="usage-iast">jīvo brahma eva.</div>
+    <div class="usage-meaning lang-en">The jīva is Brahman alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जीव ब्रह्मच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable emphatic particle</span></div>
+  <div class="word-form">In this verse: एव</div>
+  <p class="word-meaning lang-en">alone, nothing but, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च; केवळ</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मैव जीवः.</div>
+    <div class="usage-iast">brahmaiva jīvaḥ.</div>
+    <div class="usage-meaning lang-en">The jīva is nothing but Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जीव ब्रह्मच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जीव</span>
+    <span class="word-iast">jīva</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: जीवः</div>
+  <p class="word-meaning lang-en">the individual soul</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जीव</p>
+  <div class="word-usage">
+    <div class="deva">जीवो ब्रह्म एव अस्ति.</div>
+    <div class="usage-iast">jīvo brahma eva asti.</div>
+    <div class="usage-meaning lang-en">The jīva is Brahman alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जीव ब्रह्मच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकल</span>
+    <span class="word-iast">sakala</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: सकलम्</div>
+  <p class="word-meaning lang-en">whole, entire</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण; सकल</p>
+  <div class="word-usage">
+    <div class="deva">सकलं जगद् ब्रह्म एव.</div>
+    <div class="usage-iast">sakalaṃ jagad brahma eva.</div>
+    <div class="usage-meaning lang-en">The whole universe is Brahman alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण जग ब्रह्मच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जगत्</span>
+    <span class="word-iast">jagat</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: जगत्</div>
+  <p class="word-meaning lang-en">the universe, world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग</p>
+  <div class="word-usage">
+    <div class="deva">जगद् ब्रह्म एव.</div>
+    <div class="usage-iast">jagad brahma eva.</div>
+    <div class="usage-meaning lang-en">The world is Brahman alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग ब्रह्मच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: च</div>
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि; व</p>
+  <div class="word-usage">
+    <div class="deva">जीवः सकलं जगच् च ब्रह्म.</div>
+    <div class="usage-iast">jīvaḥ sakalaṃ jagac ca brahma.</div>
+    <div class="usage-meaning lang-en">Jīva and the whole world are Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जीव व संपूर्ण जग ब्रह्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अखण्डरूपस्थिति</span>
+    <span class="word-iast">akhaṇḍarūpasthiti</span>
+  </div>
+  <div><span class="word-grammar">compound noun · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: अखण्डरूपस्थितिः</div>
+  <p class="word-meaning lang-en">abiding as the indivisible Entity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अखंडरूपस्थिती</p>
+  <div class="word-usage">
+    <div class="deva">अखण्डरूपस्थितिर् एव मोक्षः.</div>
+    <div class="usage-iast">akhaṇḍarūpasthitir eva mokṣaḥ.</div>
+    <div class="usage-meaning lang-en">Abiding as the indivisible is liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अखंडरूपस्थितीच मोक्ष आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मोक्ष</span>
+    <span class="word-iast">mokṣa</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: मोक्षः</div>
+  <p class="word-meaning lang-en">liberation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोक्ष</p>
+  <div class="word-usage">
+    <div class="deva">मोक्षो ब्रह्मणि स्थितिः.</div>
+    <div class="usage-iast">mokṣo brahmaṇi sthitiḥ.</div>
+    <div class="usage-meaning lang-en">Liberation is abiding in Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोक्ष म्हणजे ब्रह्मात स्थिती.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्माद्वितीय</span>
+    <span class="word-iast">brahmādvitīya</span>
+  </div>
+  <div><span class="word-grammar">compound noun/adjective · neuter · locative singular</span></div>
+  <div class="word-form">In this verse: ब्रह्माद्वितीये</div>
+  <p class="word-meaning lang-en">in (the matter of) Brahman being without a second</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म अद्वितीय आहे याविषयी</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्माद्वितीये श्रुतयः प्रमाणम.्</div>
+    <div class="usage-iast">brahmādvitīye śrutayaḥ pramāṇam.</div>
+    <div class="usage-meaning lang-en">Śrutis are authority for Brahman&#x27;s non-duality.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्माच्या अद्वैताविषयी श्रुती प्रमाण आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रुति</span>
+    <span class="word-iast">śruti</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative plural</span></div>
+  <div class="word-form">In this verse: श्रुतयः</div>
+  <p class="word-meaning lang-en">the Śrutis</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुती</p>
+  <div class="word-usage">
+    <div class="deva">श्रुतयः प्रमाणम् अद्वितीये.</div>
+    <div class="usage-iast">śrutayaḥ pramāṇam advitīye.</div>
+    <div class="usage-meaning lang-en">The Śrutis are authority for non-duality.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अद्वैताविषयी श्रुती प्रमाण आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रमाण</span>
+    <span class="word-iast">pramāṇa</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: प्रमाणम्</div>
+  <p class="word-meaning lang-en">authority, proof</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रमाण</p>
+  <div class="word-usage">
+    <div class="deva">श्रुतयः प्रमाणम् अस्ति.</div>
+    <div class="usage-iast">śrutayaḥ pramāṇam asti.</div>
+    <div class="usage-meaning lang-en">The Śrutis are the authority.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुती प्रमाण आहेत.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The guru&#x27;s teaching, begun at v. 213, closes with a verdict in three clauses: jīva and world are Brahman alone; liberation is abiding as the indivisible; Śruti is the authority for non-duality. Everything since has been commentary on this.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्लोक 213 पासून सुरू झालेला गुरूंचा उपदेश तीन वाक्यांच्या निर्णयाने संपतो: जीव व जग ब्रह्मच आहे; अखंडरूपस्थितीच मोक्ष आहे; अद्वैताविषयी श्रुती प्रमाण आहे. तेव्हापासूनचे सर्व याचेच भाष्य आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>वेदान्तैः सिद्धो यः अन्तो निर्णयः तस्य निरुक्तिस्तज्जनकसङ्कुचितशब्दः, एषा, जीवो ब्रह्मैव सकलं जगच्च ब्रह्म, मोक्षोऽखण्डरूपस्थितिरेव ब्रह्मस्वरूपेणावस्थानमित्यर्थः । ब्रह्माद्वितीयं, तत्र प्रमाणं श्रुतयः । श्रुतीनां बहुत्वेऽपि सर्वाभिरपि जनिष्यमाणप्रमाया एकत्वात् प्रमाणमित्येकवचनम् । वेदान्तानां यः सिद्धान्तो निर्णीतार्थः, सिद्धान्तशब्दस्य तत्तच्छास्त्रसिद्धार्थरूपतया परिभाषितत्वात् तस्य निरुक्तिर्निर्णयजनकसङ्कुचितशब्दो निर्वचनमिति वार्थः । तत्त्वमसि, सर्वं खल्विदं ब्रह्म, ब्रह्मैवेदं विश्वम्, एकमेवाद्वितीयम्, इत्यादिश्रुतयः ॥४७९॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>&#x27;This&#x27; is the &#x27;statement&#x27; of that end, the decision, established by the Vedantas — the compact wording that generates it: the individual is Brahman alone and the whole world too is Brahman; liberation is precisely abiding in undivided form, abiding as the nature of Brahman — this is the meaning. Brahman is without a second; for that, the srutis are the means of knowledge. Although the srutis are many, the singular &#x27;means of knowledge&#x27; is used because the valid cognition to be generated by them all is one. Or the meaning is: that which is the settled purport of the Vedantas — since the word &#x27;settled conclusion&#x27; is defined as the purport established in each respective sastra — its &#x27;statement&#x27; is the compact wording generating the decision, its exposition. The srutis are such as &#x27;That thou art&#x27;, &#x27;All this is indeed Brahman&#x27;, &#x27;Brahman alone is this universe&#x27;, &#x27;One alone, without a second&#x27;.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वेदान्तांनी सिद्ध जो अन्त, निर्णय, त्याची &#x27;निरुक्ती&#x27; म्हणजे तो निर्माण करणारा संकुचित शब्द, ही आहे: जीव ब्रह्मच आहे व सकल जगही ब्रह्म आहे; मोक्ष म्हणजे अखण्डरूपस्थितीच, ब्रह्मस्वरूपाने अवस्थान, असा अर्थ आहे. ब्रह्म अद्वितीय आहे; त्याविषयी श्रुती प्रमाण आहेत. श्रुती बहू असल्या तरी त्या सर्वांनी उत्पन्न होणाऱ्या प्रमेच्या एकत्वामुळे &#x27;प्रमाणम्&#x27; असे एकवचन आहे. किंवा अर्थ असा: वेदान्तांचा जो सिद्धान्त, निर्णीत अर्थ — सिद्धान्तशब्द तत्तच्छास्त्रसिद्ध अर्थरूपाने परिभाषित असल्यामुळे — त्याची निरुक्ती म्हणजे निर्णय निर्माण करणारा संकुचित शब्द, निर्वचन. &#x27;तत्त्वमसि&#x27;, &#x27;सर्वं खल्विदं ब्रह्म&#x27;, &#x27;ब्रह्मैवेदं विश्वम्&#x27;, &#x27;एकमेवाद्वितीयम्&#x27; इत्यादी श्रुती आहेत.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda&#x27;s notes: abiding in Brahman as opposed to dualistic ideas; the teacher&#x27;s address begun in śloka 213 ends here. Next verses (479-480) are narrative; the disciple speaks from 481. Vyākhyā recovery: OCR paravyakritatvat read paribhasitatvat (reconstructed, flagged); OCR nirniti- read nirnita-, nirukti- variants normalised.</div>
+
+<div class="pagenav"><a href="verse-477.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 477</div></a><a class="next" href="verse-479.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 479</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

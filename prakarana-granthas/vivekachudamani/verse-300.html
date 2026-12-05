@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 300 — Ādi Śaṅkarācārya: “अहंकारग्रहान्मुक्तः स्वरूपमुपपद्यते ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 300 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 300</span>
+</div>
+<h1>Verse 300</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="metre">Chandas &middot; <span class="deva">Anuṣṭubh (8 × 4)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अहंकारग्रहान्मुक्तः स्वरूपमुपपद्यते ।<br>चन्द्रवद्विमलः पूर्णः सदानन्दः स्वयंप्रभः ॥</div>
+  <div class="verse-iast">ahaṃkāragrahān muktaḥ svarūpam upapadyate /<br>candravad vimalaḥ pūrṇaḥ sadānandaḥ svayaṃprabhaḥ //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अहंकारग्रहात् मुक्तः स्वरूपम् उपपद्यते ।<br>चन्द्रवत् विमलः पूर्णः सदानन्दः स्वयंप्रभः ॥</div><div class="vig-iast">ahaṃkāragrahāt muktaḥ svarūpam upapadyate /<br>candravat vimalaḥ pūrṇaḥ sadānandaḥ svayaṃprabhaḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">अहंकारग्रहात् मुक्तः (सन्) स्वरूपम् उपपद्यते । चन्द्रवत् विमलः पूर्णः सदानन्दः स्वयंप्रभः (भवति) ॥</div><div class="vig-iast">ahaṃkāragrahāt muktaḥ (san) svarūpam upapadyate | candravat vimalaḥ pūrṇaḥ sadānandaḥ svayaṃprabhaḥ (bhavati) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Freed from the clutches of egoism, as the moon from those of Rāhu, man attains to his real nature, and becomes pure, infinite, ever blissful, and self-luminous.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अहंकारग्रहापासून मुक्त झालेला मनुष्य स्वरूपाला प्राप्त होतो; चंद्राप्रमाणे विमल, पूर्ण, सदानंद व स्वयंप्रभ होतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहंकारग्रह</span>
+    <span class="word-iast">ahaṃkāragraha</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · ablative singular</span></div>
+  <div class="word-form">In this verse: अहंकारग्रहात्</div>
+  <p class="word-meaning lang-en">from the clutches/seizure of egoism</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अहंकारग्रहापासून</p>
+  <div class="word-usage">
+    <div class="deva">अहंकारग्रहान्मुक्तः स्वरूपं लभते ।</div>
+    <div class="usage-iast">ahaṃkāragrahān muktaḥ svarūpaṃ labhate.</div>
+    <div class="usage-meaning lang-en">Freed from egoism&#x27;s clutches, he gains his nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अहंकारग्रहापासून मुक्त होऊन स्वरूप मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुक्त</span>
+    <span class="word-iast">mukta</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of √muc · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: मुक्तः</div>
+  <p class="word-meaning lang-en">freed, liberated</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुक्त झालेला</p>
+  <div class="word-usage">
+    <div class="deva">मुक्तः पूर्णो भवति ।</div>
+    <div class="usage-iast">muktaḥ pūrṇo bhavati.</div>
+    <div class="usage-meaning lang-en">The freed one becomes full/infinite.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुक्त पूर्ण होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वरूप</span>
+    <span class="word-iast">svarūpa</span>
+  </div>
+  <div><span class="word-grammar">compound noun · neuter · accusative singular</span></div>
+  <div class="word-form">In this verse: स्वरूपम्</div>
+  <p class="word-meaning lang-en">one&#x27;s real nature</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वरूपाला; खरे स्वरूप</p>
+  <div class="word-usage">
+    <div class="deva">स्वरूपमुपपद्यते मुक्तः ।</div>
+    <div class="usage-iast">svarūpam upapadyate muktaḥ.</div>
+    <div class="usage-meaning lang-en">The freed one attains his real nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुक्त स्वरूपाला प्राप्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपपद्</span>
+    <span class="word-iast">upapad</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present (upa-√pad)</span></div>
+  <div class="word-form">In this verse: उपपद्यते</div>
+  <p class="word-meaning lang-en">attains, comes to</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्त होतो</p>
+  <div class="word-usage">
+    <div class="deva">मुक्तः स्वरूपमुपपद्यते ।</div>
+    <div class="usage-iast">muktaḥ svarūpam upapadyate.</div>
+    <div class="usage-meaning lang-en">The freed one attains his nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुक्त स्वरूपाला प्राप्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चन्द्रवत्</span>
+    <span class="word-iast">candravat</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (adverbial, -vat)</span></div>
+  <div class="word-form">In this verse: चन्द्रवत्</div>
+  <p class="word-meaning lang-en">like the moon (freed from Rāhu)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चंद्राप्रमाणे</p>
+  <div class="word-usage">
+    <div class="deva">चन्द्रवद्विमलो मुक्तः ।</div>
+    <div class="usage-iast">candravad vimalo muktaḥ.</div>
+    <div class="usage-meaning lang-en">The freed one is stainless like the moon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुक्त चंद्रवत् विमल आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विमल</span>
+    <span class="word-iast">vimala</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: विमलः</div>
+  <p class="word-meaning lang-en">pure, stainless</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विमल; निर्मल</p>
+  <div class="word-usage">
+    <div class="deva">विमलः पूर्णः सदानन्दः ।</div>
+    <div class="usage-iast">vimalaḥ pūrṇaḥ sadānandaḥ.</div>
+    <div class="usage-meaning lang-en">Pure, full, ever-blissful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विमल, पूर्ण, सदानंद.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूर्ण</span>
+    <span class="word-iast">pūrṇa</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: पूर्णः</div>
+  <p class="word-meaning lang-en">full, infinite, complete</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्ण</p>
+  <div class="word-usage">
+    <div class="deva">पूर्ण आत्मा न हीयते ।</div>
+    <div class="usage-iast">pūrṇa ātmā na hīyate.</div>
+    <div class="usage-meaning lang-en">The full Self is never diminished.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्ण आत्मा कधीच कमी होत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सदानन्द</span>
+    <span class="word-iast">sadānanda</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: सदानन्दः</div>
+  <p class="word-meaning lang-en">ever blissful</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सदानंद</p>
+  <div class="word-usage">
+    <div class="deva">सदानन्दः स्वयंप्रभः ।</div>
+    <div class="usage-iast">sadānandaḥ svayaṃprabhaḥ.</div>
+    <div class="usage-meaning lang-en">Ever-blissful and self-luminous.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सदानंद व स्वयंप्रभ.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वयंप्रभ</span>
+    <span class="word-iast">svayaṃprabha</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: स्वयंप्रभः</div>
+  <p class="word-meaning lang-en">self-luminous, self-effulgent</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वयंप्रभ</p>
+  <div class="word-usage">
+    <div class="deva">स्वयंप्रभ आत्मा चन्द्रवत् ।</div>
+    <div class="usage-iast">svayaṃprabha ātmā candravat.</div>
+    <div class="usage-meaning lang-en">The self-luminous Self is like the moon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वयंप्रभ आत्मा चंद्रवत् आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Graha means both &#x27;seizing&#x27; and the seizing planet Rāhu who eclipses the moon. The moon is never diminished by eclipse, only obscured; so the Self, freed from egoism&#x27;s clutch, does not acquire a new nature but attains its own (svarūpa) — stainless, full, ever-blissful, self-luminous, as it always was.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>‘ग्रह’ म्हणजे पकडही आणि चंद्राला ग्रहण लावणारा राहूही. ग्रहणाने चंद्र कधीच कमी होत नाही, फक्त झाकला जातो; तसेच अहंकाराच्या पकडीतून मुक्त झालेला आत्मा नवीन स्वरूप मिळवत नाही, तर स्वतःच्या स्वरूपाला प्राप्त होतो — विमल, पूर्ण, सदानंद, स्वयंप्रभ, जसा तो नेहमीच होता.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>तदभावे मुक्तिमाह । अहंकारेति ।</p><p>अहंकार एव ग्रहो गृह्णातीति राहुस्तस्मात् स्वरूपतिरोधायकान्मुक्तश्चन्द्रवत् स्वरूपमुपपद्यते प्रत्यक्त्वेन प्राप्नोति । स्वस्वरूपं कीदृगित्यत आह विमलः शुद्धः पूर्णोऽपरिच्छिन्नः सदानन्दो नित्यसुखरूपः स्वयम्प्रभश्चिद्रूपतया स्वयम्प्रकाश इत्यर्थः । एतद्धर्मचतुष्टयं राहुमुक्ते चन्द्रेऽपि समानम् । तत्र सदानन्दो येन इत्यर्थो वाच्यः । स्वरूपप्राप्तेरेव मुक्तित्वादहंकारमोक्षे मुक्तिः सिध्यतीत्युक्तं भवति ॥३०१॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>In its absence he states liberation, beginning &#x27;ego&#x27;.</p><p>&#x27;Ego itself is the seizer&#x27;, Rāhu, because it seizes; &#x27;freed from that&#x27;, which conceals one&#x27;s own nature, &#x27;like the moon he attains his own nature&#x27;, obtains it as the inner Self. What is one&#x27;s own nature like? To this he says: &#x27;stainless&#x27;, pure; &#x27;full&#x27;, undelimited; &#x27;ever blissful&#x27;, of the nature of eternal bliss; &#x27;self-luminous&#x27;, self-shining as consciousness — this is the meaning. This set of four properties is the same also in the moon freed from Rāhu; there &#x27;ever blissful&#x27; is to be stated in the sense &#x27;that by which bliss is always obtained&#x27;. Since attainment of one&#x27;s own nature itself is liberation, it is stated that on release from ego liberation is accomplished.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्याच्या अभावी मुक्ती &#x27;अहंकार&#x27; इत्यादीने सांगतात.</p><p>अहंकारच &#x27;ग्रहः&#x27;, ग्रहण करतो म्हणून राहू; त्या स्वरूपतिरोधायकापासून &#x27;मुक्तः&#x27; &#x27;चन्द्रवत् स्वरूपमुपपद्यते&#x27; प्रत्यक्त्वाने प्राप्त होतो. स्वस्वरूप कसे, यावर सांगतात: &#x27;विमलः&#x27; शुद्ध, &#x27;पूर्णः&#x27; अपरिच्छिन्न, &#x27;सदानन्दः&#x27; नित्यसुखरूप, &#x27;स्वयम्प्रभः&#x27; चिद्रूपतेने स्वयम्प्रकाश, असा अर्थ आहे. हे धर्मचतुष्टय राहुमुक्त चंद्रातही समान आहे; तेथे &#x27;सदानन्दः&#x27; म्हणजे ज्याने आनन्द सदा मिळतो, असा अर्थ वाच्य आहे. स्वरूपप्राप्तीच मुक्तित्व असल्यामुळे अहंकारमोक्ष झाल्यावर मुक्ती सिद्ध होते, असे उक्त होते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda&#x27;s note: graha means both planet and seizing; eclipses are ascribed to Rāhu&#x27;s attacks on sun and moon. Vyākhyā recovery: OCR स्वरूपमृपपद्यते read स्वरूपमुपपद्यते; कद् गित्यत read कीदृगित्यत.</div>
+
+<div class="pagenav"><a href="verse-299.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 299</div></a><a class="next" href="verse-301.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 301</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

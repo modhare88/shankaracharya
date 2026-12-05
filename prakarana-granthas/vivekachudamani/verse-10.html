@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 10 — Ādi Śaṅkarācārya: “संन्यस्य सर्वकर्माणि भवबन्धविमुक्तये ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 10 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 10</span>
+</div>
+<h1>Verse 10</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="metre">Chandas &middot; <span class="deva">Anuṣṭubh</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">संन्यस्य सर्वकर्माणि भवबन्धविमुक्तये ।<br>यत्यतां पण्डितैर्धीरैरात्माभ्यास उपस्थितैः ॥</div>
+  <div class="verse-iast">saṃnyasya sarvakarmāṇi bhavabandhavimuktaye /<br>yatyatāṃ paṇḍitair dhīrair ātmābhyāsa upasthitaiḥ //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">संन्यस्य सर्व-कर्माणि भव-बन्ध-विमुक्तये ।<br>यत्यताम् पण्डितैः धीरैः आत्म-अभ्यासे उपस्थितैः ॥</div><div class="vig-iast">saṃnyasya sarva-karmāṇi bhava-bandha-vimuktaye /<br>yatyatām paṇḍitaiḥ dhīraiḥ ātma-abhyāse upasthitaiḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">आत्म-अभ्यासे उपस्थितैः पण्डितैः धीरैः सर्व-कर्माणि संन्यस्य भव-बन्ध-विमुक्तये यत्यताम् ॥</div><div class="vig-iast">ātma-abhyāse upasthitaiḥ paṇḍitaiḥ dhīraiḥ sarva-karmāṇi saṃnyasya bhava-bandha-vimuktaye yatyatām ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Let the wise and erudite man, having commenced the practice of the realization of the Ātman, give up all works and try to cut loose the bonds of birth and death.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आत्मसाक्षात्काराच्या अभ्यासाला सुरुवात केलेल्या ज्ञानी व धीर मनुष्याने सर्व कर्मे सोडून जन्म-मरणाचे बंध तोडण्याचा प्रयत्न करावा.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संन्यस्य</span>
+    <span class="word-iast">saṃnyasya</span>
+  </div>
+  <div><span class="word-grammar">absolutive of सम् + नि + √अस् &#x27;to renounce&#x27;</span></div>
+  <div class="word-form">In this verse: संन्यस्य</div>
+  <p class="word-meaning lang-en">having renounced, having given up</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संन्यास करून, सोडून</p>
+  <div class="word-usage">
+    <div class="deva">कर्माणि संन्यस्य शान्तो भव।</div>
+    <div class="usage-iast">karmāṇi saṃnyasya śānto bhava.</div>
+    <div class="usage-meaning lang-en">Having renounced works, become calm.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मे सोडून शांत हो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">pronoun/adjective, in compound सर्वकर्माणि</span></div>
+  <div class="word-form">In this verse: सर्व</div>
+  <p class="word-meaning lang-en">all, every</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व, प्रत्येक</p>
+  <div class="word-usage">
+    <div class="deva">सर्वे जनाः सुखमिच्छन्ति।</div>
+    <div class="usage-iast">sarve janāḥ sukham icchanti.</div>
+    <div class="usage-meaning lang-en">All people desire happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व लोक सुख इच्छितात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मन्</span>
+    <span class="word-iast">karman</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative plural in compound सर्वकर्माणि</span></div>
+  <div class="word-form">In this verse: कर्माणि</div>
+  <p class="word-meaning lang-en">action, ritual act, karma</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म, कर्मकांड</p>
+  <div class="word-usage">
+    <div class="deva">कर्म चित्तं शोधयति।</div>
+    <div class="usage-iast">karma cittaṃ śodhayati.</div>
+    <div class="usage-meaning lang-en">Action purifies the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म चित्त शुद्ध करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भव</span>
+    <span class="word-iast">bhava</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, in compound भवबन्धविमुक्तये</span></div>
+  <div class="word-form">In this verse: भव</div>
+  <p class="word-meaning lang-en">becoming, birth, worldly existence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भव, जन्म, संसार</p>
+  <div class="word-usage">
+    <div class="deva">भवो बन्धनं जीवस्य।</div>
+    <div class="usage-iast">bhavo bandhanaṃ jīvasya.</div>
+    <div class="usage-meaning lang-en">Becoming is the bondage of the soul.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भव हे जीवाचे बंधन आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बन्ध</span>
+    <span class="word-iast">bandha</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, in compound</span></div>
+  <div class="word-form">In this verse: बन्ध</div>
+  <p class="word-meaning lang-en">bond, bondage, fetter</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बंध, बंधन</p>
+  <div class="word-usage">
+    <div class="deva">बन्धो ज्ञानेन छिद्यते।</div>
+    <div class="usage-iast">bandho jñānena chidyate.</div>
+    <div class="usage-meaning lang-en">Bondage is cut by knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बंधन ज्ञानाने तुटते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विमुक्ति</span>
+    <span class="word-iast">vimukti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, dative singular in compound भवबन्धविमुक्तये</span></div>
+  <div class="word-form">In this verse: विमुक्तये</div>
+  <p class="word-meaning lang-en">liberation, complete release</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विमुक्ती, संपूर्ण मुक्ती</p>
+  <div class="word-usage">
+    <div class="deva">विमुक्त्यै प्रयतते साधकः।</div>
+    <div class="usage-iast">vimuktyai prayatate sādhakaḥ.</div>
+    <div class="usage-meaning lang-en">The seeker strives for liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधक मुक्तीसाठी प्रयत्न करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar">verb, √यत् &#x27;to strive&#x27;, imperative 3rd singular (passive/impersonal sense: let effort be made)</span></div>
+  <div class="word-form">In this verse: यत्यताम्</div>
+  <p class="word-meaning lang-en">should strive, exert oneself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रयत्न करावा</p>
+  <div class="word-usage">
+    <div class="deva">मुक्तये यतेत साधकः।</div>
+    <div class="usage-iast">muktaye yateta sādhakaḥ.</div>
+    <div class="usage-meaning lang-en">The seeker should strive for liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधकाने मुक्तीसाठी प्रयत्न करावा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पण्डित</span>
+    <span class="word-iast">paṇḍita</span>
+  </div>
+  <div><span class="word-grammar">noun/adjective, masculine, instrumental plural</span></div>
+  <div class="word-form">In this verse: पण्डितैः</div>
+  <p class="word-meaning lang-en">learned, wise, erudite</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पंडित, ज्ञानी</p>
+  <div class="word-usage">
+    <div class="deva">पण्डितः सत्यं जानाति।</div>
+    <div class="usage-iast">paṇḍitaḥ satyaṃ jānāti.</div>
+    <div class="usage-meaning lang-en">The wise man knows the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी सत्य जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धीर</span>
+    <span class="word-iast">dhīra</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, instrumental plural</span></div>
+  <div class="word-form">In this verse: धीरैः</div>
+  <p class="word-meaning lang-en">steadfast, wise, composed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धीर, स्थिर, ज्ञानी</p>
+  <div class="word-usage">
+    <div class="deva">धीरः सुखदुःखयोः समः।</div>
+    <div class="usage-iast">dhīraḥ sukhaduḥkhayoḥ samaḥ.</div>
+    <div class="usage-meaning lang-en">The steadfast one is even in joy and sorrow.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धीर मनुष्य सुख-दुःखांत सम असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, in compound आत्माभ्यासे</span></div>
+  <div class="word-form">In this verse: आत्म</div>
+  <p class="word-meaning lang-en">the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा नित्यः शुद्धः।</div>
+    <div class="usage-iast">ātmā nityaḥ śuddhaḥ.</div>
+    <div class="usage-meaning lang-en">The Self is eternal and pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा नित्य व शुद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभ्यास</span>
+    <span class="word-iast">abhyāsa</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, locative singular in compound आत्माभ्यासे</span></div>
+  <div class="word-form">In this verse: अभ्यासे</div>
+  <p class="word-meaning lang-en">practice, repeated application</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभ्यास, सराव</p>
+  <div class="word-usage">
+    <div class="deva">अभ्यासेन मनः स्थिरं भवति।</div>
+    <div class="usage-iast">abhyāsena manaḥ sthiraṃ bhavati.</div>
+    <div class="usage-meaning lang-en">By practice the mind becomes steady.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभ्यासाने मन स्थिर होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपस्थित</span>
+    <span class="word-iast">upasthita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of उप + √स्था, masculine, instrumental plural</span></div>
+  <div class="word-form">In this verse: उपस्थितैः</div>
+  <p class="word-meaning lang-en">present, engaged in, having commenced</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपस्थित, लागलेला, सुरुवात केलेला</p>
+  <div class="word-usage">
+    <div class="deva">कार्ये उपस्थितः साधकः।</div>
+    <div class="usage-iast">kārye upasthitaḥ sādhakaḥ.</div>
+    <div class="usage-meaning lang-en">The seeker is engaged in the work.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधक कार्यात लागलेला आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Renunciation here is purposeful, not escapist: works are given up so that the whole energy can turn to ātmābhyāsa, practice upon the Self. Wisdom and steadiness (dhīra) must go together, for insight without perseverance does not cut the bond. The bond of becoming is loosened not by more becoming but by abiding in what one already is. Hence effort is redirected, not abolished.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>येथील संन्यास हेतुपुरस्सर आहे, पलायनवादी नाही : संपूर्ण शक्ती आत्माभ्यासाकडे वळावी म्हणून कर्मे सोडायची आहेत. ज्ञान व धैर्य एकत्र हवे, कारण चिकाटीशिवाय अंतर्दृष्टी बंध तोडत नाही. भवबंधन अधिक भवाने नव्हे, तर आपण जे आहोत त्यात स्थिर राहण्याने सैल होते. म्हणून प्रयत्न नाहीसा होत नाही, त्याची दिशा बदलते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>सर्वकर्माणि संन्यस्य कर्मकाण्डोक्तानि स्वरूपतोऽपि परित्यज्य, भवबन्धविमुक्तये सांसारिकबन्धनिवृत्तिहेतुभूतसम्यग्दर्शननिष्ठायै, पण्डितैः आत्मविषयकपरोक्षज्ञानवद्भिः, धीरैः वशीकृतबुद्धिभिः, “पराञ्चि खानि व्यतृणत् स्वयम्भूस्तस्मात् पराङ् पश्यति नान्तरात्मन् । कश्चिद्धीरः प्रत्यगात्मानमैक्षदावृत्तचक्षुरमृतत्वमिच्छन् ॥” इति श्रुतेः । धियं राति इति धीरः, प्रधानभूतां कार्यकरणसङ्घातमध्ये बुद्धिं वशयतीत्युक्ते इतरइन्द्रियजयः अर्थसिद्धः । एतेन शान्त्याद्युपेतत्वं सूचितं भवति । अत एव आत्माभ्यासे “तच्चिन्तनं तत्कथनमन्योन्यं तत्प्रबोधनम् । एतदेकपरत्वं च ब्रह्माभ्यासं विदुर्बुधाः ॥” इत्यभियुक्तोक्तरीत्या अनन्यव्यापारतया श्रुतार्थमननतत्कथनपरस्परप्रबोधनरूपज्ञानकाण्डोक्तव्यापारेषु उपस्थितैः वर्तमानैः, विजातीयप्रत्ययतिरस्कृतसजातीयप्रत्ययप्रवाह रूपनिदिध्यासनानुष्ठानेन यत्यताम् इत्यन्वयः । एतादृशस्य पुंसः सर्वसङ्कल्पसंन्यासेन परवैराग्यापरपर्यायं योगारूढत्वं सिद्धमेव मन्तव्यम् ।</p></div><div class="lang-en"><div class="trans-label">English</div><p>Having renounced all karmas, abandoning even in their very form those taught in the karma-kāṇḍa, for liberation from the bondage of becoming, that is, for steadfastness in right vision, which causes removal of worldly bondage, the learned — those possessing mediate knowledge concerning the Self — the steady, whose intellect is mastered, as in the śruti “the Self-existent pierced the senses outward; therefore one sees outward, not the inner Self; some steady one, desiring immortality, with eyes turned back, saw the inner Self” — “dhīra” is one who gives, that is, masters, the intellect; when it is said that he masters the intellect, chief among the aggregate of effect and instruments, mastery of the other senses is established by implication. By this, possession of calmness and the rest is indicated. Hence, present in practice of the Self — in the activities taught in the knowledge-kāṇḍa, of the form of reflection on the heard meaning, speaking of it and mutually awakening one another, with no other occupation, in the manner of the saying of the learned, “thinking of that, speaking of that, mutually awakening one another to that, and being intent on that alone, the wise know as practice of Brahman” — by performance of meditation of the form of a stream of homogeneous cognitions rejecting heterogeneous cognitions, let effort be made: this is the construction. For such a man, through renunciation of all resolve, the state of being established in yoga, another name for supreme dispassion, is to be considered already accomplished.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सर्व कर्मे संन्यस्त करून, कर्मकाण्डात सांगितलेली स्वरूपतःही परित्यजून, भवबन्धविमुक्तीसाठी, म्हणजे सांसारिक बंधनिवृत्तीचे हेतू असलेल्या सम्यग्दर्शननिष्ठेसाठी, पण्डितांनी — आत्मविषयक परोक्षज्ञान असलेल्यांनी — धीरांनी, बुद्धी वश केलेल्यांनी, “पराञ्चि खानि व्यतृणत् स्वयम्भूस्तस्मात् पराङ् पश्यति नान्तरात्मन् । कश्चिद्धीरः प्रत्यगात्मानमैक्षदावृत्तचक्षुरमृतत्वमिच्छन्” या श्रुतीनुसार — “धीर” म्हणजे धीला देणारा, वश करणारा; कार्यकरणसङ्घातात प्रधान असलेल्या बुद्धीला वश करतो असे म्हटल्यावर इतर इन्द्रियांचा जय अर्थसिद्ध होतो. याने शान्त्याद्युपेतत्व सूचित होते. म्हणूनच आत्माभ्यासात — “तच्चिन्तनं तत्कथनमन्योन्यं तत्प्रबोधनम् । एतदेकपरत्वं च ब्रह्माभ्यासं विदुर्बुधाः” या अभियुक्तोक्त रीतीने अनन्यव्यापारतेने श्रुतार्थमनन, तत्कथन व परस्परप्रबोधनरूप ज्ञानकाण्डोक्त व्यापारांत उपस्थित असलेल्यांनी — विजातीय प्रत्यय तिरस्कृत करणाऱ्या सजातीय प्रत्ययप्रवाह रूप निदिध्यासनाच्या अनुष्ठानाने यत्न करावा असा अन्वय आहे. अशा पुरुषाचे सर्वसङ्कल्पसंन्यासाने परवैराग्यापरपर्याय योगारूढत्व सिद्धच मानावे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda&#x27;s note: &#x27;all works&#x27; — all works done with motive, including the good ones prescribed in the scriptures and those that are evil, which men do prompted by their own nature. The Ambuda OCR reads paṇḍitair vīrair; GRETIL&#x27;s paṇḍitair dhīrair is followed, as the sense and Madhavananda&#x27;s &#x27;wise and erudite&#x27; require. Vyākhyā recovery: Objection passage printed after the ॥१०॥ end-marker is the introduction to v.11 and is filed there.</div>
+
+<div class="pagenav"><a href="verse-9.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 9</div></a><a class="next" href="verse-11.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 11</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

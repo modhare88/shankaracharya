@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 110 — Ādi Śaṅkarācārya: “शुद्धाद्वयब्रह्मविबोधनाश्या” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 110 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 110</span>
+</div>
+<h1>Verse 110</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Upajāti (mixed Indravajrā/Indravaṃśā/Upendravajrā; 11, 12, 11, 11)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">शुद्धाद्वयब्रह्मविबोधनाश्या<br>सर्पभ्रमो रज्जुविवेकतो यथा ।<br>रजस्तमःसत्त्वमिति प्रसिद्धा<br>गुणास्तदीयाः प्रथितैः स्वकार्यैः ॥</div>
+  <div class="verse-iast">śuddhādvayabrahmavibodhanāśyā<br>sarpabhramo rajjuvivekato yathā /<br>rajastamaḥsattvam iti prasiddhā<br>guṇās tadīyāḥ prathitaiḥ svakāryaiḥ //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">शुद्धाद्वयब्रह्मविबोधनाश्या सर्पभ्रमः रज्जुविवेकतः यथा ।<br>रजः तमः सत्त्वम् इति प्रसिद्धाः गुणाः तदीयाः प्रथितैः स्वकार्यैः ॥</div><div class="vig-iast">śuddhādvayabrahmavibodhanāśyā sarpabhramaḥ rajjuvivekataḥ yathā /<br>rajaḥ tamaḥ sattvam iti prasiddhāḥ guṇāḥ tadīyāḥ prathitaiḥ svakāryaiḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">(माया) शुद्धाद्वयब्रह्मविबोधनाश्या (अस्ति), यथा सर्पभ्रमः रज्जुविवेकतः (नाश्यः) । तदीयाः गुणाः स्वकार्यैः प्रथितैः रजः तमः सत्त्वम् इति प्रसिद्धाः (सन्ति) ॥</div><div class="vig-iast">(māyā) śuddhādvayabrahmavibodhanāśyā (asti), yathā sarpabhramaḥ rajjuvivekataḥ (nāśyaḥ) | tadīyāḥ guṇāḥ svakāryaiḥ prathitaiḥ rajaḥ tamaḥ sattvam iti prasiddhāḥ (santi) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Māyā can be destroyed by the realisation of the pure Brahman, the one without a second, just as the mistaken idea of a snake is removed by the discrimination of the rope. She has her guṇas as rajas, tamas, and sattva, named after their respective functions.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शुद्ध अद्वय ब्रह्माच्या बोधाने माया नष्ट होऊ शकते, जसा दोरीच्या विवेकाने सर्पभ्रम दूर होतो. तिचे गुण रजस्, तमस् व सत्त्व म्हणून प्रसिद्ध आहेत, त्यांच्या स्वकार्यांवरून प्रख्यात झालेले.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शुद्धाद्वयब्रह्मविबोधनाश्या</span>
+    <span class="word-iast">śuddhādvayabrahmavibodhanāśyā</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: शुद्धाद्वयब्रह्मविबोधनाश्या</div>
+  <p class="word-meaning lang-en">destructible by realisation of the pure non-dual Brahman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शुद्ध अद्वय ब्रह्माच्या बोधाने नष्ट होणारी</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मविबोधनाश्या माया ।</div>
+    <div class="usage-iast">brahmavibodhanāśyā māyā.</div>
+    <div class="usage-meaning lang-en">Māyā is destructible by knowledge of Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माया ब्रह्मबोधाने नष्ट होणारी आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्पभ्रम</span>
+    <span class="word-iast">sarpabhrama</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: सर्पभ्रमः</div>
+  <p class="word-meaning lang-en">the mistaken idea of a snake</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्पभ्रम</p>
+  <div class="word-usage">
+    <div class="deva">सर्पभ्रमो रज्जुज्ञानेन नश्यति ।</div>
+    <div class="usage-iast">sarpabhramo rajju-jñānena naśyati.</div>
+    <div class="usage-meaning lang-en">The snake-illusion perishes by knowledge of the rope.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोरीच्या ज्ञानाने सर्पभ्रम नष्ट होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रज्जुविवेक</span>
+    <span class="word-iast">rajjuviveka</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · ablative singular (with -tas)</span></div>
+  <div class="word-form">In this verse: रज्जुविवेकतः</div>
+  <p class="word-meaning lang-en">by discrimination of the rope</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोरीच्या विवेकाने</p>
+  <div class="word-usage">
+    <div class="deva">रज्जुविवेकतः सर्पो नश्यति ।</div>
+    <div class="usage-iast">rajjuvivekataḥ sarpo naśyati.</div>
+    <div class="usage-meaning lang-en">By discriminating the rope the snake vanishes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोरीच्या विवेकाने सर्प नाहीसा होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यथा</span>
+    <span class="word-iast">yathā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this verse: यथा</div>
+  <p class="word-meaning lang-en">just as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा; जसे</p>
+  <div class="word-usage">
+    <div class="deva">यथा सर्पस्तथा माया ।</div>
+    <div class="usage-iast">yathā sarpas tathā māyā.</div>
+    <div class="usage-meaning lang-en">As the snake, so Māyā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा सर्प तशी माया.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रजस्</span>
+    <span class="word-iast">rajas</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: रजः</div>
+  <p class="word-meaning lang-en">rajas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रजस्</p>
+  <div class="word-usage">
+    <div class="deva">रजो गुणः क्रियात्मकः ।</div>
+    <div class="usage-iast">rajo guṇaḥ kriyātmakaḥ.</div>
+    <div class="usage-meaning lang-en">Rajas is the active guṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रजस् हा क्रियात्मक गुण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तमस्</span>
+    <span class="word-iast">tamas</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: तमः</div>
+  <p class="word-meaning lang-en">tamas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तमस्</p>
+  <div class="word-usage">
+    <div class="deva">तमो गुण आवरणात्मकः ।</div>
+    <div class="usage-iast">tamo guṇa āvaraṇātmakaḥ.</div>
+    <div class="usage-meaning lang-en">Tamas is the veiling guṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तमस् हा आवरणात्मक गुण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्त्व</span>
+    <span class="word-iast">sattva</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: सत्त्वम्</div>
+  <p class="word-meaning lang-en">sattva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">सत्त्वं गुणः प्रकाशात्मकः ।</div>
+    <div class="usage-iast">sattvaṃ guṇaḥ prakāśātmakaḥ.</div>
+    <div class="usage-meaning lang-en">Sattva is the luminous guṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्त्व हा प्रकाशात्मक गुण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable quotative particle</span></div>
+  <div class="word-form">In this verse: इति</div>
+  <p class="word-meaning lang-en">thus, as (named)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे; म्हणून</p>
+  <div class="word-usage">
+    <div class="deva">रज इति गुणः प्रसिद्धः ।</div>
+    <div class="usage-iast">raja iti guṇaḥ prasiddhaḥ.</div>
+    <div class="usage-meaning lang-en">The guṇa is known as rajas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुण रजस् म्हणून प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रसिद्ध</span>
+    <span class="word-iast">prasiddha</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of pra-√sidh · masculine · nominative plural</span></div>
+  <div class="word-form">In this verse: प्रसिद्धाः</div>
+  <p class="word-meaning lang-en">known, named</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रसिद्ध</p>
+  <div class="word-usage">
+    <div class="deva">गुणाः प्रसिद्धास्त्रयः ।</div>
+    <div class="usage-iast">guṇāḥ prasiddhās trayaḥ.</div>
+    <div class="usage-meaning lang-en">The guṇas are known as three.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुण तीन म्हणून प्रसिद्ध आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुण</span>
+    <span class="word-iast">guṇa</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative plural</span></div>
+  <div class="word-form">In this verse: गुणाः</div>
+  <p class="word-meaning lang-en">guṇas, constituents</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुण</p>
+  <div class="word-usage">
+    <div class="deva">त्रयो गुणा मायायाः ।</div>
+    <div class="usage-iast">trayo guṇā māyāyāḥ.</div>
+    <div class="usage-meaning lang-en">Māyā&#x27;s guṇas are three.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मायेचे गुण तीन आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तदीय</span>
+    <span class="word-iast">tadīya</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative plural</span></div>
+  <div class="word-form">In this verse: तदीयाः</div>
+  <p class="word-meaning lang-en">her, belonging to her</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तिचे</p>
+  <div class="word-usage">
+    <div class="deva">तदीया गुणास्त्रयः सन्ति ।</div>
+    <div class="usage-iast">tadīyā guṇās trayaḥ santi.</div>
+    <div class="usage-meaning lang-en">Her guṇas are three.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तिचे गुण तीन आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रथित</span>
+    <span class="word-iast">prathita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of √prath · neuter · instrumental plural</span></div>
+  <div class="word-form">In this verse: प्रथितैः</div>
+  <p class="word-meaning lang-en">made known, named after</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रख्यात झालेल्या; नाव पडलेल्या</p>
+  <div class="word-usage">
+    <div class="deva">स्वकार्यैः प्रथिता गुणाः ।</div>
+    <div class="usage-iast">svakāryaiḥ prathitā guṇāḥ.</div>
+    <div class="usage-meaning lang-en">The guṇas are known by their functions.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुण स्वकार्यांवरून प्रख्यात आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वकार्य</span>
+    <span class="word-iast">svakārya</span>
+  </div>
+  <div><span class="word-grammar">compound noun · neuter · instrumental plural</span></div>
+  <div class="word-form">In this verse: स्वकार्यैः</div>
+  <p class="word-meaning lang-en">by their respective functions</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वकार्यांनी; आपापल्या कार्यांनी</p>
+  <div class="word-usage">
+    <div class="deva">स्वकार्यैर्गुणा ज्ञायन्ते ।</div>
+    <div class="usage-iast">svakāryair guṇā jñāyante.</div>
+    <div class="usage-meaning lang-en">Guṇas are known by their functions.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुण स्वकार्यांवरून कळतात.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The rope-snake is Advaita&#x27;s master image: the snake is not killed but sublated when the rope is seen. So Māyā, for all her indescribability, is nāśyā — destructible by knowledge alone, while her three guṇas are known by what they do.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रज्जुसर्प हे अद्वैताचे मुख्य रूपक आहे: सर्प मारला जात नाही, दोरी दिसताच बाधित होतो. तशीच माया, कितीही अनिर्वचनीय असली तरी, नाश्या आहे — केवळ ज्ञानाने नष्ट होणारी; आणि तिचे तीन गुण त्यांच्या कार्यांवरून कळतात.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>अस्याः अत्यन्तनिवृत्तिहेतुसत्त्वाच्च नासत्त्वमित्याह । शुद्धेति ।</p><p>शुद्धं निर्गुणमद्वयं सजातीयविजातीयस्वगतभेदशून्यं यद्ब्रह्म तस्य विबोधः अभेदेन साक्षात्कारः तेन नाश्या तज्जन्यध्वंसप्रतियोगिनी । तत्र दृष्टान्तमाह सर्पभ्रमः रज्ज्वां जातः अयं सर्प इति भ्रमः, रज्जुविवेकतो यथा कल्पितसर्पाधिष्ठानभूतरज्जुसाक्षात्कारेणेव नायं सर्पः किन्तु रज्जुरित्याकारेण । तेन निर्गुणे अद्वितीये कल्पितायाः मायायाः अधिष्ठानतत्त्वसाक्षात्कारबाध्यत्वमुक्तम् । यदुक्तं पूर्वं कार्यानुमेया सुधियैव मायेति तद्विवृणोति, तद्धर्मगुणकार्यप्रतिपादनमुखेन रज इत्यादिना । तदीयाः तस्याः इमे तदीयाः मायासंबन्धिनो गुणा धर्माः रजस्तमः सत्त्वमिति प्रसिद्धाः । तेषामप्रत्यक्षत्वात्कार्यमुखेन प्रसिद्धिमाह प्रथितैरिति । प्रसिद्धैस्तत्तद्गुणकार्यैर्वक्ष्यमाणैः ॥११२॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>And because there is a cause of her utter cessation, she is not non-existent — so he says, beginning &#x27;pure&#x27;.</p><p>&#x27;Pure&#x27;, attributeless, &#x27;non-dual&#x27;, devoid of homogeneous, heterogeneous and internal difference, that Brahman which is such, its &#x27;awakening&#x27;, direct realisation in non-difference, by that she is &#x27;destroyable&#x27;, the counterpositive of destruction produced by that. There he gives the example: &#x27;snake-error&#x27;, the error arisen in a rope, &#x27;this is a snake&#x27;, &#x27;as by discrimination of the rope&#x27;, as by direct realisation of the rope which is the substratum of the imagined snake, in the form &#x27;this is not a snake but a rope&#x27;. By that, sublatability by direct realisation of the substratum-reality of māyā imagined in the attributeless non-dual is stated. What was said before, &#x27;māyā inferable from effects by the wise alone&#x27;, he expands through exposition of her properties, qualities and effects, beginning &#x27;rajas&#x27;. &#x27;Hers&#x27;: these of hers are hers, qualities, properties, connected with māyā, well known as &#x27;rajas, tamas, sattva&#x27;. Because they are imperceptible, he states their well-knownness through effects, by &#x27;by the well-known&#x27;: by the well-known effects of each quality, to be stated.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हिच्या अत्यंतनिवृत्तीचा हेतू असल्यामुळेही असत्त्व नाही, असे &#x27;शुद्ध&#x27; इत्यादीने सांगतात.</p><p>&#x27;शुद्ध&#x27; निर्गुण &#x27;अद्वय&#x27; सजातीयविजातीयस्वगतभेदशून्य जे ब्रह्म त्याचा &#x27;विबोध&#x27; अभेदाने साक्षात्कार, त्याने &#x27;नाश्या&#x27; तज्जन्यध्वंसप्रतियोगिनी. तेथे दृष्टान्त &#x27;सर्पभ्रमः&#x27; सांगतात: रज्जूत जात &#x27;हा सर्प&#x27; असा भ्रम, &#x27;रज्जुविवेकतो यथा&#x27; कल्पितसर्पाधिष्ठानभूत रज्जुसाक्षात्काराने, &#x27;हा सर्प नाही किंतु रज्जू&#x27; अशा आकाराने. त्याने निर्गुण अद्वितीयात कल्पित मायेचे अधिष्ठानतत्त्वसाक्षात्कारबाध्यत्व उक्त आहे. पूर्वी &#x27;कार्यानुमेया सुधियैव माया&#x27; असे म्हटले ते तद्धर्मगुणकार्यप्रतिपादनमुखाने &#x27;रजः&#x27; इत्यादीने विवृण करतात. &#x27;तदीयाः&#x27; तिचे हे तदीय, मायासंबंधी गुण, धर्म, &#x27;रजस्तमःसत्त्वम्&#x27; असे प्रसिद्ध आहेत. ते अप्रत्यक्ष असल्यामुळे कार्यमुखाने प्रसिद्धी &#x27;प्रथितैः&#x27; याने सांगतात: प्रसिद्ध तत्तद्गुणकार्यांनी, वक्ष्यमाणांनी.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">ambuda OCR विवोध corrected to विबोध (vibodha). Pāda counts 11, 12, 11, 11. The subject Māyā is carried from vv.108-109 and supplied in the anvaya.</div>
+
+<div class="pagenav"><a href="verse-109.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 109</div></a><a class="next" href="verse-111.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 111</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

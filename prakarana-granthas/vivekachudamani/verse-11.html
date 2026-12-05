@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 11 — Ādi Śaṅkarācārya: “चित्तस्य शुद्धये कर्म न तु वस्तूपलब्धये ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 11 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 11</span>
+</div>
+<h1>Verse 11</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="metre">Chandas &middot; <span class="deva">Anuṣṭubh</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">चित्तस्य शुद्धये कर्म न तु वस्तूपलब्धये ।<br>वस्तुसिद्धिर्विचारेण न किंचित्कर्मकोटिभिः ॥</div>
+  <div class="verse-iast">cittasya śuddhaye karma na tu vastūpalabdhaye /<br>vastusiddhir vicāreṇa na kiñcit karmakoṭibhiḥ //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">चित्तस्य शुद्धये कर्म न तु वस्तु-उपलब्धये ।<br>वस्तु-सिद्धिः विचारेण न किञ्चित् कर्म-कोटिभिः ॥</div><div class="vig-iast">cittasya śuddhaye karma na tu vastu-upalabdhaye /<br>vastu-siddhiḥ vicāreṇa na kiñcit karma-koṭibhiḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">कर्म चित्तस्य शुद्धये (अस्ति) न तु वस्तु-उपलब्धये । वस्तु-सिद्धिः विचारेण (भवति) न किञ्चित् कर्म-कोटिभिः ॥</div><div class="vig-iast">karma cittasya śuddhaye (asti) na tu vastu-upalabdhaye | vastu-siddhiḥ vicāreṇa (bhavati) na kiñcit karma-koṭibhiḥ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Work leads to purification of the mind, not to perception of the Reality. The realization of Truth is brought about by discrimination and not in the least by ten millions of acts.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कर्म मनाच्या शुद्धीसाठी आहे, वस्तूच्या साक्षात्कारासाठी नाही. सत्याची सिद्धी विचाराने होते, कोट्यवधी कर्मांनी किंचितही नाही.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चित्त</span>
+    <span class="word-iast">citta</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, genitive singular</span></div>
+  <div class="word-form">In this verse: चित्तस्य</div>
+  <p class="word-meaning lang-en">mind, heart, mental faculty</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चित्त, मन</p>
+  <div class="word-usage">
+    <div class="deva">चित्तं शान्तं भवतु।</div>
+    <div class="usage-iast">cittaṃ śāntaṃ bhavatu.</div>
+    <div class="usage-meaning lang-en">May the mind become calm.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चित्त शांत होवो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शुद्धि</span>
+    <span class="word-iast">śuddhi</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, dative singular</span></div>
+  <div class="word-form">In this verse: शुद्धये</div>
+  <p class="word-meaning lang-en">purification, purity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शुद्धी, पावित्र्य</p>
+  <div class="word-usage">
+    <div class="deva">शुद्धये कर्म कुरु।</div>
+    <div class="usage-iast">śuddhaye karma kuru.</div>
+    <div class="usage-meaning lang-en">Perform action for purification.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शुद्धीसाठी कर्म कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मन्</span>
+    <span class="word-iast">karman</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular; also in compound कर्मकोटिभिः</span></div>
+  <div class="word-form">In this verse: कर्म</div>
+  <p class="word-meaning lang-en">action, ritual act, karma</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म, कर्मकांड</p>
+  <div class="word-usage">
+    <div class="deva">कर्म चित्तं शोधयति।</div>
+    <div class="usage-iast">karma cittaṃ śodhayati.</div>
+    <div class="usage-meaning lang-en">Action purifies the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म चित्त शुद्ध करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable negative particle (twice in the verse)</span></div>
+  <div class="word-form">In this verse: न</div>
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">न भयं मम।</div>
+    <div class="usage-iast">na bhayaṃ mama.</div>
+    <div class="usage-meaning lang-en">I have no fear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला भय नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तु</span>
+    <span class="word-iast">tu</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: तु</div>
+  <p class="word-meaning lang-en">but, however, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परंतु, तर</p>
+  <div class="word-usage">
+    <div class="deva">अहं तु सत्यं वदामि।</div>
+    <div class="usage-iast">ahaṃ tu satyaṃ vadāmi.</div>
+    <div class="usage-meaning lang-en">I, however, speak the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी तर सत्यच बोलतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वस्तु</span>
+    <span class="word-iast">vastu</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, in compounds वस्तूपलब्धये and वस्तुसिद्धिः</span></div>
+  <div class="word-form">In this verse: वस्तु</div>
+  <p class="word-meaning lang-en">Reality, the real thing, substance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वस्तू, परम सत्य</p>
+  <div class="word-usage">
+    <div class="deva">वस्तु एकं ब्रह्म।</div>
+    <div class="usage-iast">vastu ekaṃ brahma.</div>
+    <div class="usage-meaning lang-en">The Reality is one Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वस्तू एकच ब्रह्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपलब्धि</span>
+    <span class="word-iast">upalabdhi</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, dative singular in compound वस्तूपलब्धये</span></div>
+  <div class="word-form">In this verse: उपलब्धये</div>
+  <p class="word-meaning lang-en">perception, attainment, realization</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपलब्धी, साक्षात्कार</p>
+  <div class="word-usage">
+    <div class="deva">सत्योपलब्धिर्विचारेण।</div>
+    <div class="usage-iast">satyopalabdhir vicāreṇa.</div>
+    <div class="usage-meaning lang-en">Realization of truth is by inquiry.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्याची उपलब्धी विचाराने होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सिद्धि</span>
+    <span class="word-iast">siddhi</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular in compound वस्तुसिद्धिः</span></div>
+  <div class="word-form">In this verse: सिद्धिः</div>
+  <p class="word-meaning lang-en">accomplishment, realization, attainment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सिद्धी, प्राप्ती</p>
+  <div class="word-usage">
+    <div class="deva">सिद्धिः प्रयत्नेन लभ्यते।</div>
+    <div class="usage-iast">siddhiḥ prayatnena labhyate.</div>
+    <div class="usage-meaning lang-en">Accomplishment is attained by effort.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सिद्धी प्रयत्नाने मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विचार</span>
+    <span class="word-iast">vicāra</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental singular</span></div>
+  <div class="word-form">In this verse: विचारेण</div>
+  <p class="word-meaning lang-en">inquiry, discrimination, reasoning</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचार, विवेकपूर्ण चौकशी</p>
+  <div class="word-usage">
+    <div class="deva">विचारेण सत्यं ज्ञायते।</div>
+    <div class="usage-iast">vicāreṇa satyaṃ jñāyate.</div>
+    <div class="usage-meaning lang-en">By inquiry truth is known.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचाराने सत्य कळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किञ्चित्</span>
+    <span class="word-iast">kiñcit</span>
+  </div>
+  <div><span class="word-grammar">indeclinable pronoun/adverb</span></div>
+  <div class="word-form">In this verse: किञ्चित्</div>
+  <p class="word-meaning lang-en">anything at all; in the least (with न)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काहीही; किंचितही (न सोबत)</p>
+  <div class="word-usage">
+    <div class="deva">न किञ्चिदत्र स्थिरम्।</div>
+    <div class="usage-iast">na kiñcid atra sthiram.</div>
+    <div class="usage-meaning lang-en">Nothing here is permanent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथे काहीही स्थिर नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कोटि</span>
+    <span class="word-iast">koṭi</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, instrumental plural in compound कर्मकोटिभिः</span></div>
+  <div class="word-form">In this verse: कोटिभिः</div>
+  <p class="word-meaning lang-en">a crore, ten million</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोटी</p>
+  <div class="word-usage">
+    <div class="deva">कोटिर्जनाः नगरेऽस्मिन्।</div>
+    <div class="usage-iast">koṭir janāḥ nagare &#x27;smin.</div>
+    <div class="usage-meaning lang-en">There are a crore of people in this city.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या शहरात एक कोटी लोक आहेत.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The verse assigns action its honourable but limited office: cleansing the mind. A clean mirror does not create the face; it lets the face be seen. Likewise vicāra, discriminating inquiry, does not produce the Reality but removes the misapprehension covering it. Quantity of acts cannot substitute for the quality of seeing.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक कर्माला त्याचे सन्माननीय पण मर्यादित कार्य देतो : मनाची शुद्धी. स्वच्छ आरसा चेहरा निर्माण करत नाही; तो चेहरा दिसू देतो. तसेच विचार वस्तू निर्माण करत नाही, तर तिला झाकणारा गैरसमज दूर करतो. कर्मांची संख्या पाहण्याच्या गुणवत्तेचा पर्याय होऊ शकत नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>ननु “यावज्जीवमग्निहोत्रं जुहुयात्” “यावज्जीवं दर्शपूर्णमासाभ्यां यजेत” “अहरहः सन्ध्यामुपासीत” “कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः” इत्यादिश्रुतिभिर्यावज्जीवं कर्मणः कर्तव्यत्वेन चोदितत्वात् सर्वकर्मसंन्यासे श्रुत्युल्लङ्घनं प्रसज्येतेति चेत्, तासां श्रुतीनामशुद्धचित्तविषयत्वात् । अत एव “एवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे” इतीशावास्यमन्त्रेण नरे नरमात्राभिमानिनि त्वयि इतः कर्मकरणादन्यथा अन्यो मार्गः कर्मलेपाभावप्रयोजको नास्तीत्युक्तम् । “न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः । संन्यासयोगाद्यतयः शुद्धसत्त्वाः” “प्लवा ह्येते अदृढा यज्ञरूपा अष्टादशोक्तमवरं येषु कर्म । एतच्छ्रेयो येऽभिनन्दन्ति मूढा जरामृत्युं ते पुनरेवापि यन्ति” “किमर्था वयमध्येष्यामहे किमर्था वयं यक्ष्यामहे” इत्यादिना कर्मसंन्यासस्यापि विहितत्वान्निन्दितत्वाच्च कर्मणः । “तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन” “योगिनः कर्म कुर्वन्ति सङ्गं त्यक्त्वात्मशुद्धये” इत्यादिश्रुतिस्मृत्यर्थपर्यालोचनया विविदिषासाधनत्वं चित्तशुद्धिद्वारा तेषामवसीयते, न तु सार्वदिकत्वम् । तथासति “यदहरेव विरजेत्तदहरेव प्रव्रजेत्” इत्यादिसंन्यासविधायकवाक्यव्याकोपापत्तेः, कर्मनिन्दानुपपत्तेश्च । “अत एव चाग्नीन्धनाद्यनपेक्षा” “सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत्” इति सूत्राभ्यामयमेवार्थो भण्यते । परमपुरुषार्थभूतमोक्षार्थत्वं नास्ति कर्मणाम्, चित्तशुद्धिद्वारा ज्ञानबहिरङ्गत्वमिति, तदिदमाह चित्तस्येति ।</p><p>स्पष्टार्थः ।</p></div><div class="lang-en"><div class="trans-label">English</div><p>Objection: since by śruti such as “one should offer agnihotra as long as one lives,” “one should sacrifice with the new- and full-moon sacrifices as long as one lives,” “one should worship the sandhyā day by day,” and “doing karmas here, one should wish to live a hundred years,” karma is enjoined as to be done as long as one lives, renunciation of all karma would involve transgression of śruti. No: those śrutis have the impure-minded as their subject. Hence by the Īśāvāsya mantra “thus in you, a man, there is no other way than this; karma does not cling to a man” it is said: in you who identify merely as a man, there is no other path than this doing of karma that would cause absence of karma&#x27;s taint. By “not by karma, not by progeny, not by wealth; by renunciation alone some attained immortality; ascetics of pure being, through the yoga of renunciation,” “these boats, the sacrifices, are frail; the eighteen, in which the inferior karma is stated; the deluded who delight in this as the good go again to old age and death,” and “for what shall we study, for what shall we sacrifice,” renunciation of karma too is enjoined and karma is censured. By consideration of the meaning of śruti and smṛti such as “brāhmaṇas seek to know Him by recitation of the Veda, by sacrifice, by giving, by austerity consisting in fasting” and “yogins perform karma, abandoning attachment, for purification of the Self,” it is ascertained that they are means to the desire to know, through purification of mind, not that they are for all time. If it were so, there would be contradiction with sentences enjoining renunciation such as “on the very day one becomes dispassionate, on that very day one should renounce,” and censure of karma would be unintelligible. By the sūtras “and for this very reason there is no need of kindling fire and the like” and “and there is need of all, because of śruti about sacrifice and the rest, as with a horse,” this very meaning is stated. Karmas are not for the sake of liberation, the supreme human end; through purification of mind they are external auxiliaries to knowledge. That is what he says by “of the mind.”</p><p>The meaning is clear.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आक्षेप: “यावज्जीवमग्निहोत्रं जुहुयात्”, “यावज्जीवं दर्शपूर्णमासाभ्यां यजेत”, “अहरहः सन्ध्यामुपासीत”, “कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः” इत्यादी श्रुतींनी यावज्जीव कर्म कर्तव्य म्हणून चोदित असल्यामुळे सर्वकर्मसंन्यासात श्रुत्युल्लङ्घन प्रसक्त होईल. नाही: त्या श्रुती अशुद्धचित्तविषयक आहेत. म्हणूनच “एवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे” या ईशावास्यमन्त्राने म्हटले आहे: नरमात्राभिमानी तुझ्यात कर्मकरणाहून वेगळा, कर्मलेपाभावाचा प्रयोजक दुसरा मार्ग नाही. “न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः । संन्यासयोगाद्यतयः शुद्धसत्त्वाः”, “प्लवा ह्येते अदृढा यज्ञरूपा अष्टादशोक्तमवरं येषु कर्म । एतच्छ्रेयो येऽभिनन्दन्ति मूढा जरामृत्युं ते पुनरेवापि यन्ति”, “किमर्था वयमध्येष्यामहे किमर्था वयं यक्ष्यामहे” इत्यादींनी कर्मसंन्यासही विहित आहे व कर्म निन्दित आहे. “तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन”, “योगिनः कर्म कुर्वन्ति सङ्गं त्यक्त्वात्मशुद्धये” इत्यादी श्रुतिस्मृत्यर्थाच्या पर्यालोचनाने त्यांचे चित्तशुद्धीद्वारा विविदिषासाधनत्व निश्चित होते, सार्वदिकत्व नाही. तसे असते तर “यदहरेव विरजेत्तदहरेव प्रव्रजेत्” इत्यादी संन्यासविधायक वाक्यांशी व्याकोप आला असता व कर्मनिन्दा अनुपपन्न झाली असती. “अत एव चाग्नीन्धनाद्यनपेक्षा”, “सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत्” या सूत्रांनी हाच अर्थ सांगितला आहे. कर्मांना परमपुरुषार्थभूत मोक्षार्थत्व नाही; चित्तशुद्धीद्वारा ते ज्ञानाचे बहिरङ्ग आहेत. तेच “चित्तस्य” याने सांगतो.</p><p>अर्थ स्पष्ट आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda&#x27;s note: the idea is that works prescribed by the scriptures, when properly done, cleanse the mind of its impurities; then the Truth flashes of itself. GRETIL writes kiṃcit; the Madhavananda/select reading kiñcit is followed. Vyākhyā recovery: Gloss proper is only spaṣṭārthaḥ as printed; the long objection printed after v.10&#x27;s end-marker is this verse&#x27;s introduction and is filed here.</div>
+
+<div class="pagenav"><a href="verse-10.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 10</div></a><a class="next" href="verse-12.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 12</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

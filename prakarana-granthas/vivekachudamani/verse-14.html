@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 14 — Ādi Śaṅkarācārya: “अधिकारिणमाशास्ते फलसिद्धिर्विशेषतः ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 14 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 14</span>
+</div>
+<h1>Verse 14</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="metre">Chandas &middot; <span class="deva">Anuṣṭubh</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अधिकारिणमाशास्ते फलसिद्धिर्विशेषतः ।<br>उपाया देशकालाद्याः सन्त्यस्मिन्सहकारिणः ॥</div>
+  <div class="verse-iast">adhikāriṇam āśāste phalasiddhir viśeṣataḥ /<br>upāyā deśakālādyāḥ santy asmin sahakāriṇaḥ //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अधिकारिणम् आशास्ते फल-सिद्धिः विशेषतः ।<br>उपायाः देश-काल-आद्याः सन्ति अस्मिन् सहकारिणः ॥</div><div class="vig-iast">adhikāriṇam āśāste phala-siddhiḥ viśeṣataḥ /<br>upāyāḥ deśa-kāla-ādyāḥ santi asmin sahakāriṇaḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">फल-सिद्धिः विशेषतः अधिकारिणम् आशास्ते । अस्मिन् देश-काल-आद्याः उपायाः सहकारिणः सन्ति ॥</div><div class="vig-iast">phala-siddhiḥ viśeṣataḥ adhikāriṇam āśāste | asmin deśa-kāla-ādyāḥ upāyāḥ sahakāriṇaḥ santi ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Success depends essentially on a qualified aspirant; time, place and other such means are but auxiliaries in this regard.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>फलाची सिद्धी प्रामुख्याने योग्य अधिकारी साधकावर अवलंबून असते; देश, काळ आदी उपाय या बाबतीत केवळ साहाय्यक आहेत.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधिकारिन्</span>
+    <span class="word-iast">adhikārin</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: अधिकारिणम्</div>
+  <p class="word-meaning lang-en">qualified aspirant, one fit/entitled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अधिकारी साधक, योग्य व्यक्ती</p>
+  <div class="word-usage">
+    <div class="deva">अधिकारी ज्ञानं लभते।</div>
+    <div class="usage-iast">adhikārī jñānaṃ labhate.</div>
+    <div class="usage-meaning lang-en">The qualified aspirant obtains knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अधिकारी साधकाला ज्ञान मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आशास्</span>
+    <span class="word-iast">āśās</span>
+  </div>
+  <div><span class="word-grammar">verb, आ + √शास् &#x27;to hope for, depend upon, look to&#x27;, present 3rd singular</span></div>
+  <div class="word-form">In this verse: आशास्ते</div>
+  <p class="word-meaning lang-en">looks to, depends upon, expects</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आधार घेतो, अवलंबून असतो</p>
+  <div class="word-usage">
+    <div class="deva">फलं साधकमाशास्ते।</div>
+    <div class="usage-iast">phalaṃ sādhakam āśāste.</div>
+    <div class="usage-meaning lang-en">The fruit depends on the seeker.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फळ साधकावर अवलंबून असते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">फल</span>
+    <span class="word-iast">phala</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, in compound फलसिद्धिः</span></div>
+  <div class="word-form">In this verse: फल</div>
+  <p class="word-meaning lang-en">fruit, result, success</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फळ, परिणाम</p>
+  <div class="word-usage">
+    <div class="deva">कर्मणः फलं भुङ्क्ते।</div>
+    <div class="usage-iast">karmaṇaḥ phalaṃ bhuṅkte.</div>
+    <div class="usage-meaning lang-en">One enjoys the fruit of action.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्माचे फळ भोगावे लागते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सिद्धि</span>
+    <span class="word-iast">siddhi</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular in compound फलसिद्धिः</span></div>
+  <div class="word-form">In this verse: सिद्धिः</div>
+  <p class="word-meaning lang-en">accomplishment, realization, attainment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सिद्धी, प्राप्ती</p>
+  <div class="word-usage">
+    <div class="deva">सिद्धिः प्रयत्नेन लभ्यते।</div>
+    <div class="usage-iast">siddhiḥ prayatnena labhyate.</div>
+    <div class="usage-meaning lang-en">Accomplishment is attained by effort.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सिद्धी प्रयत्नाने मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विशेषतस्</span>
+    <span class="word-iast">viśeṣatas</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  <div class="word-form">In this verse: विशेषतः</div>
+  <p class="word-meaning lang-en">especially, essentially, in particular</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विशेषतः, प्रामुख्याने</p>
+  <div class="word-usage">
+    <div class="deva">विशेषतः सत्यं रक्ष।</div>
+    <div class="usage-iast">viśeṣataḥ satyaṃ rakṣa.</div>
+    <div class="usage-meaning lang-en">Guard truth especially.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विशेषतः सत्याचे रक्षण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपाय</span>
+    <span class="word-iast">upāya</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: उपायाः</div>
+  <p class="word-meaning lang-en">means, expedient, method</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपाय, साधन</p>
+  <div class="word-usage">
+    <div class="deva">उपायेन कार्यं सिध्यति।</div>
+    <div class="usage-iast">upāyena kāryaṃ sidhyati.</div>
+    <div class="usage-meaning lang-en">By means the work succeeds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपायाने कार्य सिद्ध होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देश</span>
+    <span class="word-iast">deśa</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, in compound देशकालाद्याः</span></div>
+  <div class="word-form">In this verse: देश</div>
+  <p class="word-meaning lang-en">place, country</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देश, स्थान</p>
+  <div class="word-usage">
+    <div class="deva">देशः साधनाय अनुकूलः।</div>
+    <div class="usage-iast">deśaḥ sādhanāya anukūlaḥ.</div>
+    <div class="usage-meaning lang-en">The place is favourable for practice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थान साधनेसाठी अनुकूल आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">काल</span>
+    <span class="word-iast">kāla</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, in compound</span></div>
+  <div class="word-form">In this verse: काल</div>
+  <p class="word-meaning lang-en">time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काळ, वेळ</p>
+  <div class="word-usage">
+    <div class="deva">कालः सर्वं ग्रसति।</div>
+    <div class="usage-iast">kālaḥ sarvaṃ grasati.</div>
+    <div class="usage-meaning lang-en">Time devours all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काळ सर्व गिळतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आद्य</span>
+    <span class="word-iast">ādya</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative plural in compound देशकालाद्याः</span></div>
+  <div class="word-form">In this verse: आद्याः</div>
+  <p class="word-meaning lang-en">beginning with, and the rest, etc.</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आदी, इत्यादी</p>
+  <div class="word-usage">
+    <div class="deva">शमाद्याः गुणाः।</div>
+    <div class="usage-iast">śamādyāḥ guṇāḥ.</div>
+    <div class="usage-meaning lang-en">Calmness and the rest are virtues.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शम आदी गुण आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्</span>
+    <span class="word-iast">as</span>
+  </div>
+  <div><span class="word-grammar">verb, √अस् &#x27;to be&#x27;, present 3rd plural</span></div>
+  <div class="word-form">In this verse: सन्ति</div>
+  <p class="word-meaning lang-en">am, I am</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहे, मी आहे</p>
+  <div class="word-usage">
+    <div class="deva">अहं शान्तोऽस्मि।</div>
+    <div class="usage-iast">ahaṃ śānto &#x27;smi.</div>
+    <div class="usage-meaning lang-en">I am calm.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शांत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, masculine/neuter, locative singular</span></div>
+  <div class="word-form">In this verse: अस्मिन्</div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे, याहून</p>
+  <div class="word-usage">
+    <div class="deva">अस्मात् परं नास्ति।</div>
+    <div class="usage-iast">asmāt paraṃ nāsti.</div>
+    <div class="usage-meaning lang-en">There is nothing higher than this.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>याहून श्रेष्ठ काही नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सहकारिन्</span>
+    <span class="word-iast">sahakārin</span>
+  </div>
+  <div><span class="word-grammar">adjective/noun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: सहकारिणः</div>
+  <p class="word-meaning lang-en">auxiliary, co-operating, helping</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साहाय्यक, सहकारी</p>
+  <div class="word-usage">
+    <div class="deva">उपायाः सहकारिणो भवन्ति।</div>
+    <div class="usage-iast">upāyāḥ sahakāriṇo bhavanti.</div>
+    <div class="usage-meaning lang-en">Means become auxiliaries.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपाय साहाय्यक होतात.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Place, time and method matter, but they are auxiliaries; the decisive factor is the adhikārin, the prepared person. This protects the teaching from mechanical expectations: the same words bear fruit differently according to readiness. It also dignifies preparation — qualification is not gatekeeping but the very condition of success. The next verses therefore define the qualified aspirant.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>देश, काळ व पद्धत महत्त्वाची आहेत, पण ती साहाय्यक आहेत; निर्णायक घटक म्हणजे अधिकारी, तयार झालेला मनुष्य. यामुळे उपदेश यांत्रिक अपेक्षांपासून वाचतो : तेच शब्द तयारीनुसार वेगवेगळे फळ देतात. तयारीलाही यामुळे प्रतिष्ठा मिळते — योग्यता म्हणजे अडवणूक नव्हे, यशाची अटच आहे. म्हणून पुढील श्लोक अधिकारी साधकाची व्याख्या करतात.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>तत्तत्कर्मणि समर्थस्यैव तत्तत्कर्मफलभोक्तृत्वसम्भवादसमर्थस्य तदयोगाद् बाह्यदेशकालादेः सहकारित्वमात्रम्, आन्तरसामर्थ्यस्यैव फलदायकत्वमित्याह अधिकारिणमिति ।</p><p>कर्मणां तावद् दृष्टार्थत्वात् “यदाहवनीये जुहोति” “अश्वस्य पदे जुहोति” “प्राचीनप्रवणे वैश्वदेवेन यजेत” “सायं जुहोति” “प्रातर्जुहोति” “वसन्ते वसन्ते ज्योतिषा यजेत” “वसन्ते ब्राह्मणोऽग्नीनादधीत” इत्यादिशास्त्रानुसारेण देशकालयोरप्यसाधारणकारणत्वमङ्गीकर्तव्यम् । यद्यपि ज्ञानस्यापि “यथादर्शे तथात्मनि यथा स्वप्ने तथा पितृलोके । यथाप्सु परीव ददृशे तथा गन्धर्वलोके छायातपयोरिव ब्रह्मलोके ॥” “इह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिः” इत्यादिश्रुत्यनुसारेण मनुष्यलोकब्रह्मलोकयोरिव ज्ञानभूमित्वं प्रतीयते, एवं “ऋणत्रयमपाकृत्य मनो मोक्षे निवेशयेत् । अनपाकृत्य मोक्षं तु सेवमानो व्रजत्यधः ॥” “ब्रह्मचर्यं समाप्य गृही भवेत्, गृही भूत्वा प्रव्रजेत्” इत्यादिप्रमाणानुसारेण ब्रह्मज्ञानान्तरङ्गभूतसंन्यासस्यापि कालो विधीयत इव प्रतिभाति । अथाप्यशुद्धचित्तो राक्षसराजो विरोचनो ब्रह्मलोकं गतोऽपि परमगुरुणा परमेष्ठिना उपदिष्टोऽपि नैवाग्रहीदात्मानम् । “संसारमेव निस्सारं दृष्ट्वा सारदिदृक्षया । प्रव्रजन्त्यकृतोद्वाहाः परं वैराग्यमाश्रिताः ॥” इति “यदीतरथा ब्रह्मचर्यादेव प्रव्रजेद् गृहाद्वा वनाद्वा यदहरेव विरजेत्तदहरेव प्रव्रजेत्” इत्यादिप्रमाणैर्वक्ष्यमाणवैराग्यादिसाधनचतुष्टयसम्पन्नस्य देशकालौ न विवक्षितावित्यभिप्रायेण तयोः सहकारित्वमुक्तम् ।</p><p>अत एव “विद्वान् संन्यस्तबाह्यार्थसुखस्पृहः सन्” इति विवेकवैराग्ये ब्रह्मात्मनावस्थानलक्षणमोक्षसाक्षाद्धेतुभूतसम्यग्दर्शननिष्ठार्थं मोक्षसाधनोपदेशकगुरूपसदनपुरस्सरं तदुपदिष्टार्थमनस्समाधाने हेतुकुरुते । एतादृशमनस्समाधानस्य शमदमोपरतितितिक्षाश्रद्धानामभावेऽसम्भवान्मुक्तीच्छाभावे तदर्थं प्रयत्नासम्भवाच्च “अतो विमुक्त्यै” इत्यादिश्लोके विवेकवैराग्यशमादिषट्कमुमुक्षुत्वानां जिज्ञासासाधारणहेतूनां सूचनं कृतमेव । तथाच “तरति शोकमात्मवित्” “तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत्” इत्यादिश्रुत्यनुसारेण शोकशब्दितबन्धनाशकं सम्यग्ज्ञानं सद्गुरूपदिष्टार्थविचारमन्तरा न केनापि साधनान्तरेणेति । श्लोके अस्यामित्यस्य सिद्धावित्यर्थः ।</p></div><div class="lang-en"><div class="trans-label">English</div><p>Since only one capable in a given karma can be the enjoyer of that karma&#x27;s fruit, and for one incapable that is impossible, external place, time and the rest are merely auxiliaries, and inner capacity alone gives the fruit: this he says by “the qualified one.”</p><p>For karmas, since they have a seen purpose, following śāstra such as “when one offers in the āhavanīya,” “one offers in the horse&#x27;s footprint,” “one should sacrifice with the vaiśvadeva on ground sloping eastward,” “one offers in the evening,” “one offers in the morning,” “each spring one should sacrifice with the jyotis,” and “in spring a brāhmaṇa should establish the fires,” place and time too must be accepted as uncommon causes. Though for knowledge too, following śruti such as “as in a mirror, so in oneself; as in a dream, so in the world of the fathers; as seen in water, so in the world of the gandharvas; as shade and light, so in the world of Brahmā” and “if one has known here, then there is truth; if one has not known here, there is great destruction,” being a ground for knowledge seems to belong to the human world and Brahmā&#x27;s world alone, and following authorities such as “having discharged the three debts, one should fix the mind on liberation; but one who pursues liberation without discharging them goes downward” and “having completed brahmacarya one should become a householder; having become a householder one should renounce,” a time seems to be enjoined even for saṃnyāsa, which is an inner auxiliary to knowledge of Brahman — nevertheless Virocana, king of the rākṣasas, of impure mind, though he went to Brahmā&#x27;s world and was taught by the supreme guru Parameṣṭhin, did not grasp the Self at all. By authorities such as “seeing saṃsāra itself as essenceless, with desire to see the essence, the unmarried renounce, resorting to supreme dispassion” and “or otherwise, one should renounce from brahmacarya itself, from home or from forest; on the very day one becomes dispassionate, on that very day one should renounce,” place and time are not intended for one endowed with the four means, dispassion and the rest, to be stated; with this intent their being auxiliaries is stated.</p><p>Hence in “the wise man, having renounced desire for pleasure from external objects,” he makes discrimination and dispassion causes, for steadfastness in right vision, the direct cause of liberation characterised by abiding as Brahman, in concentration of mind on the matter taught by him, preceded by attending on a guru who teaches the means to liberation. Since such concentration of mind is impossible in the absence of calmness, self-control, withdrawal, forbearance and faith, and effort for it is impossible in the absence of desire for liberation, in the verse beginning “therefore for liberation” indication is indeed made of discrimination, dispassion, the six beginning with calmness, and longing for liberation as the common causes of inquiry. And following śruti such as “the knower of the Self crosses sorrow” and “for knowing that, one should approach a guru alone,” right knowledge, destroyer of bondage called sorrow, is not by any other means without inquiry into the matter taught by the true guru. In the verse, “asyām” means “in success.”</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्या त्या कर्मात समर्थ असलेल्यालाच त्या त्या कर्मफलाचे भोक्तृत्व संभवते, असमर्थाला ते अयोग्य असल्यामुळे बाह्य देशकालादींचे केवळ सहकारित्व आहे, आन्तर सामर्थ्याचेच फलदायकत्व आहे हे “अधिकारिणम्” याने सांगतो.</p><p>कर्मे दृष्टार्थ असल्यामुळे “यदाहवनीये जुहोति”, “अश्वस्य पदे जुहोति”, “प्राचीनप्रवणे वैश्वदेवेन यजेत”, “सायं जुहोति”, “प्रातर्जुहोति”, “वसन्ते वसन्ते ज्योतिषा यजेत”, “वसन्ते ब्राह्मणोऽग्नीनादधीत” इत्यादी शास्त्रानुसार देश व काल यांचेही असाधारणकारणत्व स्वीकारावे लागते. ज्ञानाबाबतही “यथादर्शे तथात्मनि यथा स्वप्ने तथा पितृलोके । यथाप्सु परीव ददृशे तथा गन्धर्वलोके छायातपयोरिव ब्रह्मलोके”, “इह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिः” इत्यादी श्रुतीनुसार मनुष्यलोक व ब्रह्मलोक यांचेच ज्ञानभूमित्व प्रतीत होते, आणि “ऋणत्रयमपाकृत्य मनो मोक्षे निवेशयेत् । अनपाकृत्य मोक्षं तु सेवमानो व्रजत्यधः”, “ब्रह्मचर्यं समाप्य गृही भवेत्, गृही भूत्वा प्रव्रजेत्” इत्यादी प्रमाणांनुसार ब्रह्मज्ञानाचे अन्तरङ्ग असलेल्या संन्यासाचाही काल विहित असल्यासारखा भासतो. तरीही अशुद्धचित्त राक्षसराज विरोचन ब्रह्मलोकात गेला असून व परमगुरु परमेष्ठीने उपदेश केला असूनही त्याने आत्म्याला मुळीच ग्रहण केले नाही. “संसारमेव निस्सारं दृष्ट्वा सारदिदृक्षया । प्रव्रजन्त्यकृतोद्वाहाः परं वैराग्यमाश्रिताः”, “यदीतरथा ब्रह्मचर्यादेव प्रव्रजेद् गृहाद्वा वनाद्वा यदहरेव विरजेत्तदहरेव प्रव्रजेत्” इत्यादी प्रमाणांनी, पुढे सांगितल्या जाणाऱ्या वैराग्यादी साधनचतुष्टयाने संपन्न असलेल्यासाठी देश व काल विवक्षित नाहीत या अभिप्रायाने त्यांचे सहकारित्व सांगितले आहे.</p><p>म्हणूनच “विद्वान् संन्यस्तबाह्यार्थसुखस्पृहः सन्” यात विवेक व वैराग्य यांना, ब्रह्मात्मनावस्थानलक्षण मोक्षाचे साक्षात् हेतू असलेल्या सम्यग्दर्शननिष्ठेसाठी, मोक्षसाधनोपदेशक गुरूला उपसदनपूर्वक त्याने उपदिष्ट अर्थात मनस्समाधानात हेतू केले आहे. असे मनस्समाधान शम, दम, उपरती, तितिक्षा व श्रद्धा यांच्या अभावी अशक्य असल्यामुळे आणि मुक्तीच्या इच्छेच्या अभावी त्यासाठी प्रयत्न अशक्य असल्यामुळे “अतो विमुक्त्यै” इत्यादी श्लोकात विवेक, वैराग्य, शमादी षट्क व मुमुक्षुत्व या जिज्ञासेच्या साधारण हेतूंचे सूचन केलेच आहे. आणि “तरति शोकमात्मवित्”, “तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत्” इत्यादी श्रुतीनुसार शोकशब्दित बंधाचा नाशक सम्यग्ज्ञान सद्गुरूपदिष्ट अर्थाच्या विचाराशिवाय कोणत्याही अन्य साधनाने होत नाही. श्लोकात “अस्याम्” याचा अर्थ “सिद्धीत” असा आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda&#x27;s note: the qualifications will be enumerated in stanzas 16 and 17. Vyākhyā recovery: Śṛṅgeri verse reads santyasyāṃ sahakāriṇaḥ (Madhavananda santyasmin); gloss explains asyām = siddhau, kept.; OCR अदद्धवित्तो read अशुद्धचित्तो (sense: Virocana).</div>
+
+<div class="pagenav"><a href="verse-13.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 13</div></a><a class="next" href="verse-15.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 15</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

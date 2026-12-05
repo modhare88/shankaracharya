@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 360 — Ādi Śaṅkarācārya: “अतीव सूक्ष्मं परमात्मतत्त्वं” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 360 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 360</span>
+</div>
+<h1>Verse 360</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Upajāti (11/12 × 4; counted 11-12-11-12)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अतीव सूक्ष्मं परमात्मतत्त्वं<br>न स्थूलदृष्ट्या प्रतिपत्तुमर्हति ।<br>समाधिनात्यन्तसुसूक्ष्मवृत्त्या<br>ज्ञातव्यमार्यैरतिशुद्धबुद्धिभिः ॥</div>
+  <div class="verse-iast">atīva sūkṣmaṃ paramātmatattvaṃ /<br>na sthūladṛṣṭyā pratipattum arhati /<br>samādhinātyantasusūkṣmavṛttyā /<br>jñātavyam āryair atiśuddhabuddhibhiḥ //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अतीव सूक्ष्मम् परमात्मतत्त्वम् न स्थूलदृष्ट्या प्रतिपत्तुम् अर्हति ।<br>समाधिना अत्यन्तसुसूक्ष्मवृत्त्या ज्ञातव्यम् आर्यैः अतिशुद्धबुद्धिभिः ॥</div><div class="vig-iast">atīva sūkṣmam paramātmatattvam na sthūladṛṣṭyā pratipattum arhati /<br>samādhinā atyantasusūkṣmavṛttyā jñātavyam āryaiḥ atiśuddhabuddhibhiḥ ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">परमात्मतत्त्वम् अतीव सूक्ष्मम्; स्थूलदृष्ट्या प्रतिपत्तुम् न अर्हति; अत्यन्तसुसूक्ष्मवृत्त्या समाधिना अतिशुद्धबुद्धिभिः आर्यैः ज्ञातव्यम् ॥</div><div class="vig-iast">paramātmatattvam atīva sūkṣmam; sthūladṛṣṭyā pratipattum na arhati; atyantasusūkṣmavṛttyā samādhinā atiśuddhabuddhibhiḥ āryaiḥ jñātavyam ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The truth of the Paramātman is extremely subtle, and cannot be reached by the gross outgoing tendency of the mind. It is only accessible to noble souls with perfectly pure minds, by means of Samādhi brought on by an extraordinary fineness of the mental state.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>परमात्मतत्त्व अतीव सूक्ष्म आहे; स्थूल दृष्टीने ते प्राप्त होण्यास योग्य नाही. अत्यंत सुसूक्ष्म वृत्तीच्या समाधीने अतिशुद्ध बुद्धीच्या आर्यांनी ते जाणावे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अतीव</span>
+    <span class="word-iast">atīva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  <div class="word-form">In this verse: अतीव</div>
+  <p class="word-meaning lang-en">extremely, exceedingly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अतीव; अत्यंत</p>
+  <div class="word-usage">
+    <div class="deva">अतीव सूक्ष्मं तत्त्वम् ।</div>
+    <div class="usage-iast">atīva sūkṣmaṃ tattvam.</div>
+    <div class="usage-meaning lang-en">The truth is extremely subtle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्व अतीव सूक्ष्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सूक्ष्म</span>
+    <span class="word-iast">sūkṣma</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: सूक्ष्मम्</div>
+  <p class="word-meaning lang-en">subtle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूक्ष्म</p>
+  <div class="word-usage">
+    <div class="deva">सूक्ष्मं परमात्मतत्त्वम् ।</div>
+    <div class="usage-iast">sūkṣmaṃ paramātmatattvam.</div>
+    <div class="usage-meaning lang-en">The Paramātman&#x27;s truth is subtle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमात्मतत्त्व सूक्ष्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परमात्मतत्त्व</span>
+    <span class="word-iast">paramātmatattva</span>
+  </div>
+  <div><span class="word-grammar">compound noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: परमात्मतत्त्वम्</div>
+  <p class="word-meaning lang-en">the truth of the Paramātman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमात्मतत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">परमात्मतत्त्वं सूक्ष्मम् ।</div>
+    <div class="usage-iast">paramātmatattvaṃ sūkṣmam.</div>
+    <div class="usage-meaning lang-en">The Paramātman&#x27;s truth is subtle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमात्मतत्त्व सूक्ष्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable negative particle</span></div>
+  <div class="word-form">In this verse: न</div>
+  <p class="word-meaning lang-en">not, cannot</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही; न</p>
+  <div class="word-usage">
+    <div class="deva">स्थूलदृष्ट्या न ज्ञायते ।</div>
+    <div class="usage-iast">sthūladṛṣṭyā na jñāyate.</div>
+    <div class="usage-meaning lang-en">It is not known by gross vision.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थूल दृष्टीने ते जाणले जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थूलदृष्टि</span>
+    <span class="word-iast">sthūladṛṣṭi</span>
+  </div>
+  <div><span class="word-grammar">compound noun · feminine · instrumental singular</span></div>
+  <div class="word-form">In this verse: स्थूलदृष्ट्या</div>
+  <p class="word-meaning lang-en">by the gross (outgoing) tendency/vision of mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थूल दृष्टीने</p>
+  <div class="word-usage">
+    <div class="deva">स्थूलदृष्ट्या तत्त्वं न लभ्यते ।</div>
+    <div class="usage-iast">sthūladṛṣṭyā tattvaṃ na labhyate.</div>
+    <div class="usage-meaning lang-en">The truth is not reached by gross vision.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थूल दृष्टीने तत्त्व मिळत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रतिपत्तुम्</span>
+    <span class="word-iast">pratipattum</span>
+  </div>
+  <div><span class="word-grammar">infinitive of prati-√pad</span></div>
+  <div class="word-form">In this verse: प्रतिपत्तुम्</div>
+  <p class="word-meaning lang-en">to reach, to apprehend</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्त होण्यास; जाणण्यास</p>
+  <div class="word-usage">
+    <div class="deva">तत्त्वं प्रतिपत्तुं न शक्यम् ।</div>
+    <div class="usage-iast">tattvaṃ pratipattuṃ na śakyam.</div>
+    <div class="usage-meaning lang-en">The truth cannot be apprehended (grossly).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्व (स्थूलपणे) जाणता येत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्हति</span>
+    <span class="word-iast">arhati</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present of √arh</span></div>
+  <div class="word-form">In this verse: अर्हति</div>
+  <p class="word-meaning lang-en">is fit/able, can be (reached)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग्य आहे; शकते</p>
+  <div class="word-usage">
+    <div class="deva">न प्रतिपत्तुमर्हति तत्त्वम् ।</div>
+    <div class="usage-iast">na pratipattum arhati tattvam.</div>
+    <div class="usage-meaning lang-en">The truth cannot be reached.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्व प्राप्त होण्यास योग्य नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समाधि</span>
+    <span class="word-iast">samādhi</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · instrumental singular</span></div>
+  <div class="word-form">In this verse: समाधिना</div>
+  <p class="word-meaning lang-en">by means of samādhi</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समाधीने</p>
+  <div class="word-usage">
+    <div class="deva">समाधिना तत्त्वं ज्ञातव्यम् ।</div>
+    <div class="usage-iast">samādhinā tattvaṃ jñātavyam.</div>
+    <div class="usage-meaning lang-en">The truth is to be known through samādhi.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समाधीने तत्त्व जाणावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अत्यन्तसुसूक्ष्मवृत्ति</span>
+    <span class="word-iast">atyantasusūkṣmavṛtti</span>
+  </div>
+  <div><span class="word-grammar">compound noun · feminine · instrumental singular</span></div>
+  <div class="word-form">In this verse: अत्यन्तसुसूक्ष्मवृत्त्या</div>
+  <p class="word-meaning lang-en">by an extraordinarily fine mental state/vṛtti</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अत्यंत सुसूक्ष्म वृत्तीने</p>
+  <div class="word-usage">
+    <div class="deva">सुसूक्ष्मवृत्त्या समाधिः ।</div>
+    <div class="usage-iast">susūkṣmavṛttyā samādhiḥ.</div>
+    <div class="usage-meaning lang-en">Samādhi through an extra-fine vṛtti.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुसूक्ष्म वृत्तीने समाधी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञातव्य</span>
+    <span class="word-iast">jñātavya</span>
+  </div>
+  <div><span class="word-grammar">gerundive of √jñā · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: ज्ञातव्यम्</div>
+  <p class="word-meaning lang-en">to be known, accessible</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणावे</p>
+  <div class="word-usage">
+    <div class="deva">तत्त्वमार्यैर्ज्ञातव्यम् ।</div>
+    <div class="usage-iast">tattvam āryair jñātavyam.</div>
+    <div class="usage-meaning lang-en">The truth is to be known by the noble.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्व आर्यांनी जाणावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आर्य</span>
+    <span class="word-iast">ārya</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · instrumental plural</span></div>
+  <div class="word-form">In this verse: आर्यैः</div>
+  <p class="word-meaning lang-en">by noble souls</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आर्यांनी</p>
+  <div class="word-usage">
+    <div class="deva">आर्यैस्तत्त्वं ज्ञातव्यम् ।</div>
+    <div class="usage-iast">āryais tattvaṃ jñātavyam.</div>
+    <div class="usage-meaning lang-en">The truth is to be known by noble souls.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आर्यांनी तत्त्व जाणावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अतिशुद्धबुद्धि</span>
+    <span class="word-iast">atiśuddhabuddhi</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine · instrumental plural</span></div>
+  <div class="word-form">In this verse: अतिशुद्धबुद्धिभिः</div>
+  <p class="word-meaning lang-en">with perfectly pure minds/buddhis</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अतिशुद्ध बुद्धीच्या</p>
+  <div class="word-usage">
+    <div class="deva">शुद्धबुद्धिभिस्तत्त्वं ज्ञायते ।</div>
+    <div class="usage-iast">śuddhabuddhibhis tattvaṃ jñāyate.</div>
+    <div class="usage-meaning lang-en">The truth is known by pure-minded ones.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शुद्ध बुद्धीच्यांनी तत्त्व जाणले जाते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Subtlety is not smallness but fineness of approach: a gross, outgoing mind cannot register the Paramātman at all. Samādhi refines the vṛtti itself until the perfectly pure buddhi can know what was never an object.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सूक्ष्मता म्हणजे लहानपणा नव्हे, तर दृष्टिकोनाची सूक्ष्मता: स्थूल बहिर्मुख मन परमात्म्याला नोंदवूच शकत नाही. समाधी वृत्तीलाच इतके सूक्ष्म करतो की अतिशुद्ध बुद्धी कधीही विषय नसलेले जाणू शकते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>निर्गुणतयातीव सूक्ष्मं परं पञ्चकोशविलक्षणमात्मतत्त्वं त्रिविधपरिच्छेदरहितं स्वप्रकाश-सदानन्दरूपमात्मयाथात्म्यं स्थूलदृष्ट्या शरीरादि-स्थूलवस्तुविषयिण्या दृष्ट्याऽन्तःकरणवृत्त्या प्रतिपत्तुं व्याप्तुं नार्हति । अतिशुद्धबुद्धिभिः “ज्ञानमुत्पद्यते पुंसां क्षयात्पापस्य कर्मणः” “कषाये कर्मभिः पक्वे ततो ज्ञानं प्रवर्तते” “दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः” “ज्ञानप्रसादेन विशुद्धसत्त्वस्ततस्तु तं पश्यते निष्कलं ध्यायमानः” इत्यादिवचनानुसारेण निर्मलान्तःकरणैरार्यैः श्रुतिस्मृत्युक्तमार्गगैः समाधिनात्यन्तसुसूक्ष्मा प्रपञ्चाविषयकतयाखण्डाकारा या वृत्तिस्तया ज्ञातव्यं विषयीकर्तव्यम् ॥३६१॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>&#x27;The truth of the supreme Self, exceedingly subtle&#x27; through being without qualities, distinct from the five sheaths, free of the threefold delimitation, whose form is self-luminous ever-bliss — the real nature of the Self — &#x27;cannot be apprehended by gross sight&#x27;, cannot be compassed by a sight, a function of the inner organ, whose object is gross things, the body and the rest. &#x27;By noble ones of exceedingly pure intellect&#x27; — by those of stainless inner organ who follow the path stated in śruti and smṛti, in accordance with sayings such as &#x27;Knowledge arises for men through the wasting away of sinful action&#x27;, &#x27;When the taint is ripened by actions, then knowledge proceeds&#x27;, &#x27;It is seen by a keen intellect, subtle, by seers of the subtle&#x27;, &#x27;With being purified by the clarity of knowledge, then, meditating, he sees Him, partless&#x27; — &#x27;by samādhi&#x27;, by that function which is &#x27;exceedingly very subtle&#x27;, undivided in form through not taking the world as object, it is &#x27;to be known&#x27;, to be made an object of cognition.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;अतीव सूक्ष्मं परमात्मतत्त्वम्&#x27;: निर्गुण असल्यामुळे अत्यंत सूक्ष्म, पञ्चकोशविलक्षण, त्रिविधपरिच्छेदरहित, स्वप्रकाश-सदानन्दरूप असे आत्मयाथात्म्य &#x27;स्थूलदृष्ट्या प्रतिपत्तुं नार्हति&#x27;, शरीरादी स्थूल वस्तू विषय असलेल्या दृष्टिने, अन्तःकरणवृत्तीने, व्याप्त करता येत नाही. &#x27;अतिशुद्धबुद्धिभिः आर्यैः&#x27;: &#x27;ज्ञानमुत्पद्यते पुंसां क्षयात्पापस्य कर्मणः&#x27;, &#x27;कषाये कर्मभिः पक्वे ततो ज्ञानं प्रवर्तते&#x27;, &#x27;दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः&#x27;, &#x27;ज्ञानप्रसादेन विशुद्धसत्त्वस्ततस्तु तं पश्यते निष्कलं ध्यायमानः&#x27; इत्यादी वचनांनुसार निर्मलान्तःकरण असलेल्या, श्रुतिस्मृत्युक्त मार्गाने जाणाऱ्या आर्यांनी, &#x27;समाधिना अत्यन्तसुसूक्ष्मवृत्त्या&#x27;: प्रपञ्चाविषयक असल्यामुळे अखण्डाकार असलेली जी वृत्ती, तिने ते &#x27;ज्ञातव्यम्&#x27;, विषयीकर्तव्य आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Mūla-base trailing &#x27;यथा&#x27; after the translation is the incipit of v. 361, not part of 360. Vyākhyā recovery: No avataranika printed for Sringeri 361 in either witness; gloss only. OCR आर्यः read आर्यैः (verse lemma).</div>
+
+<div class="pagenav"><a href="verse-359.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 359</div></a><a class="next" href="verse-361.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 361</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

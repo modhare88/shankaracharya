@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 8 — Ādi Śaṅkarācārya: “अतो विमुक्त्यै प्रयतेत विद्वान्” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 8 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 8</span>
+</div>
+<h1>Verse 8</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="metre">Chandas &middot; <span class="deva">Upajāti</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अतो विमुक्त्यै प्रयतेत विद्वान्<br>संन्यस्तबाह्यार्थसुखस्पृहः सन् ।<br>सन्तं महान्तं समुपेत्य देशिकं<br>तेनोपदिष्टार्थसमाहितात्मा ॥</div>
+  <div class="verse-iast">ato vimuktyai prayateta vidvān<br>saṃnyastabāhyārthasukhaspṛhaḥ san /<br>santaṃ mahāntaṃ samupetya deśikaṃ<br>tenopadiṣṭārthasamāhitātmā //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अतः विमुक्त्यै प्रयतेत विद्वान्<br>संन्यस्त-बाह्य-अर्थ-सुख-स्पृहः सन् ।<br>सन्तम् महान्तम् समुपेत्य देशिकम्<br>तेन उपदिष्ट-अर्थ-समाहित-आत्मा ॥</div><div class="vig-iast">ataḥ vimuktyai prayateta vidvān<br>saṃnyasta-bāhya-artha-sukha-spṛhaḥ san /<br>santam mahāntam samupetya deśikam<br>tena upadiṣṭa-artha-samāhita-ātmā //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">अतः विद्वान् संन्यस्त-बाह्य-अर्थ-सुख-स्पृहः सन् सन्तम् महान्तम् देशिकम् समुपेत्य तेन उपदिष्ट-अर्थ-समाहित-आत्मा विमुक्त्यै प्रयतेत ॥</div><div class="vig-iast">ataḥ vidvān saṃnyasta-bāhya-artha-sukha-spṛhaḥ san santam mahāntam deśikam samupetya tena upadiṣṭa-artha-samāhita-ātmā vimuktyai prayateta ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Therefore the man of learning should strive his best for liberation, having renounced his desire for pleasures from external objects, duly approaching a good and generous preceptor, and fixing his mind on the truth inculcated by him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>म्हणून विद्वान मनुष्याने बाह्य विषयांच्या सुखाची इच्छा सोडून, सज्जन व उदार गुरूंकडे योग्य प्रकारे जाऊन आणि त्यांनी उपदेशलेल्या सत्यावर मन स्थिर करून मुक्तीसाठी सर्वतोपरी प्रयत्न करावा.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अतस्</span>
+    <span class="word-iast">atas</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  <div class="word-form">In this verse: अतः</div>
+  <p class="word-meaning lang-en">than this; hence, therefore</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>याहून; म्हणून</p>
+  <div class="word-usage">
+    <div class="deva">अतः सत्यं वद।</div>
+    <div class="usage-iast">ataḥ satyaṃ vada.</div>
+    <div class="usage-meaning lang-en">Therefore speak the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून सत्य बोल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विमुक्ति</span>
+    <span class="word-iast">vimukti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, dative singular</span></div>
+  <div class="word-form">In this verse: विमुक्त्यै</div>
+  <p class="word-meaning lang-en">liberation, complete release</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विमुक्ती, संपूर्ण मुक्ती</p>
+  <div class="word-usage">
+    <div class="deva">विमुक्त्यै प्रयतते साधकः।</div>
+    <div class="usage-iast">vimuktyai prayatate sādhakaḥ.</div>
+    <div class="usage-meaning lang-en">The seeker strives for liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधक मुक्तीसाठी प्रयत्न करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रयत्</span>
+    <span class="word-iast">prayat</span>
+  </div>
+  <div><span class="word-grammar">verb, प्र + √यत् &#x27;to strive earnestly&#x27;, optative 3rd singular</span></div>
+  <div class="word-form">In this verse: प्रयतेत</div>
+  <p class="word-meaning lang-en">should strive earnestly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वतोपरी प्रयत्न करावा</p>
+  <div class="word-usage">
+    <div class="deva">मुक्तये प्रयतेत विद्वान्।</div>
+    <div class="usage-iast">muktaye prayateta vidvān.</div>
+    <div class="usage-meaning lang-en">The learned should strive for liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्वानाने मुक्तीसाठी प्रयत्न करावा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्वस्</span>
+    <span class="word-iast">vidvas</span>
+  </div>
+  <div><span class="word-grammar">noun/adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: विद्वान्</div>
+  <p class="word-meaning lang-en">learned man, man of learning</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्वान मनुष्य</p>
+  <div class="word-usage">
+    <div class="deva">विद्वान् सत्यं जानाति।</div>
+    <div class="usage-iast">vidvān satyaṃ jānāti.</div>
+    <div class="usage-meaning lang-en">The learned man knows the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्वान सत्य जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संन्यस्त</span>
+    <span class="word-iast">saṃnyasta</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of सम् + नि + √अस् &#x27;to renounce&#x27;, in compound संन्यस्तबाह्यार्थसुखस्पृहः</span></div>
+  <div class="word-form">In this verse: संन्यस्त</div>
+  <p class="word-meaning lang-en">renounced, cast off</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोडलेला, त्यागलेला</p>
+  <div class="word-usage">
+    <div class="deva">संन्यस्तकामः शान्तो भवति।</div>
+    <div class="usage-iast">saṃnyastakāmaḥ śānto bhavati.</div>
+    <div class="usage-meaning lang-en">One who has renounced desire becomes calm.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामना सोडलेला शांत होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बाह्य</span>
+    <span class="word-iast">bāhya</span>
+  </div>
+  <div><span class="word-grammar">adjective, in compound</span></div>
+  <div class="word-form">In this verse: बाह्य</div>
+  <p class="word-meaning lang-en">external, outward</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाह्य, बाहेरचा</p>
+  <div class="word-usage">
+    <div class="deva">बाह्यं सुखं क्षणिकम्।</div>
+    <div class="usage-iast">bāhyaṃ sukhaṃ kṣaṇikam.</div>
+    <div class="usage-meaning lang-en">External pleasure is momentary.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाह्य सुख क्षणिक आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्थ</span>
+    <span class="word-iast">artha</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, in compounds बाह्यार्थ (external object) and उपदिष्टार्थ (truth taught)</span></div>
+  <div class="word-form">In this verse: अर्थ</div>
+  <p class="word-meaning lang-en">purpose, aim, true interest; object, matter, truth (by context)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्थ, हेतू, खरे हित; विषय, वस्तू, सत्य (संदर्भानुसार)</p>
+  <div class="word-usage">
+    <div class="deva">अर्थः धर्मेण साध्यः।</div>
+    <div class="usage-iast">arthaḥ dharmeṇa sādhyaḥ.</div>
+    <div class="usage-meaning lang-en">Wealth/aim is to be attained by dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्थ धर्माने साधावा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुख</span>
+    <span class="word-iast">sukha</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, in compound</span></div>
+  <div class="word-form">In this verse: सुख</div>
+  <p class="word-meaning lang-en">pleasure, happiness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख</p>
+  <div class="word-usage">
+    <div class="deva">सुखं मनसः शान्तौ।</div>
+    <div class="usage-iast">sukhaṃ manasaḥ śāntau.</div>
+    <div class="usage-meaning lang-en">Happiness lies in peace of mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख मनाच्या शांतीत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्पृह</span>
+    <span class="word-iast">spṛha</span>
+  </div>
+  <div><span class="word-grammar">adjective/noun, masculine, nominative singular in compound संन्यस्तबाह्यार्थसुखस्पृहः</span></div>
+  <div class="word-form">In this verse: स्पृहः</div>
+  <p class="word-meaning lang-en">desiring, longing for (desire)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इच्छा करणारा, तृष्णा</p>
+  <div class="word-usage">
+    <div class="deva">स्पृहा दुःखस्य मूलम्।</div>
+    <div class="usage-iast">spṛhā duḥkhasya mūlam.</div>
+    <div class="usage-meaning lang-en">Longing is the root of sorrow.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तृष्णा दुःखाचे मूळ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्</span>
+    <span class="word-iast">sat</span>
+  </div>
+  <div><span class="word-grammar">present participle of √अस्, m. nom. sg. (सन्, being); adjective/noun, m. acc. sg. (सन्तम्, the good sage)</span></div>
+  <div class="word-form">In this verse: सन् / सन्तम्</div>
+  <p class="word-meaning lang-en">true, real, good</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्, खरा, उत्तम</p>
+  <div class="word-usage">
+    <div class="deva">सत् एव नित्यम्।</div>
+    <div class="usage-iast">sat eva nityam.</div>
+    <div class="usage-meaning lang-en">The Real alone is eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत् हेच नित्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महत्</span>
+    <span class="word-iast">mahat</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: महान्तम्</div>
+  <p class="word-meaning lang-en">great, magnanimous</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महान, उदार</p>
+  <div class="word-usage">
+    <div class="deva">महान् गुरुः दयालुः।</div>
+    <div class="usage-iast">mahān guruḥ dayāluḥ.</div>
+    <div class="usage-meaning lang-en">The great guru is compassionate.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महान गुरू दयाळू असतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समुपेत्य</span>
+    <span class="word-iast">samupetya</span>
+  </div>
+  <div><span class="word-grammar">absolutive of सम् + उप + √इ &#x27;to approach duly&#x27;</span></div>
+  <div class="word-form">In this verse: समुपेत्य</div>
+  <p class="word-meaning lang-en">having duly approached</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग्य प्रकारे जाऊन, शरण जाऊन</p>
+  <div class="word-usage">
+    <div class="deva">गुरुं समुपेत्य पृच्छेत्।</div>
+    <div class="usage-iast">guruṃ samupetya pṛcchet.</div>
+    <div class="usage-meaning lang-en">Having approached the guru, one should ask.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूंकडे जाऊन विचारावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देशिक</span>
+    <span class="word-iast">deśika</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: देशिकम्</div>
+  <p class="word-meaning lang-en">teacher, preceptor, guide</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरू, मार्गदर्शक</p>
+  <div class="word-usage">
+    <div class="deva">देशिको मार्गं दर्शयति।</div>
+    <div class="usage-iast">deśiko mārgaṃ darśayati.</div>
+    <div class="usage-meaning lang-en">The teacher shows the path.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरू मार्ग दाखवतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, masculine, instrumental singular</span></div>
+  <div class="word-form">In this verse: तेन</div>
+  <p class="word-meaning lang-en">that, him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो, त्याला</p>
+  <div class="word-usage">
+    <div class="deva">तं गुरुं नमामि।</div>
+    <div class="usage-iast">taṃ guruṃ namāmi.</div>
+    <div class="usage-meaning lang-en">I bow to that guru.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या गुरूंना मी वंदन करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपदिष्ट</span>
+    <span class="word-iast">upadiṣṭa</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of उप + √दिश् &#x27;to teach&#x27;, in compound उपदिष्टार्थसमाहितात्मा</span></div>
+  <div class="word-form">In this verse: उपदिष्ट</div>
+  <p class="word-meaning lang-en">taught, inculcated</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपदेशलेला</p>
+  <div class="word-usage">
+    <div class="deva">उपदिष्टं सत्यं ध्यायेत्।</div>
+    <div class="usage-iast">upadiṣṭaṃ satyaṃ dhyāyet.</div>
+    <div class="usage-meaning lang-en">One should meditate on the truth taught.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपदेशलेल्या सत्याचे ध्यान करावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समाहित</span>
+    <span class="word-iast">samāhita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of सम् + आ + √धा, in compound</span></div>
+  <div class="word-form">In this verse: समाहित</div>
+  <p class="word-meaning lang-en">collected, fixed, absorbed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समाहित, स्थिर केलेला</p>
+  <div class="word-usage">
+    <div class="deva">समाहितं मनः शान्तम्।</div>
+    <div class="usage-iast">samāhitaṃ manaḥ śāntam.</div>
+    <div class="usage-meaning lang-en">A collected mind is calm.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समाहित मन शांत असते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular in compound उपदिष्टार्थसमाहितात्मा</span></div>
+  <div class="word-form">In this verse: आत्मा</div>
+  <p class="word-meaning lang-en">the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा नित्यः शुद्धः।</div>
+    <div class="usage-iast">ātmā nityaḥ śuddhaḥ.</div>
+    <div class="usage-meaning lang-en">The Self is eternal and pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा नित्य व शुद्ध आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>After the negations comes the positive discipline: renounce craving for external pleasure, approach a true teacher, and let the mind rest on the truth taught. Learning alone is not enough; it must become striving, and striving must be guided. The guru is approached not for information but for a word that can settle the whole inner life. Samāhita, collectedness upon the taught truth, is the bridge from hearing to realization.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नकारांनंतर सकारात्मक साधना येते : बाह्य सुखाची तृष्णा सोडा, खऱ्या गुरूंकडे जा आणि उपदेशलेल्या सत्यावर मन स्थिर करा. केवळ विद्वत्ता पुरेशी नाही; ती प्रयत्नात बदलायला हवी आणि प्रयत्नाला मार्गदर्शन हवे. गुरूंकडे माहितीसाठी नव्हे, तर संपूर्ण अंतर्जीवन स्थिर करू शकणाऱ्या शब्दासाठी जायचे असते. उपदेशलेल्या सत्यावरील समाहितता हा श्रवणापासून साक्षात्काराकडे जाणारा पूल आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>विद्वानिति नित्यानित्यविवेकः कथितः, “ये हि संस्पर्शजा भोगा दुःखयोनय एव ते । आद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः ॥” इति गीतासु बुधशब्देनार्थस्यास्य सूचितत्वात् । वैषयिकसुखस्यानित्यत्वं द्योतयति बाह्यार्थेति । अर्थानां बाह्यत्वेनागन्तुकतया सार्वदिकत्वाभावात् तत्प्रयोज्यसुखाविर्भावस्यापि तादृशत्वम् इति । अतो विवेकिना पुरुषधौरेयेण तत्र स्पृहा त्यक्तव्येति प्रयत्नप्रकारं प्रथममाह संन्यस्तबाह्यार्थसुखस्पृहः सन्निति । बाह्याश्च तेऽर्थाश्च बाह्यार्थाः, तैः सुखं बाह्यार्थसुखम्, तस्मिन् स्पृहा बाह्यार्थसुखस्पृहा, संन्यस्ता येन इति ऐहिकामुष्मिकफलभोगविरागः कथितः । तेन श्रुतिस्मृत्युक्तकर्मणां निष्कामानुष्ठानेन नितान्तनिर्मलीकृतस्वान्तत्वमुक्तप्रायम् । अविवेकिनो विषयलोलुपस्यास्तित्वमपि दुर्लभमिति सूचयति सन्निति, “आचार्यवान् पुरुषो वेद” “आचार्याद्धैव विद्या विदिता साधिष्ठं प्रापत्” इति श्रुतेः, अतीन्द्रियस्यात्मैक्यस्य गुरुं विनाधिगन्तुमशक्यत्वात् पूर्वोक्तरीत्या महापुरुषसंश्रयः कर्तव्य इत्याह सन्तमित्यादिना ।</p><p>अस्तीति सन्, तमित्यर्थः, “अस्ति ब्रह्मेति चेद्वेद सन्तमेनं ततो विदुः” “सदेव सोम्येदमग्र आसीत्” “यो वै भूमा तदमृतम् अथान्यदार्तम्” “सत्यं ज्ञानमनन्तं ब्रह्म” “नासतो विद्यते भावो नाभावो विद्यते सतः । उभयोरपि दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः ॥” इत्यादिश्रुतिस्मृतिभ्यः कालत्रयाबाध्यत्वरूपास्तित्वस्य ब्रह्मण्येव सत्त्वात् । देशिकस्य तथात्वं “ब्रह्मविद् ब्रह्मैव भवति” इति श्रुत्या तदभिन्नत्वात् । तेनासद्भ्योऽनात्मभ्यः सुतरां निवृत्ताभिमानत्वरूपा ब्रह्मनिष्ठा सूचिता भवति । “तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत् समित्पाणिः श्रोत्रियं ब्रह्मनिष्ठम्” “अनन्यप्रोक्ते गतिरत्र नास्ति अणीयान् ह्यतर्क्यमणुप्रमाणात्” इत्यादिश्रुतिभ्यस्तादृशादेव गुरोः संशयभावनादिरहितशुद्धात्मबोधस्य सम्भवात् । युक्तं चैतत्, लोकेऽप्यस्माभिरदृष्टो मार्गो दृष्टतन्मार्गैः किल बोधनीयः, स्वयमेव कथंचिल्लब्धोऽपि संशयो दृष्टतत्त्वैः किल निरसनीयो भवति । तत्र शुकजनकसंवादः प्रमाणम् । जन्मान्तरकृतसुकृतपरिपाकवशात् स्वयं ज्ञातज्ञेयोऽपि पित्रानुशिष्टोऽपि महानुभाविनो जनकस्य वैदेहस्य वचनात् किल ब्रह्मणि विश्रान्तमानसोऽभूच्छुक इति हि वासिष्ठादौ स्मर्यते । तथाच सद्रूपब्रह्माभिन्नत्वात् सद्रूपत्वं देशिकस्य । अत एव महत्त्वं विवेचितकोशपञ्चकत्वादपरिच्छिन्नत्वम् । यद्वा शास्त्रोक्तसमस्तसद्गुणमण्डितत्वम्, वक्ष्यते हि “श्रोत्रियोऽवृजिनोऽकामहतो यो ब्रह्मविदुत्तमः । अहेतुकदयासिन्धुर्बन्धुरानमतां सताम् ॥ ब्रह्मण्युपरतः शान्तो निरिन्धन इवानलः” इत्यादिगुणजातम् । शिष्येभ्यो ज्ञानं दिशतीति देशिकः, तं समुपेत्य यथाविधि उपसद्य, तेन गुरुणा उपदिष्टो योऽर्थो ब्रह्मरूपस्तत्प्राप्तिप्रकाररूपश्च, तत्रैव सम्यगाहित आत्मान्तःकरणं येन तादृशः सन् विमुक्त्यै प्रयतेतेत्यनेन मुक्तीच्छां विना तत्र प्रयत्नासम्भवान्मुमुक्षुत्वं ध्वनितम् । उपदिष्टार्थसमाहितात्मेत्यनेन सततं ब्रह्मसमाहितमानसत्वस्य सर्वकर्मसंन्यासं विनासम्भवाद् विवेकिना विरक्तेन स्वरूपतः सकलकर्मसंन्यासपुरस्सरं ब्रह्मनिष्ठं गुरुमुपसद्य सर्वदा ब्रह्मविचारः कर्तव्य इत्युक्तं भवति ।</p></div><div class="lang-en"><div class="trans-label">English</div><p>By “vidvān” discrimination between the eternal and the non-eternal is stated, since this meaning is indicated in the Gītā by the word “budha” in “the enjoyments born of sense-contact are only sources of sorrow; they have beginning and end, O Kaunteya, the wise man does not delight in them.” “External objects” indicates the impermanence of sense-pleasure: since objects, being external and adventitious, are not ever-present, the manifestation of pleasure produced by them is of the same kind. Hence the discriminating man, foremost among men, should abandon desire for that; the manner of striving is stated first in “having renounced desire for pleasure from external objects.” Those that are external and are objects are external objects; pleasure from them is external-object pleasure; desire for that is desire for external-object pleasure; one by whom that is renounced — by this, dispassion toward enjoyment of fruits here and hereafter is stated. By that, an inner organ made utterly pure by desireless performance of the karmas taught in śruti and smṛti is as good as stated. “San” (being) indicates that even the existence of the undiscriminating man greedy for objects is hard to affirm; since, by the śruti “a man who has a teacher knows” and “knowledge known from a teacher alone attains its best,” the oneness of the Self, beyond the senses, cannot be attained without a guru, resort to a great person is to be made in the manner stated before: this he says by “santam” and the rest.</p><p>“Sat” means “is”; “santam” means him. From śruti and smṛti such as “if one knows ‘Brahman is,’ they know him as sat,” “Existence alone, my dear, was this in the beginning,” “what is the Infinite, that is immortal; what is other is perishable,” “Brahman is truth, knowledge, infinite,” and “of the unreal there is no being, of the real there is no non-being; the conclusion of both is seen by the seers of truth,” existence in the form of unsublatability in the three times belongs to Brahman alone. The teacher is of that nature, being non-different from it by the śruti “the knower of Brahman becomes Brahman itself.” By that, abiding in Brahman in the form of identification wholly withdrawn from the unreal not-Self is indicated. From śruti such as “for knowing that, one should approach a guru alone, fuel in hand, learned in śruti and abiding in Brahman” and “there is no way here when taught by one who is not other; it is subtler than the subtle, not to be reached by reasoning,” pure knowledge of the Self, free of doubt and contrary notion, is possible only from such a guru. And this is reasonable: in the world too, a road unseen by us must be shown by those who have seen that road, and doubt, even about what is somehow found by oneself, must be removed by those who have seen the truth. The dialogue of Śuka and Janaka is authority here. Though Śuka had himself known what is to be known by the ripening of merit done in another birth, and though instructed by his father, his mind came to rest in Brahman by the words of the greatly experienced Janaka, king of Videha — so it is remembered in the Vāsiṣṭha and elsewhere. Thus the teacher is of the nature of sat, being non-different from Brahman of the nature of sat. Hence “greatness” is unlimitedness, through having discriminated the five sheaths; or it is being adorned with all the good qualities taught in śāstra, for the set of qualities will be stated: “learned in śruti, sinless, untouched by desire, who is the best knower of Brahman, an ocean of causeless compassion, a friend of the good who bow to him, withdrawn in Brahman, calm, like a fire without fuel.” He is a deśika because he points out knowledge to disciples. Having duly approached and attended on him, and being one whose Self, the inner organ, is well placed in that very matter taught by the guru, which is of the nature of Brahman and of the way to attain it, one should strive for liberation: by this, longing for liberation is suggested, since without desire for liberation effort toward it is impossible. By “whose mind is concentrated on the matter taught,” since a mind constantly concentrated on Brahman is impossible without renunciation of all karma, it is stated that the discriminating, dispassionate man should, with renunciation of all karma in its very form, attend on a guru abiding in Brahman and at all times inquire into Brahman.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>“विद्वान्” याने नित्यानित्यविवेक सांगितला आहे, कारण “संस्पर्शापासून जन्मलेले भोग दुःखाचेच कारण आहेत; ते आद्यन्तवंत आहेत, हे कौन्तेया, बुध त्यांत रमत नाही” यातील गीतेतील “बुध” शब्दाने हा अर्थ सूचित केला आहे. “बाह्यार्थ” याने वैषयिक सुखाचे अनित्यत्व द्योतित केले आहे: अर्थ बाह्य व आगन्तुक असल्यामुळे सार्वकालिक नसतात, म्हणून त्यांच्यापासून होणारे सुखाचे प्रकटीकरणही तसेच असते. म्हणून विवेकी पुरुषश्रेष्ठाने त्याबद्दलची स्पृहा त्यजावी; प्रयत्नाचा प्रकार प्रथम “संन्यस्तबाह्यार्थसुखस्पृहः सन्” याने सांगितला आहे. जे बाह्य व अर्थ ते बाह्यार्थ; त्यांच्यापासून सुख म्हणजे बाह्यार्थसुख; त्यात स्पृहा म्हणजे बाह्यार्थसुखस्पृहा; ती ज्याने संन्यस्त केली आहे — याने ऐहिक व आमुष्मिक फलभोगाविषयी वैराग्य सांगितले आहे. त्याने श्रुतिस्मृत्युक्त कर्मांच्या निष्काम अनुष्ठानाने अन्तःकरण अत्यंत निर्मळ झाले असणे जवळजवळ सांगितलेच आहे. अविवेकी, विषयलोलुप मनुष्याचे अस्तित्वही दुर्लभ आहे हे “सन्” याने सूचित केले आहे; “आचार्यवान् पुरुषो वेद”, “आचार्याद्धैव विद्या विदिता साधिष्ठं प्रापत्” या श्रुतीनुसार अतीन्द्रिय आत्मैक्य गुरुंशिवाय प्राप्त होणे अशक्य असल्यामुळे पूर्वोक्त रीतीने महापुरुषसंश्रय करावा हे “सन्तम्” इत्यादींनी सांगितले आहे.</p><p>“सत्” म्हणजे “आहे”; “सन्तम्” म्हणजे त्याला. “अस्ति ब्रह्मेति चेद्वेद सन्तमेनं ततो विदुः”, “सदेव सोम्येदमग्र आसीत्”, “यो वै भूमा तदमृतम् अथान्यदार्तम्”, “सत्यं ज्ञानमनन्तं ब्रह्म”, “नासतो विद्यते भावो नाभावो विद्यते सतः । उभयोरपि दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः” इत्यादी श्रुतिस्मृतींवरून कालत्रयाबाध्यत्वरूप अस्तित्व केवळ ब्रह्मातच आहे. “ब्रह्मविद् ब्रह्मैव भवति” या श्रुतीने त्याहून अभिन्न असल्यामुळे देशिकही तसाच आहे. त्याने असत् अनात्म्यांपासून अभिमान पूर्णपणे निवृत्त झालेला ब्रह्मनिष्ठारूप भाव सूचित होतो. “तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत् समित्पाणिः श्रोत्रियं ब्रह्मनिष्ठम्”, “अनन्यप्रोक्ते गतिरत्र नास्ति अणीयान् ह्यतर्क्यमणुप्रमाणात्” इत्यादी श्रुतींवरून अशाच गुरूकडून संशयभावनादींविरहित शुद्ध आत्मबोध संभवतो. आणि हे युक्तही आहे: लोकातही आपण न पाहिलेला मार्ग तो मार्ग पाहिलेल्यांनीच दाखवावा लागतो, आणि स्वतः कसेबसे मिळाले तरी संशय तत्त्व पाहिलेल्यांनीच दूर करावा लागतो. येथे शुकजनकसंवाद प्रमाण आहे. जन्मान्तरी केलेल्या सुकृताच्या परिपाकाने शुकाने स्वतः ज्ञेय जाणले असले व पित्याने उपदेश केला असला तरी महानुभावी वैदेह जनकाच्या वचनाने त्याचे मन ब्रह्मात विश्रान्त झाले असे वासिष्ठादींत स्मरण आहे. त्याप्रमाणे सद्रूप ब्रह्माहून अभिन्न असल्यामुळे देशिक सद्रूप आहे. म्हणूनच “महत्त्व” म्हणजे कोशपञ्चकाचे विवेचन केल्यामुळे अपरिच्छिन्नत्व; किंवा शास्त्रोक्त सर्व सद्गुणांनी मण्डित असणे, कारण “श्रोत्रियोऽवृजिनोऽकामहतो यो ब्रह्मविदुत्तमः । अहेतुकदयासिन्धुर्बन्धुरानमतां सताम् ॥ ब्रह्मण्युपरतः शान्तो निरिन्धन इवानलः” असा गुणसमूह पुढे सांगितला जाईल. शिष्यांना ज्ञान दाखवतो म्हणून देशिक. त्याला यथाविधि उपसदन करून, गुरुने उपदिष्ट अर्थात, जो ब्रह्मरूप व त्याच्या प्राप्तीच्या प्रकाररूप आहे, त्यातच आत्मा म्हणजे अन्तःकरण सम्यक् ठेवलेला असा होऊन विमुक्तीसाठी प्रयत्न करावा: याने मुमुक्षुत्व ध्वनित होते, कारण मुक्तीच्या इच्छेशिवाय तिच्यासाठी प्रयत्न अशक्य आहे. “उपदिष्टार्थसमाहितात्मा” याने, सतत ब्रह्मसमाहित मन सर्वकर्मसंन्यासाशिवाय अशक्य असल्यामुळे, विवेकी विरक्ताने स्वरूपतः सकलकर्मसंन्यासपूर्वक ब्रह्मनिष्ठ गुरूला उपसदन करून सर्वदा ब्रह्मविचार करावा असे सांगितले आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda&#x27;s note: &#x27;duly&#x27; — that is, according to the prescribed mode (vide Muṇḍaka I.ii.12). The characteristics of a qualified Guru are given later on in śloka (verse) 33. The pādas count 11/11/12/11 syllables; metre is given as Upajāti. Vyākhyā recovery: Śṛṅgeri verse reads tenopadiṣṭārthasamīhitātmā (OCR both witnesses); gloss itself uses samāhita — kept verse reading in crux only, gloss as printed.; OCR अस्ती सन् read अस्तीति सन्.</div>
+
+<div class="pagenav"><a href="verse-7.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 7</div></a><a class="next" href="verse-9.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 9</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

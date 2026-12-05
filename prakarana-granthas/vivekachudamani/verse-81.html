@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 81 — Ādi Śaṅkarācārya: “विषमविषयमार्गैर्गच्छतोऽनच्छबुद्धेः” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 81 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 81</span>
+</div>
+<h1>Verse 81</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Mālinī (15 × 4)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">विषमविषयमार्गैर्गच्छतोऽनच्छबुद्धेः<br>प्रतिपदमभियातो मृत्युरप्येष विद्धि ।<br>हितसुजनगुरूक्त्या गच्छतः स्वस्य युक्त्या<br>प्रभवति फलसिद्धिः सत्यमित्येव विद्धि ॥</div>
+  <div class="verse-iast">viṣamaviṣayamārgair gacchato&#x27;nacchabuddheḥ<br>pratipadam abhiyāto mṛtyur apy eṣa viddhi /<br>hitasujanagurūktyā gacchataḥ svasya yuktyā<br>prabhavati phalasiddhiḥ satyam ity eva viddhi //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">विषमविषयमार्गैः गच्छतः अनच्छबुद्धेः ।<br>प्रतिपदम् अभियातः मृत्युः अपि एषः विद्धि ।<br>हितसुजनगुरूक्त्या गच्छतः स्वस्य युक्त्या ।<br>प्रभवति फलसिद्धिः सत्यम् इति एव विद्धि ॥</div><div class="vig-iast">viṣamaviṣayamārgaiḥ gacchataḥ anacchabuddheḥ /<br>pratipadam abhiyātaḥ mṛtyuḥ api eṣaḥ viddhi /<br>hitasujanagurūktyā gacchataḥ svasya yuktyā /<br>prabhavati phalasiddhiḥ satyam iti eva viddhi //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">विषमविषयमार्गैः गच्छतः अनच्छबुद्धेः प्रतिपदम् एषः मृत्युः अभियातः अपि विद्धि । हितसुजनगुरूक्त्या स्वस्य युक्त्या गच्छतः फलसिद्धिः प्रभवति । सत्यम् इति एव विद्धि ॥</div><div class="vig-iast">viṣamaviṣayamārgaiḥ gacchataḥ anacchabuddheḥ pratipadam eṣaḥ mṛtyuḥ abhiyātaḥ api viddhi | hitasujanagurūktyā svasya yuktyā gacchataḥ phalasiddhiḥ prabhavati | satyam iti eva viddhi ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Know that death quickly overtakes the stupid man who walks along the dreadful ways of sense-pleasure; whereas one who walks in accordance with the instructions of a well-wishing and worthy Guru, as also with his own reasoning, achieves his end — know this to be true.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विषयसुखांच्या भयंकर मार्गांनी चालणाऱ्या मूढ मनुष्याला मृत्यू पावलोपावली गाठतो, हे जाण; तर हितचिंतक व योग्य गुरूंच्या उपदेशानुसार आणि स्वतःच्या युक्तीनुसार चालणारा आपले उद्दिष्ट साधतो — हे सत्य आहे, असे जाण.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विषमविषयमार्ग</span>
+    <span class="word-iast">viṣamaviṣayamārga</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · instrumental plural</span></div>
+  <div class="word-form">In this verse: विषमविषयमार्गैः</div>
+  <p class="word-meaning lang-en">by/along the dreadful ways of sense-objects</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषयांच्या भयंकर मार्गांनी</p>
+  <div class="word-usage">
+    <div class="deva">विषमविषयमार्गैः न गच्छेत् ।</div>
+    <div class="usage-iast">viṣamaviṣayamārgaiḥ na gacchet.</div>
+    <div class="usage-meaning lang-en">One should not walk along the dreadful sense-ways.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषयांच्या भयंकर मार्गांनी जाऊ नये.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गच्छत्</span>
+    <span class="word-iast">gacchat</span>
+  </div>
+  <div><span class="word-grammar">present participle of √gam · masculine · genitive singular</span></div>
+  <div class="word-form">In this verse: गच्छतः</div>
+  <p class="word-meaning lang-en">of one who walks/goes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चालणाऱ्याचा; जाणाऱ्याचा</p>
+  <div class="word-usage">
+    <div class="deva">गुरुमार्गेण गच्छतः फलं सिद्ध्यति ।</div>
+    <div class="usage-iast">gurumārgeṇa gacchataḥ phalaṃ siddhyati.</div>
+    <div class="usage-meaning lang-en">For one walking by the guru&#x27;s path the fruit is attained.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरुमार्गाने चालणाऱ्याला फल मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनच्छबुद्धि</span>
+    <span class="word-iast">anacchabuddhi</span>
+  </div>
+  <div><span class="word-grammar">compound adjective (bahuvrīhi) · masculine · genitive singular</span></div>
+  <div class="word-form">In this verse: अनच्छबुद्धेः</div>
+  <p class="word-meaning lang-en">of one whose intellect is impure, of the stupid man</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अशुद्ध बुद्धीच्या माणसाचा; मूढाचा</p>
+  <div class="word-usage">
+    <div class="deva">अनच्छबुद्धेः मृत्युर्अभियातः ।</div>
+    <div class="usage-iast">anacchabuddheḥ mṛtyur abhiyātaḥ.</div>
+    <div class="usage-meaning lang-en">Death has overtaken the impure-minded man.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अशुद्ध बुद्धीच्या माणसाला मृत्यूने गाठले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रतिपदम्</span>
+    <span class="word-iast">pratipadam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (adverbial compound)</span></div>
+  <div class="word-form">In this verse: प्रतिपदम्</div>
+  <p class="word-meaning lang-en">at every step</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पावलोपावली</p>
+  <div class="word-usage">
+    <div class="deva">प्रतिपदं मृत्युर्भयम् ।</div>
+    <div class="usage-iast">pratipadaṃ mṛtyur bhayam.</div>
+    <div class="usage-meaning lang-en">At every step there is fear of death.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पावलोपावली मृत्यूचे भय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभियात</span>
+    <span class="word-iast">abhiyāta</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of abhi-√yā · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: अभियातः</div>
+  <p class="word-meaning lang-en">has come upon, has overtaken</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गाठलेला; जवळ आलेला</p>
+  <div class="word-usage">
+    <div class="deva">मृत्युरभियातो मूढम् ।</div>
+    <div class="usage-iast">mṛtyur abhiyāto mūḍham.</div>
+    <div class="usage-meaning lang-en">Death has overtaken the fool.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मृत्यूने मूढाला गाठले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मृत्यु</span>
+    <span class="word-iast">mṛtyu</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: मृत्युः</div>
+  <p class="word-meaning lang-en">death</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मृत्यू</p>
+  <div class="word-usage">
+    <div class="deva">मृत्युर्न प्रतीक्षते ।</div>
+    <div class="usage-iast">mṛtyur na pratīkṣate.</div>
+    <div class="usage-meaning lang-en">Death does not wait.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मृत्यू थांबत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: अपि</div>
+  <p class="word-meaning lang-en">also, even, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुद्धा; देखील</p>
+  <div class="word-usage">
+    <div class="deva">मृत्युरपि अभियातः ।</div>
+    <div class="usage-iast">mṛtyur api abhiyātaḥ.</div>
+    <div class="usage-meaning lang-en">Death too has overtaken him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मृत्यूनेही त्याला गाठले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतद्</span>
+    <span class="word-iast">etad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: एषः</div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा</p>
+  <div class="word-usage">
+    <div class="deva">एष मृत्युर्विद्धि ।</div>
+    <div class="usage-iast">eṣa mṛtyur viddhi.</div>
+    <div class="usage-meaning lang-en">Know this death.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा मृत्यू जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्</span>
+    <span class="word-iast">vid</span>
+  </div>
+  <div><span class="word-grammar">verb · 2nd person singular imperative</span></div>
+  <div class="word-form">In this verse: विद्धि</div>
+  <p class="word-meaning lang-en">know! understand!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाण</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं विद्धि ।</div>
+    <div class="usage-iast">satyaṃ viddhi.</div>
+    <div class="usage-meaning lang-en">Know the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हितसुजनगुरूक्ति</span>
+    <span class="word-iast">hitasujanagurūkti</span>
+  </div>
+  <div><span class="word-grammar">compound noun · feminine · instrumental singular</span></div>
+  <div class="word-form">In this verse: हितसुजनगुरूक्त्या</div>
+  <p class="word-meaning lang-en">by the instruction of a well-wishing and worthy guru</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हितचिंतक व योग्य गुरूंच्या उपदेशाने</p>
+  <div class="word-usage">
+    <div class="deva">हितसुजनगुरूक्त्या मार्गो ज्ञायते ।</div>
+    <div class="usage-iast">hitasujanagurūktyā mārgo jñāyate.</div>
+    <div class="usage-meaning lang-en">The path is known through the worthy guru&#x27;s instruction.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग्य गुरूंच्या उपदेशाने मार्ग कळतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्व</span>
+    <span class="word-iast">sva</span>
+  </div>
+  <div><span class="word-grammar">pronoun/adjective · masculine · genitive singular</span></div>
+  <div class="word-form">In this verse: स्वस्य</div>
+  <p class="word-meaning lang-en">of one&#x27;s own</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःच्या</p>
+  <div class="word-usage">
+    <div class="deva">स्वस्य युक्त्या विचारयेत् ।</div>
+    <div class="usage-iast">svasya yuktyā vicārayet.</div>
+    <div class="usage-meaning lang-en">One should reflect by one&#x27;s own reasoning.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःच्या युक्तीने विचार करावा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युक्ति</span>
+    <span class="word-iast">yukti</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · instrumental singular</span></div>
+  <div class="word-form">In this verse: युक्त्या</div>
+  <p class="word-meaning lang-en">by reasoning, by right argument</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युक्तीने; तर्काने</p>
+  <div class="word-usage">
+    <div class="deva">युक्त्या तत्त्वं निर्णीयते ।</div>
+    <div class="usage-iast">yuktyā tattvaṃ nirṇīyate.</div>
+    <div class="usage-meaning lang-en">The truth is determined by reasoning.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युक्तीने तत्त्व निश्चित होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रभू</span>
+    <span class="word-iast">prabhū</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present</span></div>
+  <div class="word-form">In this verse: प्रभवति</div>
+  <p class="word-meaning lang-en">arises, comes about, is achieved</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उद्भवते; साध्य होते</p>
+  <div class="word-usage">
+    <div class="deva">फलसिद्धिः प्रभवति ।</div>
+    <div class="usage-iast">phalasiddhiḥ prabhavati.</div>
+    <div class="usage-meaning lang-en">Attainment of the fruit comes about.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फलसिद्धी होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">फलसिद्धि</span>
+    <span class="word-iast">phalasiddhi</span>
+  </div>
+  <div><span class="word-grammar">compound noun · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: फलसिद्धिः</div>
+  <p class="word-meaning lang-en">attainment of the end/fruit</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फलसिद्धी; उद्दिष्टपूर्ती</p>
+  <div class="word-usage">
+    <div class="deva">फलसिद्धिर्गुरुकृपया ।</div>
+    <div class="usage-iast">phalasiddhir gurukṛpayā.</div>
+    <div class="usage-meaning lang-en">Attainment comes by the guru&#x27;s grace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फलसिद्धी गुरुकृपेने होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्य</span>
+    <span class="word-iast">satya</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: सत्यम्</div>
+  <p class="word-meaning lang-en">truth; true</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य</p>
+  <div class="word-usage">
+    <div class="deva">सत्यमिति विद्धि ।</div>
+    <div class="usage-iast">satyam iti viddhi.</div>
+    <div class="usage-meaning lang-en">Know it to be true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सत्य आहे असे जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: इति</div>
+  <p class="word-meaning lang-en">thus, that (quotative)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे; म्हणून</p>
+  <div class="word-usage">
+    <div class="deva">सत्यमित्येव ।</div>
+    <div class="usage-iast">satyam ity eva.</div>
+    <div class="usage-meaning lang-en">&#x27;It is true&#x27; — just so.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;हे सत्य आहे&#x27; असेच.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable emphatic particle</span></div>
+  <div class="word-form">In this verse: एव</div>
+  <p class="word-meaning lang-en">indeed, just, only</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च; खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">सत्यमेव जयते ।</div>
+    <div class="usage-iast">satyam eva jayate.</div>
+    <div class="usage-meaning lang-en">Truth alone triumphs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्याचाच विजय होतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Two roads are set side by side: the sense-road, where death meets the impure-minded at every step, and the road of the guru&#x27;s word tested by one&#x27;s own reasoning. Guidance and independent enquiry are not rivals here; together they make the fruit certain.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दोन मार्ग शेजारी ठेवले आहेत: विषयांचा मार्ग, जिथे अशुद्ध बुद्धीच्या माणसाला मृत्यू पावलोपावली भेटतो, आणि गुरुवचनाचा मार्ग, जो स्वतःच्या युक्तीने तपासला जातो. मार्गदर्शन व स्वतंत्र विचार येथे प्रतिस्पर्धी नाहीत; दोन्ही मिळून फल निश्चित करतात.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>&#x27;यस्त्वविज्ञानवान् भवत्यमनस्कः सदाऽशुचिः । न स तत्पदमाप्नोति संसारं चाधिगच्छति । यस्तु विज्ञानवान् भवति समनस्कः सदा शुचिः । स तु तत्पदमाप्नोति यस्माद् भूयो न जायते&#x27; इति कठोपनिषत्प्रतिपादितमर्थं पूर्वोक्तश्लोकद्वयसारं क्रोडीकृत्योपदिशति । विषमेति ।</p><p>विषमो बहुविधविक्षेपहेतुरत्यन्तदुःखजटिलः यो विषयः शब्दादिः स एव मार्गः, &#x27;विषयांस्तेषु गोचरान्&#x27; इति कठश्रुतेः, तत्र गच्छतस्तत एवानच्छबुद्धेरशुद्धमनस्कस्य, यदि शुद्धं मनोऽवश्यं विचारशीलं विषयेभ्यो निवर्तते । रजस्तमोभूयिष्ठत्वादेव विचारासमर्थम्, &#x27;यथा व्यालगलस्थोऽपि भेको दंशानपेक्षते, तथा कालाहिना ग्रस्तो लोको भोगानशाश्वतान्&#x27; इत्युक्तरीत्या विषयप्रवणता तस्येति भावः । एतादृशाशुद्धमनस्कस्य प्रतिपदमभिघातः सर्वदापि दृढदुःखसंयोगः, एषोऽनुभवसिद्धो मृत्युरपि सिद्धो मृत्यु्घटितः संसार इत्यर्थः । &#x27;मन एव मनुष्याणां कारणं बन्धमोक्षयोः । बन्धाय विषयासक्तं मुक्त्यै निर्विषयं स्मृतम्&#x27; इति वचनस्य पूर्वमुदाहृतत्वात् । स्मर्यते हि गीतासु &#x27;ध्यायतो विषयान् पुंसः सङ्गस्तेषूपजायते । सङ्गात् सञ्जायते कामः कामात् क्रोधोऽभिजायते । क्रोधाद् भवति सम्मोहः सम्मोहात् स्मृतिविभ्रमः । स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात् प्रणश्यति&#x27; इति । तत्र कथितः प्रणाशो णश अदर्शने इति धातुना प्रतीयमानः स्वस्वरूपासाक्षात्कार एव वात्र मृत्युपदार्थः । कामस्यैव कुत्रचिदभिहतस्य क्रोधात्मना परिणममानत्वात् तत्रोक्तः कामाभिघात एव वात्रापि प्रतिपदमभिघात इत्यत्रार्थः । लोके यथेच्छा तथा विषयानुभवस्य सुदुर्लभत्वात्, जातायामिच्छायामभिहन्यमानायामविचारयितुः पुरुषस्य क्रोधादिक्रमेण प्रणाश एवेति भावः ।</p><p>एवमविरक्तस्य जायमानं फलमुक्त्वा विरक्तस्य तदाह हितसुजनगुरूक्त्येत्यादिना । हिताः श्रेयस्कामिनोऽत एव सुजनाः सत्पुरुषा मित्रादयस्तेषां गुरोश्चोक्त्या, गुरोस्तु हितत्वं सुजनत्वं च सिद्धमेव । गुरुलाभपर्यन्तं सुजनोक्तिः, ततः गुरूक्तिरिति विभागः । यद्वा हिता सर्वदा श्रेयोहेतुभूता सुजनानां गुरोश्च या उक्तिस्तया, तदुक्त्या स्वस्य युक्त्या तदनुसार्यूहापोहेन च गच्छतः, &#x27;पण्डितो मेधावी गन्धारानेवोपसंपद्येत, एवमेवेहाचार्यवान् पुरुषो वेद&#x27; इति श्रुतेरिति भावः । श्रेयोमार्ग एव गच्छतः फलसिद्धिः परमपुरुषार्थभूतमोक्षप्राप्तिः प्रभवति प्रकर्षेण निष्प्रत्यूहं भवति । सत्यमित्येव विद्ध्यत्र विषये ईषदपि शङ्कां मा कार्षीरिति भावः ॥८३॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>Gathering together the meaning taught in the Kaṭha Upaniṣad — &#x27;But he who is without understanding, unmindful and always impure, does not attain that abode and goes to saṃsāra; but he who has understanding, is mindful and always pure, attains that abode from which he is not born again&#x27; — which is the essence of the two preceding verses, he teaches it, beginning &#x27;uneven&#x27;.</p><p>&#x27;Uneven&#x27; is that sense-object, sound and the rest, which causes manifold distraction and is beset with extreme sorrow; that itself is the &#x27;road&#x27;, according to the Kaṭha śruti &#x27;the sense-objects as their ranges&#x27;. For one &#x27;going&#x27; there, and for that very reason &#x27;of impure understanding&#x27;, of impure mind — if the mind were pure it would necessarily be given to reflection and turn away from sense-objects; only from preponderance of rajas and tamas is it incapable of reflection, and in the manner stated, &#x27;As a frog even in a serpent&#x27;s throat looks for gnats, so a man seized by the serpent of Time looks for impermanent enjoyments&#x27;, his inclination is toward sense-objects: this is the purport. For such a one of impure mind there is &#x27;a blow at every step&#x27;, constant conjunction with firm sorrow; &#x27;this death too is established&#x27;, established by experience — saṃsāra fraught with death is the meaning. For the saying has been cited before: &#x27;Mind alone is the cause of men&#x27;s bondage and liberation; attached to sense-objects it is remembered as for bondage, free of sense-objects as for liberation.&#x27; And it is remembered in the Gītā: &#x27;For a man dwelling on sense-objects attachment to them arises; from attachment desire is born, from desire anger arises; from anger comes delusion, from delusion confusion of memory; from loss of memory, destruction of understanding; from destruction of understanding he perishes.&#x27; The perishing spoken of there, understood through the root ṇaś in the sense of non-seeing, is precisely non-realisation of one&#x27;s own nature, or that is the thing meant by &#x27;death&#x27; here. Or, since desire itself, thwarted somewhere, turns into anger, the thwarting of desire spoken of there is itself here too the meaning of &#x27;a blow at every step&#x27;. Since in the world experience of sense-objects as one wishes is very hard to obtain, when a desire that has arisen is thwarted, for the unreflecting man there is only perishing through anger and the rest in sequence — this is the purport.</p><p>Having thus stated the fruit that arises for the non-dispassionate, he states that for the dispassionate, beginning &#x27;by the words of well-wishing good people and the guru&#x27;. &#x27;Well-wishing&#x27; are those who desire another&#x27;s welfare, and therefore &#x27;good people&#x27;, true persons, friends and the like; &#x27;by their words and the guru&#x27;s&#x27; — the guru&#x27;s well-wishing and goodness are indeed established. The division is: the good people&#x27;s words until the guru is obtained, thereafter the guru&#x27;s words. Or rather, the words of good people and of the guru which are well-wishing, always a cause of welfare; by those words, and &#x27;by his own reasoning&#x27;, by deliberation in accordance with them, for one &#x27;going&#x27; — according to the śruti &#x27;A learned, intelligent man would reach the Gandhāras; just so here a man who has a teacher knows&#x27;: this is the purport. For one going only on the path of welfare, &#x27;attainment of the fruit&#x27;, attainment of liberation which is the supreme human end, &#x27;comes to be&#x27;, comes to be eminently, without obstacle. &#x27;Know it to be true indeed&#x27;: do not entertain even a slight doubt in this matter — this is the purport.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;यस्त्वविज्ञानवान् भवत्यमनस्कः सदाऽशुचिः । न स तत्पदमाप्नोति संसारं चाधिगच्छति । यस्तु विज्ञानवान् भवति समनस्कः सदा शुचिः । स तु तत्पदमाप्नोति यस्माद् भूयो न जायते&#x27; या कठोपनिषदात प्रतिपादित अर्थाला, जो पूर्वोक्त दोन श्लोकांचा सार आहे, एकत्र करून &#x27;विषम&#x27; इत्यादीने उपदेश करतात.</p><p>&#x27;विषमः&#x27; म्हणजे बहुविध विक्षेपाचे कारण व अत्यंत दुःखाने जटिल असा जो शब्दादी विषय, तोच &#x27;मार्गः&#x27;, &#x27;विषयांस्तेषु गोचरान्&#x27; या कठश्रुतीनुसार; तेथे &#x27;गच्छतः&#x27; जाणाऱ्याचा, म्हणूनच &#x27;अनच्छबुद्धेः&#x27; अशुद्ध मनस्काचा — मन शुद्ध असते तर ते अवश्य विचारशील होऊन विषयांपासून निवृत्त झाले असते; रजस्तमोभूयिष्ठतेमुळेच ते विचारास असमर्थ आहे, &#x27;यथा व्यालगलस्थोऽपि भेको दंशानपेक्षते, तथा कालाहिना ग्रस्तो लोको भोगानशाश्वतान्&#x27; या उक्त रीतीने त्याची विषयप्रवणता आहे, असा भाव आहे. अशा अशुद्ध मनस्काचा &#x27;प्रतिपदमभिघातः&#x27; सर्वदाही दृढ दुःखसंयोग आहे; &#x27;एष मृत्युरपि सिद्धः&#x27; अनुभवसिद्ध, मृत्यु्घटित संसार, असा अर्थ आहे. कारण &#x27;मन एव मनुष्याणां कारणं बन्धमोक्षयोः । बन्धाय विषयासक्तं मुक्त्यै निर्विषयं स्मृतम्&#x27; हे वचन पूर्वी उद्धृत केले आहे. गीतेतही स्मरण आहे: &#x27;ध्यायतो विषयान् पुंसः सङ्गस्तेषूपजायते । सङ्गात् सञ्जायते कामः कामात् क्रोधोऽभिजायते । क्रोधाद् भवति सम्मोहः सम्मोहात् स्मृतिविभ्रमः । स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात् प्रणश्यति&#x27;. तेथे सांगितलेला प्रणाश णश अदर्शने या धातूने प्रतीत होणारा स्वस्वरूपाचा असाक्षात्कारच आहे, किंवा तोच येथे मृत्युपदार्थ आहे. किंवा कामच कोठेतरी अभिहत होऊन क्रोधरूपाने परिणत होत असल्यामुळे तेथे सांगितलेला कामाभिघातच येथेही &#x27;प्रतिपदमभिघातः&#x27; याचा अर्थ आहे. लोकांत इच्छेनुसार विषयानुभव सुदुर्लभ असल्यामुळे उत्पन्न झालेली इच्छा अभिहत झाली असता अविचारी पुरुषाचा क्रोधादी क्रमाने प्रणाशच होतो, असा भाव आहे.</p><p>अशा प्रकारे अविरक्ताला होणारे फल सांगून विरक्ताचे ते &#x27;हितसुजनगुरूक्त्या&#x27; इत्यादीने सांगतात. &#x27;हिताः&#x27; श्रेयाची इच्छा करणारे, म्हणूनच &#x27;सुजनाः&#x27; सत्पुरुष, मित्रादी; त्यांच्या व गुरूच्या &#x27;उक्त्या&#x27;; गुरूचे हितत्व व सुजनत्व सिद्धच आहे. गुरुलाभापर्यंत सुजनोक्ती, त्यानंतर गुरूक्ती असा विभाग आहे. किंवा हिता, सर्वदा श्रेयाचे कारण असलेली सुजनांची व गुरूची जी उक्ती तिने, त्या उक्तीने व &#x27;स्वस्य युक्त्या&#x27; तदनुसारी ऊहापोहाने &#x27;गच्छतः&#x27; जाणाऱ्याची, &#x27;पण्डितो मेधावी गन्धारानेवोपसंपद्येत, एवमेवेहाचार्यवान् पुरुषो वेद&#x27; या श्रुतीनुसार, असा भाव आहे. श्रेयोमार्गानेच जाणाऱ्याची &#x27;फलसिद्धिः&#x27; परमपुरुषार्थभूत मोक्षप्राप्ती &#x27;प्रभवति&#x27; प्रकर्षाने निष्प्रत्यूह होते. &#x27;सत्यमित्येव विद्धि&#x27; या विषयी ईषतही शंका करू नकोस, असा भाव आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda reading gurūktyā (गुरूक्त्या) retained against the base text&#x27;s guruktyā. Vyākhyā recovery: OCR णद अदने read णश अदर्शने (dhātupāṭha + sense); स्मयते हि गतासू read स्मर्यते हि गीतासु.</div>
+
+<div class="pagenav"><a href="verse-80.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 80</div></a><a class="next" href="verse-82.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 82</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

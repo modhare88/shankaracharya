@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 23 — Ādi Śaṅkarācārya: “विषयेभ्यः परावर्त्य स्थापनं स्वस्वगोलके ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 23 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 23</span>
+</div>
+<h1>Verse 23</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="metre">Chandas &middot; <span class="deva">Anuṣṭubh (8 × 6; three half-verses)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">विषयेभ्यः परावर्त्य स्थापनं स्वस्वगोलके ।<br>उभयेषामिन्द्रियाणां स दमः परिकीर्तितः ।<br>बाह्यानालम्बनं वृत्तेरेषोपरतिरुत्तमा ॥</div>
+  <div class="verse-iast">viṣayebhyaḥ parāvartya sthāpanaṃ svasvagolake |<br>ubhayeṣām indriyāṇāṃ sa damaḥ parikīrtitaḥ |<br>bāhyānālambanaṃ vṛtter eṣoparatir uttamā ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">विषयेभ्यः परावर्त्य स्थापनम् स्व-स्व-गोलके ।<br>उभयेषाम् इन्द्रियाणाम् सः दमः परिकीर्तितः ।<br>बाह्य-अनालम्बनम् वृत्तेः एषा उपरतिः उत्तमा ॥</div><div class="vig-iast">viṣayebhyaḥ parāvartya sthāpanam sva-sva-golake |<br>ubhayeṣām indriyāṇām saḥ damaḥ parikīrtitaḥ |<br>bāhya-anālambanam vṛtteḥ eṣā uparatiḥ uttamā ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">उभयेषाम् इन्द्रियाणाम् विषयेभ्यः परावर्त्य स्वस्वगोलके स्थापनम् सः दमः परिकीर्तितः । वृत्तेः बाह्यानालम्बनम् एषा उत्तमा उपरतिः (अस्ति) ॥</div><div class="vig-iast">ubhayeṣām indriyāṇām viṣayebhyaḥ parāvartya svasvagolake sthāpanam saḥ damaḥ parikīrtitaḥ | vṛtteḥ bāhyānālambanam eṣā uttamā uparatiḥ (asti) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Turning both kinds of sense-organs away from sense-objects and placing them in their respective centres, is called Dama or self-control. The best Uparati or self-withdrawal consists in the mind-function ceasing to be affected by external objects.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दोन्ही प्रकारच्या इंद्रियांना विषयांपासून परतवून त्यांच्या-त्यांच्या केंद्रात स्थापणे म्हणजे दम किंवा इंद्रियनिग्रह. वृत्तीचे बाह्य वस्तूंचा आधार न घेणे ही उत्तम उपरती किंवा आत्मनिवृत्ती होय.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विषय</span>
+    <span class="word-iast">viṣaya</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · ablative plural</span></div>
+  <div class="word-form">In this verse: विषयेभ्यः</div>
+  <p class="word-meaning lang-en">from sense-objects</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषयांपासून</p>
+  <div class="word-usage">
+    <div class="deva">विषयेभ्यः इन्द्रियाणि निवर्तन्ताम् ।</div>
+    <div class="usage-iast">viṣayebhyaḥ indriyāṇi nivartantām.</div>
+    <div class="usage-meaning lang-en">May the senses turn away from sense-objects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रिये विषयांपासून परतवोत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परावर्त्य</span>
+    <span class="word-iast">parāvartya</span>
+  </div>
+  <div><span class="word-grammar">absolutive (parā-√vṛt, causative)</span></div>
+  <div class="word-form">In this verse: परावर्त्य</div>
+  <p class="word-meaning lang-en">having turned away</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परतवून</p>
+  <div class="word-usage">
+    <div class="deva">मनः परावर्त्य आत्मनि स्थापय ।</div>
+    <div class="usage-iast">manaḥ parāvartya ātmani sthāpaya.</div>
+    <div class="usage-meaning lang-en">Turn the mind away and fix it on the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन परतवून आत्म्यात स्थिर कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थापन</span>
+    <span class="word-iast">sthāpana</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: स्थापनम्</div>
+  <p class="word-meaning lang-en">placing, fixing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थापणे</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियाणां स्थापनं दमः ।</div>
+    <div class="usage-iast">indriyāṇāṃ sthāpanaṃ damaḥ.</div>
+    <div class="usage-meaning lang-en">Fixing the senses is self-control.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियांचे स्थापण म्हणजे दम.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वस्वगोलक</span>
+    <span class="word-iast">svasvagolaka</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine/neuter · locative singular</span></div>
+  <div class="word-form">In this verse: स्वस्वगोलके</div>
+  <p class="word-meaning lang-en">in their respective centres</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांच्या-त्यांच्या केंद्रात</p>
+  <div class="word-usage">
+    <div class="deva">स्वस्वगोलके इन्द्रियं तिष्ठतु ।</div>
+    <div class="usage-iast">svasvagolake indriyaṃ tiṣṭhatu.</div>
+    <div class="usage-meaning lang-en">Let each sense rest in its own centre.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रत्येक इंद्रिय आपल्या केंद्रात राहो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उभय</span>
+    <span class="word-iast">ubhaya</span>
+  </div>
+  <div><span class="word-grammar">pronoun/adjective · genitive plural</span></div>
+  <div class="word-form">In this verse: उभयेषाम्</div>
+  <p class="word-meaning lang-en">of both kinds</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोन्ही प्रकारच्या</p>
+  <div class="word-usage">
+    <div class="deva">उभयेषाम् इन्द्रियाणां निग्रहः कार्यः ।</div>
+    <div class="usage-iast">ubhayeṣām indriyāṇāṃ nigrahaḥ kāryaḥ.</div>
+    <div class="usage-meaning lang-en">Both kinds of senses should be restrained.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोन्ही प्रकारच्या इंद्रियांचा निग्रह करावा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्रिय</span>
+    <span class="word-iast">indriya</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · genitive plural</span></div>
+  <div class="word-form">In this verse: इन्द्रियाणाम्</div>
+  <p class="word-meaning lang-en">of the sense-organs</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियांचा</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियाणां जयः दुर्लभः ।</div>
+    <div class="usage-iast">indriyāṇāṃ jayaḥ durlabhaḥ.</div>
+    <div class="usage-meaning lang-en">Victory over the senses is rare.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियविजय दुर्लभ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: सः</div>
+  <p class="word-meaning lang-en">that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">सः साधकः धन्यः ।</div>
+    <div class="usage-iast">saḥ sādhakaḥ dhanyaḥ.</div>
+    <div class="usage-meaning lang-en">Blessed is that seeker.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो साधक धन्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दम</span>
+    <span class="word-iast">dama</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: दमः</div>
+  <p class="word-meaning lang-en">self-control</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दम, इंद्रियनिग्रह</p>
+  <div class="word-usage">
+    <div class="deva">दमः शमस्य सहायकः ।</div>
+    <div class="usage-iast">damaḥ śamasya sahāyakaḥ.</div>
+    <div class="usage-meaning lang-en">Self-control aids calmness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दम शमाला साहाय्यक आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिकीर्तित</span>
+    <span class="word-iast">parikīrtita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: परिकीर्तितः</div>
+  <p class="word-meaning lang-en">is declared, is called</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हटला आहे</p>
+  <div class="word-usage">
+    <div class="deva">एष धर्मः परिकीर्तितः ।</div>
+    <div class="usage-iast">eṣa dharmaḥ parikīrtitaḥ.</div>
+    <div class="usage-meaning lang-en">This is declared to be dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा धर्म म्हटला आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बाह्यानालम्बन</span>
+    <span class="word-iast">bāhyānālambana</span>
+  </div>
+  <div><span class="word-grammar">compound noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: बाह्यानालम्बनम्</div>
+  <p class="word-meaning lang-en">not depending on external objects</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाह्य आधार न घेणे</p>
+  <div class="word-usage">
+    <div class="deva">बाह्यानालम्बनम् उपरतिः ।</div>
+    <div class="usage-iast">bāhyānālambanam uparatiḥ.</div>
+    <div class="usage-meaning lang-en">Non-dependence on externals is withdrawal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाह्य आधार न घेणे म्हणजे उपरती.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वृत्ति</span>
+    <span class="word-iast">vṛtti</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · genitive singular</span></div>
+  <div class="word-form">In this verse: वृत्तेः</div>
+  <p class="word-meaning lang-en">of the mind-function</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वृत्तीचे</p>
+  <div class="word-usage">
+    <div class="deva">वृत्तेः निरोधः योगः ।</div>
+    <div class="usage-iast">vṛtteḥ nirodhaḥ yogaḥ.</div>
+    <div class="usage-meaning lang-en">Restraint of the mind-function is yoga.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वृत्तिनिरोध म्हणजे योग.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतद्</span>
+    <span class="word-iast">etad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: एषा</div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही</p>
+  <div class="word-usage">
+    <div class="deva">एषा उत्तमा गतिः ।</div>
+    <div class="usage-iast">eṣā uttamā gatiḥ.</div>
+    <div class="usage-meaning lang-en">This is the highest course.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही उत्तम गती आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपरति</span>
+    <span class="word-iast">uparati</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: उपरतिः</div>
+  <p class="word-meaning lang-en">self-withdrawal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपरती, निवृत्ती</p>
+  <div class="word-usage">
+    <div class="deva">उपरतिः शान्तिं ददाति ।</div>
+    <div class="usage-iast">uparatiḥ śāntiṃ dadāti.</div>
+    <div class="usage-meaning lang-en">Withdrawal gives peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपरती शांती देते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उत्तम</span>
+    <span class="word-iast">uttama</span>
+  </div>
+  <div><span class="word-grammar">adjective · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: उत्तमा</div>
+  <p class="word-meaning lang-en">best, highest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्तम</p>
+  <div class="word-usage">
+    <div class="deva">उत्तमा भक्तिः दुर्लभा ।</div>
+    <div class="usage-iast">uttamā bhaktiḥ durlabhā.</div>
+    <div class="usage-meaning lang-en">The highest devotion is rare.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्तम भक्ती दुर्लभ आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Dama withdraws both kinds of sense-organs from their objects and settles them in their own centres; uparati goes further, when the mind-function itself no longer leans on external things. Control of the senses ripens into inner withdrawal.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दम दोन्ही प्रकारच्या इंद्रियांना विषयांपासून परतवून त्यांच्या केंद्रात स्थिर करतो; उपरती त्याहून पुढे जाते — वृत्तीच बाह्य वस्तूंचा आधार घेत नाही. इंद्रियनिग्रह अंतर्निवृत्तीत परिणत होतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>दमं निरूपयति विषयेभ्य इति । मनसो विषयविचारसामर्थ्यसत्त्वात् स्वत एव विरज्येत्युक्तम् । बाह्येन्द्रियाणां श्रोत्रादीनां ज्ञानकरणानां वागादीनां कर्मकरणानां च स्वतस्तत्र सामर्थ्याभावात् प्रग्रहस्थानीयेन मनसाश्वस्थानीयानां बहिरिन्द्रियाणां शब्दादिरूपविषममार्गेभ्यः परावर्त्य पराङ्मुखीकृत्य स्वस्वगोलके कर्णशष्कुलीवदनादिदेशेषु स्थापनमुपरतव्यापारतासम्पादनं यत् स दमः परिकीर्तितः । मनआदीनां प्रग्रहादिरूपत्वं कठोपनिषद्युक्तम् “आत्मानं रथिनं विद्धि शरीरं रथमेव तु । बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च ॥ इन्द्रियाणि हयानाहुर्विषयांस्तेषु गोचरान्” इति । मार्गानित्यर्थः ।</p><p>दमरूपबहिरिन्द्रियनिग्रहसाध्यामुपरतिमाह बाह्येति । तटाकोदकस्य तटाकच्छिद्रद्वारा निर्गत्य यथा क्षेत्राद्यात्मना परिणामः, एवमन्तःस्थस्य मनसः श्रोत्रादिच्छिद्रद्वारा बहिरागत्य शब्दादिविषयाकारेण परिणामरूपा वृत्तिर्जायते । निगृहीतेषु च बहिरिन्द्रियेष्वन्तःस्थं मनो न बाह्याकारेण परिणमत इति भावः ।</p></div><div class="lang-en"><div class="trans-label">English</div><p>He determines dama by “from objects.” Since the mind has capacity for inquiry into objects, “having become dispassionate” was said of itself. Since the external senses, the instruments of knowledge beginning with hearing and the instruments of action beginning with speech, have of themselves no capacity there, turning back the external senses, which are in the place of horses, by the mind, which is in the place of reins, from the uneven paths of the form of sound and the rest, making them outward-averted, and placing them in their own spheres, places such as the ear-conch and mouth, accomplishing cessation of their activity — that is proclaimed as dama. That mind and the rest are of the form of reins and the rest is stated in the Kaṭha Upaniṣad: “Know the Self as the rider, the body as the chariot; know intellect as charioteer and mind as reins; the senses they call horses, objects their paths.” “Paths” is the meaning.</p><p>He states withdrawal, accomplishable by restraint of the external senses in the form of dama, by “external.” As tank-water, going out through a hole in the tank, transforms into the form of a field and the rest, so a modification of the inner mind arises, coming out through holes such as hearing and transforming into the form of objects such as sound. And when the external senses are restrained, the inner mind does not transform into external form: this is the sense.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>“विषयेभ्यः” याने दम निरूपित करतो. मनाला विषयविचारसामर्थ्य असल्यामुळे “विरज्य” हे स्वतःच सांगितले आहे. श्रोत्रादी ज्ञानकरण व वागादी कर्मकरण असलेल्या बाह्येन्द्रियांना स्वतः तेथे सामर्थ्य नसल्यामुळे, प्रग्रहस्थानीय मनाने अश्वस्थानीय बहिरिन्द्रियांना शब्दादीरूप विषम मार्गांपासून परावर्तित करून, पराङ्मुख करून, स्वस्वगोलकात, कर्णशष्कुली, वदनादी देशांत स्थापन करणे, उपरतव्यापारता संपादन करणे, जो तो दम परिकीर्तित आहे. मनादींचे प्रग्रहादीरूपत्व कठोपनिषदात सांगितले आहे: “आत्मानं रथिनं विद्धि शरीरं रथमेव तु । बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च ॥ इन्द्रियाणि हयानाहुर्विषयांस्तेषु गोचरान्”. “मार्गान्” असा अर्थ आहे.</p><p>“बाह्य” याने दमरूप बहिरिन्द्रियनिग्रहाने साध्य उपरती सांगतो. तटाकोदकाचा तटाकच्छिद्राद्वारा निर्गम होऊन क्षेत्रादी आत्म्याने परिणाम होतो, तशी अन्तःस्थ मनाची श्रोत्रादी छिद्रांद्वारा बाहेर येऊन शब्दादी विषयाकाराने परिणामरूप वृत्ती जन्मते. बहिरिन्द्रिये निगृहीत झाली असता अन्तःस्थ मन बाह्याकाराने परिणत होत नाही असा भाव आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda&#x27;s note: &#x27;both kinds&#x27; means the organs of knowledge and those of action. The verse as numbered by Madhavananda/GRETIL has three half-verses (dama and uparati in one numbered unit). Vyākhyā recovery: Madhavananda v.23 is split in Śṛṅgeri into v.23 (dama) and v.24 (uparati, bāhyānālambanaṃ...); both glosses filed here, sringeri_number 23. Hence Madhavananda 24-26 = Śṛṅgeri 25-27.; Intro lines for both halves included in respective paragraphs.</div>
+
+<div class="pagenav"><a href="verse-22.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 22</div></a><a class="next" href="verse-24.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 24</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

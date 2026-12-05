@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 214 — Ādi Śaṅkarācārya: “सर्वे येनानुभूयन्ते यः स्वयं नानुभूयते ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 214 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 214</span>
+</div>
+<h1>Verse 214</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Anuṣṭubh (8 × 4)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">सर्वे येनानुभूयन्ते यः स्वयं नानुभूयते ।<br>तमात्मानं वेदितारं विद्धि बुद्ध्या सुसूक्ष्मया ॥</div>
+  <div class="verse-iast">sarve yenānubhūyante yaḥ svayaṃ nānubhūyate |<br>tam ātmānaṃ veditāraṃ viddhi buddhyā susūkṣmayā ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सर्वे येन अनुभूयन्ते यः स्वयम् न अनुभूयते ।<br>तम् आत्मानम् वेदितारम् विद्धि बुद्ध्या सुसूक्ष्मया ॥</div><div class="vig-iast">sarve yena anubhūyante yaḥ svayam na anubhūyate |<br>tam ātmānam veditāram viddhi buddhyā susūkṣmayā ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">येन सर्वे अनुभूयन्ते, यः स्वयं न अनुभूयते, तम् आत्मानं वेदितारं सुसूक्ष्मया बुद्ध्या विद्धि ॥</div><div class="vig-iast">yena sarve anubhūyante, yaḥ svayaṃ na anubhūyate, tam ātmānaṃ veditāraṃ susūkṣmayā buddhyā viddhi ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>—but which Itself is not perceived, know thou that Ātman—the Knower—through the sharpest intellect.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>—पण जो स्वतः अनुभवला जात नाही, त्या आत्म्याला, ज्ञात्याला, अत्यंत सूक्ष्म बुद्धीने जाण.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">pronoun/adjective · masculine · nominative plural</span></div>
+  <div class="word-form">In this verse: सर्वे</div>
+  <p class="word-meaning lang-en">all (modifications)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+  <div class="word-usage">
+    <div class="deva">सर्वे येनानुभूयन्ते ।</div>
+    <div class="usage-iast">sarve yenānubhūyante.</div>
+    <div class="usage-meaning lang-en">All are perceived by which.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व ज्याच्यामुळे अनुभवले जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यद्</span>
+    <span class="word-iast">yad</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun · masculine · instrumental singular</span></div>
+  <div class="word-form">In this verse: येन</div>
+  <p class="word-meaning lang-en">by which/whom</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याच्यामुळे</p>
+  <div class="word-usage">
+    <div class="deva">येन सर्वेऽनुभूयन्ते ।</div>
+    <div class="usage-iast">yena sarve &#x27;nubhūyante.</div>
+    <div class="usage-meaning lang-en">By which all are perceived.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याच्यामुळे सर्व अनुभवले जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुभू</span>
+    <span class="word-iast">anubhū</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person plural present passive</span></div>
+  <div class="word-form">In this verse: अनुभूयन्ते</div>
+  <p class="word-meaning lang-en">are perceived/experienced</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुभवले जातात</p>
+  <div class="word-usage">
+    <div class="deva">विकाराः येनानुभूयन्ते ।</div>
+    <div class="usage-iast">vikārā yenānubhūyante.</div>
+    <div class="usage-meaning lang-en">Modifications are perceived by which.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विकार ज्याच्यामुळे अनुभवले जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यद्</span>
+    <span class="word-iast">yad</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: यः</div>
+  <p class="word-meaning lang-en">who, which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो</p>
+  <div class="word-usage">
+    <div class="deva">यः स्वयं नानुभूयते ।</div>
+    <div class="usage-iast">yaḥ svayaṃ nānubhūyate.</div>
+    <div class="usage-meaning lang-en">Who itself is not perceived.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो स्वतः अनुभवला जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वयम्</span>
+    <span class="word-iast">svayam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this verse: स्वयम्</div>
+  <p class="word-meaning lang-en">itself, oneself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतः</p>
+  <div class="word-usage">
+    <div class="deva">यः स्वयं न दृश्यते ।</div>
+    <div class="usage-iast">yaḥ svayaṃ na dṛśyate.</div>
+    <div class="usage-meaning lang-en">Who itself is not seen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो स्वतः दिसत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable negative particle</span></div>
+  <div class="word-form">In this verse: न</div>
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही</p>
+  <div class="word-usage">
+    <div class="deva">स्वयं नानुभूयते ।</div>
+    <div class="usage-iast">svayaṃ nānubhūyate.</div>
+    <div class="usage-meaning lang-en">Itself is not perceived.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतः अनुभवला जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुभू</span>
+    <span class="word-iast">anubhū</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present passive</span></div>
+  <div class="word-form">In this verse: अनुभूयते</div>
+  <p class="word-meaning lang-en">is perceived</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुभवला जातो</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा नानुभूयते वस्तुवत् ।</div>
+    <div class="usage-iast">ātmā nānubhūyate vastuvat.</div>
+    <div class="usage-meaning lang-en">The Ātman is not perceived like an object.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा वस्तूसारखा अनुभवला जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · masculine · accusative singular</span></div>
+  <div class="word-form">In this verse: तम्</div>
+  <p class="word-meaning lang-en">that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या</p>
+  <div class="word-usage">
+    <div class="deva">तमात्मानं विद्धि ।</div>
+    <div class="usage-iast">tam ātmānaṃ viddhi.</div>
+    <div class="usage-meaning lang-en">Know that Ātman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या आत्म्याला जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · accusative singular</span></div>
+  <div class="word-form">In this verse: आत्मानम्</div>
+  <p class="word-meaning lang-en">the Ātman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्याला</p>
+  <div class="word-usage">
+    <div class="deva">आत्मानं वेदितारं विद्धि ।</div>
+    <div class="usage-iast">ātmānaṃ veditāraṃ viddhi.</div>
+    <div class="usage-meaning lang-en">Know the Ātman, the Knower.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्याला, ज्ञात्याला, जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेदितृ</span>
+    <span class="word-iast">veditṛ</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · accusative singular</span></div>
+  <div class="word-form">In this verse: वेदितारम्</div>
+  <p class="word-meaning lang-en">the Knower</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञात्याला</p>
+  <div class="word-usage">
+    <div class="deva">वेदितारमात्मानं विद्धि ।</div>
+    <div class="usage-iast">veditāram ātmānaṃ viddhi.</div>
+    <div class="usage-meaning lang-en">Know the Ātman, the Knower.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञात्या आत्म्याला जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्</span>
+    <span class="word-iast">vid</span>
+  </div>
+  <div><span class="word-grammar">verb · 2nd person singular imperative</span></div>
+  <div class="word-form">In this verse: विद्धि</div>
+  <p class="word-meaning lang-en">know thou</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाण</p>
+  <div class="word-usage">
+    <div class="deva">तमात्मानं विद्धि ।</div>
+    <div class="usage-iast">tam ātmānaṃ viddhi.</div>
+    <div class="usage-meaning lang-en">Know that Ātman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या आत्म्याला जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धि</span>
+    <span class="word-iast">buddhi</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · instrumental singular</span></div>
+  <div class="word-form">In this verse: बुद्ध्या</div>
+  <p class="word-meaning lang-en">through/by the intellect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धीने</p>
+  <div class="word-usage">
+    <div class="deva">सुसूक्ष्मया बुद्ध्या विद्धि ।</div>
+    <div class="usage-iast">susūkṣmayā buddhyā viddhi.</div>
+    <div class="usage-meaning lang-en">Know through the sharpest intellect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अत्यंत सूक्ष्म बुद्धीने जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुसूक्ष्म</span>
+    <span class="word-iast">susūkṣma</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · feminine · instrumental singular</span></div>
+  <div class="word-form">In this verse: सुसूक्ष्मया</div>
+  <p class="word-meaning lang-en">sharpest, most subtle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अत्यंत सूक्ष्म</p>
+  <div class="word-usage">
+    <div class="deva">सुसूक्ष्मया बुद्ध्यात्मा ज्ञेयः ।</div>
+    <div class="usage-iast">susūkṣmayā buddhyātmā jñeyaḥ.</div>
+    <div class="usage-meaning lang-en">The Ātman is to be known by the sharpest intellect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अत्यंत सूक्ष्म बुद्धीने आत्मा जाणावा.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The answer to the void: that by which all modifications and their absence are perceived, itself unperceived as an object, is the Ātman the Knower. It is known not by turning it into a seen thing but by the sharpest intellect recognizing the seer in every seeing.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शून्याला उत्तर: ज्याच्यामुळे सर्व विकार व त्यांचा अभाव अनुभवले जातात, जो स्वतः वस्तू म्हणून अनुभवला जात नाही, तो आत्मा, ज्ञाता, आहे. त्याला दृश्य वस्तू बनवून नव्हे, तर अत्यंत सूक्ष्म बुद्धीने प्रत्येक पाहण्यातील द्रष्ट्याला ओळखून जाणायचे आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>एते सर्वे येनानुभूयन्ते पूर्वमनुभूतास्तादात्म्येन, इदानीं पृथक्तया तदभावो वा अनुभूयते । यः स्वयं नानुभूयते तं वेदितारं सर्वसाक्षिणं सुसूक्ष्मया बुद्ध्या एकाग्रया अनन्यविषयकया वृत्त्या आत्मानं विद्धि जानीहि ॥२१६॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>&#x27;All these by whom are experienced&#x27; — previously experienced through identity, now their absence is experienced separately, or else — &#x27;who himself is not experienced&#x27;, &#x27;that knower&#x27;, the witness of all, &#x27;know&#x27;, understand, &#x27;as the Self by a very subtle understanding&#x27;, by a one-pointed modification having no other object.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;एते सर्वे येनानुभूयन्ते&#x27; — पूर्वी तादात्म्याने अनुभूत, आता पृथकतेने त्यांचा अभाव अनुभूत होतो, किंवा — &#x27;यः स्वयं नानुभूयते&#x27; &#x27;तं वेदितारम्&#x27; सर्वसाक्षीला &#x27;सुसूक्ष्मया बुद्ध्या&#x27; एकाग्र, अनन्यविषयक वृत्तीने &#x27;आत्मानं विद्धि&#x27; जाण.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Completes the sentence begun in v.213; Madhavananda translates 213-214 together (portion here). His notes: the Ātman as eternal subject must always remain, else knowledge is impossible — as a screen for cinema pictures; &#x27;through the sharpest intellect&#x27; echoes Kaṭha I.iii.12. Vyākhyā recovery: Joint gloss Sr215-216; see v.213 crux. Gloss-end numeral OCR ॥२१९॥ read ॥२१६॥.</div>
+
+<div class="pagenav"><a href="verse-213.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 213</div></a><a class="next" href="verse-215.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 215</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

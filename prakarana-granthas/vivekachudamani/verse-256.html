@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 256 — Ādi Śaṅkarācārya: “षड्भिरूर्मिभिरयोगि योगिहृद्-” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 256 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 256</span>
+</div>
+<h1>Verse 256</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Rathoddhatā (11 × 4)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">षड्भिरूर्मिभिरयोगि योगिहृद्-<br>भावितं न करणैर् विभावितम् ।<br>बुद्ध्यवेद्यमनवद्यमस्ति यद्<br>ब्रह्म तत्त्वमसि भावयात्मनि ॥</div>
+  <div class="verse-iast">ṣaḍbhir ūrmibhir ayogi yogihṛd-<br>bhāvitaṃ na karaṇair vibhāvitam /<br>buddhyavedyam anavadyam asti yad<br>brahma tattvam asi bhāvayātmani //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">षड्भिः ऊर्मिभिः अयोगि योगि-हृद्-भावितम् ।<br>न करणैः विभावितम् ।<br>बुद्धि-अवेद्यम् अनवद्यम् अस्ति यत् ।<br>ब्रह्म तत् त्वम् असि भावय आत्मनि ॥</div><div class="vig-iast">ṣaḍbhiḥ ūrmibhiḥ ayogi yogi-hṛd-bhāvitam /<br>na karaṇaiḥ vibhāvitam /<br>buddhi-avedyam anavadyam asti yat /<br>brahma tat tvam asi bhāvaya ātmani //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">यत् षड्भिः ऊर्मिभिः अयोगि योगि-हृद्-भावितम् करणैः न विभावितम् बुद्धि-अवेद्यम् अनवद्यम् अस्ति ब्रह्म, तत् त्वम् असि; आत्मनि भावय ॥</div><div class="vig-iast">yat ṣaḍbhiḥ ūrmibhiḥ ayogi yogi-hṛd-bhāvitam karaṇaiḥ na vibhāvitam buddhi-avedyam anavadyam asti brahma, tat tvam asi; ātmani bhāvaya ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>That which is untouched by the sixfold wave; meditated upon by the Yogi&#x27;s heart, but not grasped by the sense-organs; which the buddhi cannot know; and which is unimpeachable — that Brahman art thou, meditate on this in thy mind.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जे षडूर्मींनी स्पर्शले जात नाही; योगीच्या हृदयात ज्याचे ध्यान केले जाते, पण इंद्रियांनी जे ग्रहण केले जात नाही; बुद्धी ज्याला जाणू शकत नाही; आणि जे निर्दोष आहे — ते ब्रह्म तू आहेस; याचे आत्म्यात भावन कर.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">षष्</span>
+    <span class="word-iast">ṣaṣ</span>
+  </div>
+  <div><span class="word-grammar">numeral · instrumental plural</span></div>
+  <div class="word-form">In this verse: षड्भिः</div>
+  <p class="word-meaning lang-en">by the six</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सहा; षट्</p>
+  <div class="word-usage">
+    <div class="deva">षड्भिरूर्मिभिरयोगि ब्रह्म ।</div>
+    <div class="usage-iast">ṣaḍbhir ūrmibhir ayogi brahma.</div>
+    <div class="usage-meaning lang-en">Brahman is untouched by the six waves.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म षडूर्मींनी अस्पर्श आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ऊर्मि</span>
+    <span class="word-iast">ūrmi</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · instrumental plural</span></div>
+  <div class="word-form">In this verse: ऊर्मिभिः</div>
+  <p class="word-meaning lang-en">by the waves (sixfold afflictions)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऊर्मींनी</p>
+  <div class="word-usage">
+    <div class="deva">ऊर्मिभिर्देहो बाध्यते ।</div>
+    <div class="usage-iast">ūrmibhir deho bādhyate.</div>
+    <div class="usage-meaning lang-en">The body is afflicted by the waves.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऊर्मींनी देह बाधित होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अयोगिन्</span>
+    <span class="word-iast">ayogin</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: अयोगि</div>
+  <p class="word-meaning lang-en">untouched by, unconnected with</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अस्पर्श; संबंध नसलेले</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्म ऊर्मिभिरयोगि ।</div>
+    <div class="usage-iast">brahma ūrmibhir ayogi.</div>
+    <div class="usage-meaning lang-en">Brahman is untouched by the waves.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म ऊर्मींनी अस्पर्श आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">योगिहृद्भावित</span>
+    <span class="word-iast">yogihṛdbhāvita</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: योगि-हृद्-भावितम्</div>
+  <p class="word-meaning lang-en">meditated upon by the yogi&#x27;s heart</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगीच्या हृदयात ध्यान केलेले</p>
+  <div class="word-usage">
+    <div class="deva">योगिहृद्भावितं ब्रह्म ।</div>
+    <div class="usage-iast">yogihṛdbhāvitaṃ brahma.</div>
+    <div class="usage-meaning lang-en">Brahman is meditated upon by the yogi&#x27;s heart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म योगीच्या हृदयात ध्यान केले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable negative particle</span></div>
+  <div class="word-form">In this verse: न</div>
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही</p>
+  <div class="word-usage">
+    <div class="deva">न करणैर्विभावितम् ।</div>
+    <div class="usage-iast">na karaṇair vibhāvitam.</div>
+    <div class="usage-meaning lang-en">Not grasped by the sense-organs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियांनी ग्रहण केले जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करण</span>
+    <span class="word-iast">karaṇa</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · instrumental plural</span></div>
+  <div class="word-form">In this verse: करणैः</div>
+  <p class="word-meaning lang-en">by the sense-organs</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियांनी</p>
+  <div class="word-usage">
+    <div class="deva">करणैर्विषया गृह्यन्ते ।</div>
+    <div class="usage-iast">karaṇair viṣayā gṛhyante.</div>
+    <div class="usage-meaning lang-en">Objects are grasped by the sense-organs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियांनी विषय ग्रहण केले जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विभावित</span>
+    <span class="word-iast">vibhāvita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of vi-√bhū (causative) · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: विभावितम्</div>
+  <p class="word-meaning lang-en">grasped, apprehended</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ग्रहण केलेले</p>
+  <div class="word-usage">
+    <div class="deva">करणैर्न विभावितं ब्रह्म ।</div>
+    <div class="usage-iast">karaṇair na vibhāvitaṃ brahma.</div>
+    <div class="usage-meaning lang-en">Brahman is not grasped by the sense-organs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म इंद्रियांनी ग्रहण केले जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्ध्यवेद्य</span>
+    <span class="word-iast">buddhyavedya</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: बुद्धि-अवेद्यम्</div>
+  <p class="word-meaning lang-en">which the buddhi cannot know</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धीला अज्ञेय</p>
+  <div class="word-usage">
+    <div class="deva">बुद्ध्यवेद्यं ब्रह्म ।</div>
+    <div class="usage-iast">buddhyavedyaṃ brahma.</div>
+    <div class="usage-meaning lang-en">Brahman cannot be known by the buddhi.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म बुद्धीला अज्ञेय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनवद्य</span>
+    <span class="word-iast">anavadya</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: अनवद्यम्</div>
+  <p class="word-meaning lang-en">unimpeachable, faultless</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्दोष; अनवद्य</p>
+  <div class="word-usage">
+    <div class="deva">अनवद्यं ब्रह्म ।</div>
+    <div class="usage-iast">anavadyaṃ brahma.</div>
+    <div class="usage-meaning lang-en">Brahman is faultless.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म निर्दोष आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्</span>
+    <span class="word-iast">as</span>
+  </div>
+  <div><span class="word-grammar">verb √as ‘to be’ · present 3rd person singular</span></div>
+  <div class="word-form">In this verse: अस्ति</div>
+  <p class="word-meaning lang-en">is, exists</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहे</p>
+  <div class="word-usage">
+    <div class="deva">अस्ति ब्रह्म ।</div>
+    <div class="usage-iast">asti brahma.</div>
+    <div class="usage-meaning lang-en">Brahman exists.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यद्</span>
+    <span class="word-iast">yad</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: यत्</div>
+  <p class="word-meaning lang-en">that which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे</p>
+  <div class="word-usage">
+    <div class="deva">यद् ब्रह्म तत्त्वमसि ।</div>
+    <div class="usage-iast">yad brahma tattvam asi.</div>
+    <div class="usage-meaning lang-en">That Brahman which (it is), thou art That.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे ब्रह्म आहे ते तू आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मन्</span>
+    <span class="word-iast">brahman</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: ब्रह्म</div>
+  <p class="word-meaning lang-en">Brahman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्म तत्त्वमसि ।</div>
+    <div class="usage-iast">brahma tattvam asi.</div>
+    <div class="usage-meaning lang-en">That Brahman art thou.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते ब्रह्म तू आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: तत्</div>
+  <p class="word-meaning lang-en">That</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते</p>
+  <div class="word-usage">
+    <div class="deva">तत् त्वमसि ।</div>
+    <div class="usage-iast">tat tvam asi.</div>
+    <div class="usage-meaning lang-en">Thou art That.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू ते आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्वम्</span>
+    <span class="word-iast">tvam</span>
+  </div>
+  <div><span class="word-grammar">pronoun · 2nd person nominative singular</span></div>
+  <div class="word-form">In this verse: त्वम्</div>
+  <p class="word-meaning lang-en">thou</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू</p>
+  <div class="word-usage">
+    <div class="deva">त्वं ब्रह्म असि ।</div>
+    <div class="usage-iast">tvaṃ brahma asi.</div>
+    <div class="usage-meaning lang-en">Thou art Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू ब्रह्म आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असि</span>
+    <span class="word-iast">asi</span>
+  </div>
+  <div><span class="word-grammar">verb √as · present 2nd person singular</span></div>
+  <div class="word-form">In this verse: असि</div>
+  <p class="word-meaning lang-en">art</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहेस</p>
+  <div class="word-usage">
+    <div class="deva">तत्त्वमसि ।</div>
+    <div class="usage-iast">tattvam asi.</div>
+    <div class="usage-meaning lang-en">Thou art That.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू ते आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भावय</span>
+    <span class="word-iast">bhāvaya</span>
+  </div>
+  <div><span class="word-grammar">verb · imperative 2nd person singular, causative of √bhū</span></div>
+  <div class="word-form">In this verse: भावय</div>
+  <p class="word-meaning lang-en">meditate on</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भावन कर</p>
+  <div class="word-usage">
+    <div class="deva">आत्मनि भावय ।</div>
+    <div class="usage-iast">ātmani bhāvaya.</div>
+    <div class="usage-meaning lang-en">Meditate in the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्यात भावन कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · locative singular</span></div>
+  <div class="word-form">In this verse: आत्मनि</div>
+  <p class="word-meaning lang-en">in thy mind / in the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्यात</p>
+  <div class="word-usage">
+    <div class="deva">आत्मनि ब्रह्म भावय ।</div>
+    <div class="usage-iast">ātmani brahma bhāvaya.</div>
+    <div class="usage-meaning lang-en">Meditate on Brahman in the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्यात ब्रह्माचे भावन कर.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The six waves — decay, death, hunger, thirst, grief, delusion — break on body and mind, never on the Self. Sense-organs and even buddhi cannot grasp it as an object, yet the yogi&#x27;s heart meditates on it: knowledge here is identity, not inspection. ‘Unimpeachable’ (anavadya) — no defect can be charged against it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>षडूर्मी — जरा, मृत्यू, भूक, तहान, शोक, मोह — शरीर व मनावर आदळतात, आत्म्यावर कधीच नाही. इंद्रिये आणि बुद्धीसुद्धा त्याला वस्तू म्हणून ग्रहण करू शकत नाहीत, तरी योगीचे हृदय त्याचे ध्यान करते : येथील ज्ञान म्हणजे तपासणी नव्हे, अभेद. ‘अनवद्य’ — त्याच्यावर कोणताही दोष लावता येत नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>षड्भिरिति । क्षुत्पिपासे शोकमोहौ जरामृत्यू ऊर्मिवत्तरङ्गवदुपर्युपरि सम्भवन्तीति एते षडूर्मय इति कथ्यन्ते । तैः षड्भिरूर्मिभिरयोगि योगरहितं सम्बन्धशून्यम्, क्रमेण प्राणमनःशरीराश्रितत्वात् तेषाम् । योगिहृद्भावितं विषयेभ्यो निरुद्धचित्ताः योगिनस्तेषां हृदा मनसा भावितमादरेण ध्यातमित्यर्थः । न करणैर्विभावितम्, “न चक्षुषा गृह्यते नापि वाचा”, “नैव वाचा न मनसा प्राप्तुं शक्यो न चक्षुषा”, “न तत्र चक्षुर्गच्छति न वाग्गच्छति” इत्यादिश्रुतिभ्यः । शब्दस्पर्शरूपादिरहितत्वात् बुद्ध्यवेद्यं सौक्ष्म्याग्रयत्वहीनबुद्ध्या वेत्तुमशक्यम्, अनवद्यभूति अनवद्या भूतिमर्हिमा यस्य निर्दोषमित्यर्थः, “वैषम्यनैर्घृण्ये न सापेक्षत्वात्” इति सूत्रात् “निरवद्यम्” इति श्रुतेश्च । तादृशं यद्ब्रह्म तत्त्वमसि भावयात्मनि ॥२५७॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>‘Ṣaḍbhiḥ’: hunger and thirst, grief and delusion, old age and death arise one upon another like waves, like billows, and so these are called the six waves. With those six waves it is ‘ayogi’, without connection, unrelated, since they rest respectively on prāṇa, mind and body. It is ‘contemplated in the hearts of yogins’: yogins are those whose minds are restrained from objects; by their heart, their mind, it is contemplated, meditated upon with reverence. It is ‘not apprehended by the senses’, by such śrutis as “It is not grasped by the eye nor by speech”, “It cannot be attained by speech, by mind or by eye”, “There the eye does not go, speech does not go”. Because it is free of sound, touch, form and the rest it is ‘unknowable by the intellect’, impossible to know by an intellect lacking subtlety and sharpness; it is of ‘flawless glory’, whose glory, greatness, is flawless — that is, faultless — by the sūtra “Not partiality and cruelty, because of dependence [on karma]” and by the śruti “flawless”. That Brahman which is such, you are; contemplate it in yourself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>‘षड्भिः’ — क्षुधा-तृषा, शोक-मोह, जरा-मृत्यू हे ऊर्मीप्रमाणे, तरंगाप्रमाणे एकावर एक उत्पन्न होतात म्हणून यांना षडूर्मी म्हणतात. त्या सहा ऊर्मींशी ते ‘अयोगि’, योगरहित, संबंधशून्य आहे, कारण त्या क्रमाने प्राण, मन व शरीर यांवर आश्रित आहेत. ते ‘योगिहृद्भावित’ आहे: विषयांपासून चित्त निरुद्ध केलेले ते योगी, त्यांच्या हृदयाने, मनाने भावित म्हणजे आदराने ध्यान केलेले. ते ‘करणांनी विभावित नाही’, “डोळ्यांनी ग्रहण होत नाही, वाणीनेही नाही”, “वाणीने, मनाने वा डोळ्यांनी प्राप्त होणे शक्य नाही”, “तेथे डोळा जात नाही, वाणी जात नाही” इत्यादी श्रुतींवरून. शब्द-स्पर्श-रूपादीरहित असल्यामुळे ते ‘बुद्ध्यवेद्य’ आहे, सूक्ष्मता व तीक्ष्णता नसलेल्या बुद्धीने जाणणे अशक्य; ते ‘अनवद्यभूति’ आहे, ज्याची भूती, महिमा अनवद्य म्हणजे निर्दोष, “सापेक्षत्वामुळे वैषम्य-नैर्घृण्य नाहीत” या सूत्रावरून व “निरवद्य” या श्रुतीवरून. असे जे ब्रह्म ते तू आहेस, आत्म्यात भावन कर.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda&#x27;s note: ‘Sixfold wave — viz. decay, death, hunger, thirst, grief, and delusion, which overtake the body and mind.’ Pāda counts 11 × 4 (yogihṛd- split across the pāda boundary); Rathoddhatā. Vyākhyā recovery: OCR सौक्ष्म्याग्रयत्वहीन read as printed sense (BVB: intellect not sharp).</div>
+
+<div class="pagenav"><a href="verse-255.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 255</div></a><a class="next" href="verse-257.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 257</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

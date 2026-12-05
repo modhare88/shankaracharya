@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 396 — Ādi Śaṅkarācārya: “शवाकारं यावद्भजति मनुजस्तावदशुचिः” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 396 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 396</span>
+</div>
+<h1>Verse 396</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Śikhariṇī (17 × 4)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">शवाकारं यावद्भजति मनुजस्तावदशुचिः<br>परेभ्यः स्यात्क्लेशो जननमरणव्याधिनिलयः ।<br>यदात्मानं शुद्धं कलयति शिवाकारमचलं<br>तदा तेभ्यो मुक्तो भवति हि तदाह श्रुतिरपि ॥</div>
+  <div class="verse-iast">śavākāraṃ yāvad bhajati manujas tāvad aśuciḥ<br>parebhyaḥ syāt kleśo jananamaraṇavyādhinilayaḥ /<br>yadātmānaṃ śuddhaṃ kalayati śivākāram acalaṃ<br>tadā tebhyo mukto bhavati hi tad āha śrutir api //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">शवाकारम् यावत् भजति मनुजः तावत् अशुचिः ।<br>परेभ्यः स्यात् क्लेशः जननमरणव्याधिनिलयः ।<br>यदा आत्मानम् शुद्धम् कलयति शिवाकारम् अचलम् ।<br>तदा तेभ्यः मुक्तः भवति हि तत् आह श्रुतिः अपि ॥</div><div class="vig-iast">śavākāram yāvat bhajati manujaḥ tāvat aśuciḥ /<br>parebhyaḥ syāt kleśaḥ jananamaraṇavyādhinilayaḥ /<br>yadā ātmānam śuddham kalayati śivākāram acalam /<br>tadā tebhyaḥ muktaḥ bhavati hi tat āha śrutiḥ api //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">मनुजः यावत् शवाकारम् भजति, तावत् अशुचिः (भवति), परेभ्यः क्लेशः स्यात्, जननमरणव्याधिनिलयः (च भवति) । यदा आत्मानम् शुद्धम् शिवाकारम् अचलम् कलयति, तदा तेभ्यः मुक्तः भवति हि । तत् श्रुतिः अपि आह ॥</div><div class="vig-iast">manujaḥ yāvat śavākāram bhajati, tāvat aśuciḥ (bhavati), parebhyaḥ kleśaḥ syāt, jananamaraṇavyādhinilayaḥ (ca bhavati) | yadā ātmānam śuddham śivākāram acalam kalayati, tadā tebhyaḥ muktaḥ bhavati hi | tat śrutiḥ api āha ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>So long as man has any regard for this corpse-like body, he is impure, and suffers from his enemies as also from birth, death, and disease; but when he thinks of himself as pure, as the essence of Good and immovable, he assuredly becomes free from them; the Śrutis also say this.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मनुष्य जोपर्यंत या शवासारख्या देहाला धरून राहतो, तोपर्यंत तो अशुचि असतो, त्याला इतरांकडून क्लेश होतो आणि तो जन्म-मरण-व्याधीचे घर असतो; पण जेव्हा तो स्वतःला शुद्ध, शिवाकार व अचल मानतो, तेव्हा तो त्यांपासून निश्चित मुक्त होतो; श्रुतीही हेच सांगते.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शवाकार</span>
+    <span class="word-iast">śavākāra</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine accusative singular</span></div>
+  <div class="word-form">In this verse: शवाकारम्</div>
+  <p class="word-meaning lang-en">corpse-like (body)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शवासारख्या (देहाला)</p>
+  <div class="word-usage">
+    <div class="deva">शवाकारं देहं भजति ।</div>
+    <div class="usage-iast">śavākāraṃ dehaṃ bhajati.</div>
+    <div class="usage-meaning lang-en">He has regard for the corpse-like body.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो शवासारख्या देहाला धरून राहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यावत्</span>
+    <span class="word-iast">yāvat</span>
+  </div>
+  <div><span class="word-grammar">indeclinable relative adverb</span></div>
+  <div class="word-form">In this verse: यावत्</div>
+  <p class="word-meaning lang-en">so long as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जोपर्यंत</p>
+  <div class="word-usage">
+    <div class="deva">यावद् देहं भजति तावदशुचिः ।</div>
+    <div class="usage-iast">yāvad dehaṃ bhajati tāvadaśuciḥ.</div>
+    <div class="usage-meaning lang-en">So long as he regards the body, he is impure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जोपर्यंत तो देहाला धरून राहतो तोपर्यंत अशुचि असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भज्</span>
+    <span class="word-iast">bhaj</span>
+  </div>
+  <div><span class="word-grammar">verb √bhaj · present 3rd person singular</span></div>
+  <div class="word-form">In this verse: भजति</div>
+  <p class="word-meaning lang-en">has regard for, resorts to</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धरून राहतो; आश्रय घेतो</p>
+  <div class="word-usage">
+    <div class="deva">देहं भजति ।</div>
+    <div class="usage-iast">dehaṃ bhajati.</div>
+    <div class="usage-meaning lang-en">He has regard for the body.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो देहाला धरून राहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनुज</span>
+    <span class="word-iast">manuja</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine nominative singular</span></div>
+  <div class="word-form">In this verse: मनुजः</div>
+  <p class="word-meaning lang-en">man</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनुष्य</p>
+  <div class="word-usage">
+    <div class="deva">मनुजो मुक्तिं इच्छति ।</div>
+    <div class="usage-iast">manujo muktiṃ icchati.</div>
+    <div class="usage-meaning lang-en">Man desires liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनुष्य मुक्ती इच्छितो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तावत्</span>
+    <span class="word-iast">tāvat</span>
+  </div>
+  <div><span class="word-grammar">indeclinable correlative adverb</span></div>
+  <div class="word-form">In this verse: तावत्</div>
+  <p class="word-meaning lang-en">so long, then</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तोपर्यंत</p>
+  <div class="word-usage">
+    <div class="deva">तावदशुचिर्भवति ।</div>
+    <div class="usage-iast">tāvadaśucirbhavati.</div>
+    <div class="usage-meaning lang-en">So long he is impure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तोपर्यंत तो अशुचि असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अशुचि</span>
+    <span class="word-iast">aśuci</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine nominative singular</span></div>
+  <div class="word-form">In this verse: अशुचिः</div>
+  <p class="word-meaning lang-en">impure</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अशुचि; अपवित्र</p>
+  <div class="word-usage">
+    <div class="deva">अशुचिर्मनुजः क्लिश्यति ।</div>
+    <div class="usage-iast">aśucirmanujaḥ kliśyati.</div>
+    <div class="usage-meaning lang-en">The impure man suffers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अशुचि मनुष्य क्लेश पावतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पर</span>
+    <span class="word-iast">para</span>
+  </div>
+  <div><span class="word-grammar">adjective/pronoun · masculine ablative plural</span></div>
+  <div class="word-form">In this verse: परेभ्यः</div>
+  <p class="word-meaning lang-en">from others, from his enemies</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतरांकडून; शत्रूंकडून</p>
+  <div class="word-usage">
+    <div class="deva">परेभ्यः क्लेशः स्यात् ।</div>
+    <div class="usage-iast">parebhyaḥ kleśaḥ syāt.</div>
+    <div class="usage-meaning lang-en">Suffering may come from others.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतरांकडून क्लेश होऊ शकतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्</span>
+    <span class="word-iast">as</span>
+  </div>
+  <div><span class="word-grammar">verb √as · optative 3rd person singular</span></div>
+  <div class="word-form">In this verse: स्यात्</div>
+  <p class="word-meaning lang-en">may be, suffers (there would be)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होऊ शकतो; असावा</p>
+  <div class="word-usage">
+    <div class="deva">क्लेशः स्यात् ।</div>
+    <div class="usage-iast">kleśaḥ syāt.</div>
+    <div class="usage-meaning lang-en">There may be suffering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्लेश होऊ शकतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्लेश</span>
+    <span class="word-iast">kleśa</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine nominative singular</span></div>
+  <div class="word-form">In this verse: क्लेशः</div>
+  <p class="word-meaning lang-en">suffering, affliction</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्लेश; दुःख</p>
+  <div class="word-usage">
+    <div class="deva">क्लेशो देहाभिमानात् ।</div>
+    <div class="usage-iast">kleśo dehābhimānāt.</div>
+    <div class="usage-meaning lang-en">Suffering comes from identification with the body.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देहाभिमानातून क्लेश येतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जननमरणव्याधिनिलय</span>
+    <span class="word-iast">jananamaraṇavyādhinilaya</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine nominative singular</span></div>
+  <div class="word-form">In this verse: जननमरणव्याधिनिलयः</div>
+  <p class="word-meaning lang-en">abode of birth, death and disease</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन्म-मरण-व्याधीचे घर</p>
+  <div class="word-usage">
+    <div class="deva">जननमरणव्याधिनिलयो मनुजः ।</div>
+    <div class="usage-iast">jananamaraṇavyādhinilayo manujaḥ.</div>
+    <div class="usage-meaning lang-en">Man is the abode of birth, death and disease.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनुष्य जन्म-मरण-व्याधीचे घर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यदा</span>
+    <span class="word-iast">yadā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable relative adverb</span></div>
+  <div class="word-form">In this verse: यदा</div>
+  <p class="word-meaning lang-en">when</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेव्हा</p>
+  <div class="word-usage">
+    <div class="deva">यदात्मानं शुद्धं कलयति तदा मुक्तः ।</div>
+    <div class="usage-iast">yadātmānaṃ śuddhaṃ kalayati tadā muktaḥ.</div>
+    <div class="usage-meaning lang-en">When he thinks himself pure, then he is free.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेव्हा तो स्वतःला शुद्ध मानतो तेव्हा मुक्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine accusative singular</span></div>
+  <div class="word-form">In this verse: आत्मानम्</div>
+  <p class="word-meaning lang-en">himself, the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःला; आत्म्याला</p>
+  <div class="word-usage">
+    <div class="deva">आत्मानं शुद्धं कलयति ।</div>
+    <div class="usage-iast">ātmānaṃ śuddhaṃ kalayati.</div>
+    <div class="usage-meaning lang-en">He thinks himself pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो स्वतःला शुद्ध मानतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शुद्ध</span>
+    <span class="word-iast">śuddha</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine accusative singular</span></div>
+  <div class="word-form">In this verse: शुद्धम्</div>
+  <p class="word-meaning lang-en">pure</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शुद्ध</p>
+  <div class="word-usage">
+    <div class="deva">शुद्धमात्मानं जानाति ।</div>
+    <div class="usage-iast">śuddhamātmānaṃ jānāti.</div>
+    <div class="usage-meaning lang-en">He knows the Self as pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो आत्म्याला शुद्ध जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कलय</span>
+    <span class="word-iast">kalaya</span>
+  </div>
+  <div><span class="word-grammar">verb √kal (causative) · present 3rd person singular</span></div>
+  <div class="word-form">In this verse: कलयति</div>
+  <p class="word-meaning lang-en">thinks, regards</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मानतो; जाणतो</p>
+  <div class="word-usage">
+    <div class="deva">आत्मानमचलं कलयति ।</div>
+    <div class="usage-iast">ātmānamacalaṃ kalayati.</div>
+    <div class="usage-meaning lang-en">He thinks himself immovable.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो स्वतःला अचल मानतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवाकार</span>
+    <span class="word-iast">śivākāra</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine accusative singular</span></div>
+  <div class="word-form">In this verse: शिवाकारम्</div>
+  <p class="word-meaning lang-en">essence of Good, auspicious in form</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवाकार; कल्याणस्वरूप</p>
+  <div class="word-usage">
+    <div class="deva">शिवाकारमात्मानं कलयति ।</div>
+    <div class="usage-iast">śivākāramātmānaṃ kalayati.</div>
+    <div class="usage-meaning lang-en">He thinks himself the essence of Good.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो स्वतःला शिवाकार मानतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अचल</span>
+    <span class="word-iast">acala</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine accusative singular</span></div>
+  <div class="word-form">In this verse: अचलम्</div>
+  <p class="word-meaning lang-en">immovable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अचल; स्थिर</p>
+  <div class="word-usage">
+    <div class="deva">अचलमात्मानं जानाति ।</div>
+    <div class="usage-iast">acalamātmānaṃ jānāti.</div>
+    <div class="usage-meaning lang-en">He knows the Self as immovable.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो आत्म्याला अचल जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तदा</span>
+    <span class="word-iast">tadā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable correlative adverb</span></div>
+  <div class="word-form">In this verse: तदा</div>
+  <p class="word-meaning lang-en">then</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा</p>
+  <div class="word-usage">
+    <div class="deva">तदा मुक्तो भवति ।</div>
+    <div class="usage-iast">tadā mukto bhavati.</div>
+    <div class="usage-meaning lang-en">Then he becomes free.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा तो मुक्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · masculine/neuter ablative plural</span></div>
+  <div class="word-form">In this verse: तेभ्यः</div>
+  <p class="word-meaning lang-en">from them</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांपासून</p>
+  <div class="word-usage">
+    <div class="deva">तेभ्यो मुक्तो भवति ।</div>
+    <div class="usage-iast">tebhyo mukto bhavati.</div>
+    <div class="usage-meaning lang-en">He becomes free from them.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो त्यांपासून मुक्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुक्त</span>
+    <span class="word-iast">mukta</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine nominative singular</span></div>
+  <div class="word-form">In this verse: मुक्तः</div>
+  <p class="word-meaning lang-en">free, liberated</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुक्त</p>
+  <div class="word-usage">
+    <div class="deva">मुक्तो भवति ।</div>
+    <div class="usage-iast">mukto bhavati.</div>
+    <div class="usage-meaning lang-en">He becomes free.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मुक्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भू</span>
+    <span class="word-iast">bhū</span>
+  </div>
+  <div><span class="word-grammar">verb √bhū · present 3rd person singular</span></div>
+  <div class="word-form">In this verse: भवति</div>
+  <p class="word-meaning lang-en">becomes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होतो</p>
+  <div class="word-usage">
+    <div class="deva">मुक्तो भवति हि ।</div>
+    <div class="usage-iast">mukto bhavati hi.</div>
+    <div class="usage-meaning lang-en">He assuredly becomes free.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो निश्चित मुक्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: हि</div>
+  <p class="word-meaning lang-en">assuredly, for</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निश्चित; खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">मुक्तो भवति हि ।</div>
+    <div class="usage-iast">mukto bhavati hi.</div>
+    <div class="usage-meaning lang-en">He assuredly becomes free.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो निश्चित मुक्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · neuter accusative singular</span></div>
+  <div class="word-form">In this verse: तत्</div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे; हेच</p>
+  <div class="word-usage">
+    <div class="deva">तच्छ्रुतिराह ।</div>
+    <div class="usage-iast">tacchrutirāha.</div>
+    <div class="usage-meaning lang-en">Śruti says this.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुती हेच सांगते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अह्</span>
+    <span class="word-iast">ah</span>
+  </div>
+  <div><span class="word-grammar">verb √ah · perfect 3rd person singular</span></div>
+  <div class="word-form">In this verse: आह</div>
+  <p class="word-meaning lang-en">says, has said</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांगते; म्हटले आहे</p>
+  <div class="word-usage">
+    <div class="deva">श्रुतिराह ।</div>
+    <div class="usage-iast">śrutirāha.</div>
+    <div class="usage-meaning lang-en">Śruti says.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुती सांगते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रुति</span>
+    <span class="word-iast">śruti</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine nominative singular</span></div>
+  <div class="word-form">In this verse: श्रुतिः</div>
+  <p class="word-meaning lang-en">the Śruti</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुती</p>
+  <div class="word-usage">
+    <div class="deva">श्रुतिरप्येतदाह ।</div>
+    <div class="usage-iast">śrutirapyetadāha.</div>
+    <div class="usage-meaning lang-en">Śruti also says this.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुतीही हेच सांगते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: अपि</div>
+  <p class="word-meaning lang-en">also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही; देखील</p>
+  <div class="word-usage">
+    <div class="deva">श्रुतिरपि वदति ।</div>
+    <div class="usage-iast">śrutirapi vadati.</div>
+    <div class="usage-meaning lang-en">Śruti also says.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुतीही सांगते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Regard for the corpse-like body is itself impurity, and with it come enemies, birth, death and disease. Thinking oneself pure, auspicious and immovable is not consolation but release — and Śruti confirms it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शवासारख्या देहाला धरून राहणे हीच अशुचिता आहे, आणि त्यासोबत शत्रू, जन्म, मरण व व्याधी येतात. स्वतःला शुद्ध, शिवाकार व अचल मानणे हे सांत्वन नसून मुक्ती आहे — आणि श्रुतीही हेच सांगते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>मनुजो यावत्कालं स्थूलदेहतादात्म्येन चैतन्यहीनतया तस्य शवत्वं पादाङ्गुष्ठप्रभृतिशिरःपर्यन्तं यच्छरीरं तदेवाहमिति शवाकारं भजति तावत्कालं तस्य मलमयतयाशुचित्वादयमपि स्वतः शुचिरप्यशुचिः । तथा परेभ्यः शत्रुव्याघ्रादिभ्यः क्लेशः स्यात् । जननमरणव्याधिनिरयाः अस्मिन् लोके जननमरणव्याधयो देहमात्मत्वेन मत्वा स्थितस्य पापवत्त्वात् “योऽन्यथा सन्तमात्मानम्” इति स्मृतेः देहपाते निरयः । एवं सदा दुःखवत्त्वमेव “न ह वै सशरीरस्य सतः प्रियाप्रिययोरपहतिरस्ति” इति श्रुतेः “न साम्परायः प्रतिभाति बालं प्रमाद्यन्तं वित्तमोहेन मूढम् । अयं लोको नास्ति पर इति मानी पुनः पुनर्वशमापद्यते मे” इति यमवचनरूपश्रुतेश्च । यदात्मानं साधनचतुष्टयसम्पन्नो विधिवद् गुरुमुपसद्य तन्मुखारविन्दगलितश्रुत्यन्तवाक्यैस्तदनुसारियुक्तिभिश्च शुद्धं देहत्रयातीतं शिवाकारमानन्दस्वरूपमचलमप्रमादं यथा तथा कलयति जानाति तदा तेभ्यः परकृतक्लेशेभ्यो जननमरणव्याधिनिरयेभ्यश्च मुक्तो भवति । हि निश्चयः । तत् श्रुतिरप्याह तदपि श्रुतिराहेति अपिशब्दो भिन्नक्रमो वा । पूर्वार्धं समुच्चिनोति । यथाश्रुते अपिना अनुभवः समुच्चीयते गुरवश्च । आहापीति वान्वयः, “अशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः, आनन्दं ब्रह्मणो विद्वान् न बिभेति कुतश्चन, तरति शोकमात्मवित्, ज्ञात्वा देवं मुच्यते सर्वपाशैः, तमेवं विद्वानमृत इह भवति, क्षीणैः क्लेशैर्जन्ममृत्युप्रहाणिः, ज्ञात्वा शिवं शान्तिमत्यन्तमेति” इत्यादिः “समाने वृक्षे पुरुषो निमग्नोऽनीशया शोचति मुह्यमानः । जुष्टं यदा पश्यत्यन्यमीशमस्य महिमानमिति वीतशोकः” इति च । अनेन श्लोकेन पूर्वश्लोकोपदिष्टार्थः फलकथनेनोपपादितोऽनात्मज्ञाने दुष्फलमात्मयाथात्म्यज्ञाने आत्यन्तिकी दुःखनिवृत्तिरिति ॥३९७॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>As long as a man, through identity with the gross body, &#x27;resorts to the corpse-form&#x27; — &#x27;this body from the big toe to the head, that alone am I&#x27; — the body being a corpse through lack of consciousness, so long, because it is impure through being made of filth, he too, though pure in himself, is &#x27;impure&#x27;. And &#x27;affliction from others&#x27;, from enemies, tigers and the like, &#x27;would be&#x27;. &#x27;Birth, death, disease and hells&#x27;: in this world birth, death and disease; and, since one who abides thinking the body the Self has sin, by the smṛti &#x27;Who [thinks] the Self otherwise than as it is&#x27;, hell at the fall of the body. Thus there is always simply having sorrow, by the śruti &#x27;For one who is with a body there is no removal of dear and not-dear&#x27;, and by the śruti in the form of Yama&#x27;s words, &#x27;The hereafter does not shine for the childish one, heedless, deluded by the delusion of wealth; thinking &quot;this world is, the other is not&quot;, he comes again and again under my sway.&#x27; &#x27;When&#x27; one endowed with the fourfold means, duly approaching the guru, by the Vedānta sentences fallen from his lotus-mouth and reasonings following them, &#x27;knows the Self&#x27; as &#x27;pure&#x27;, beyond the three bodies, &#x27;of auspicious form&#x27;, whose form is bliss, &#x27;unmoving&#x27;, so as to be without heedlessness — knows it — &#x27;then he becomes free from those&#x27;, from afflictions made by others and from birth, death, disease and hells. &#x27;Indeed&#x27; is certainty. &#x27;That śruti also says&#x27;, or &#x27;that too śruti says&#x27;: the word &#x27;also&#x27; is in different order, or it conjoins the first half. As heard, by &#x27;also&#x27; experience is conjoined, and teachers too; or the construction is &#x27;says also&#x27;: &#x27;The dear and not-dear do not touch one who is bodiless indeed&#x27;; &#x27;Knowing the bliss of Brahman, one fears from nowhere&#x27;; &#x27;The Self-knower crosses sorrow&#x27;; &#x27;Knowing the god, one is freed from all bonds&#x27;; &#x27;Knowing him thus, one becomes immortal here&#x27;; &#x27;When afflictions are wasted, birth and death are abandoned&#x27;; &#x27;Knowing the auspicious, one attains utter peace&#x27;, and the rest; and &#x27;On the same tree a person, sunk, sorrows helplessly, deluded; when he sees the other, the Lord, worshipped, and his glory, he becomes free of sorrow.&#x27; By this verse the meaning taught in the previous verse is substantiated by stating the fruit: in knowledge of the non-Self, bad fruit; in knowledge of the Self&#x27;s true nature, utter cessation of sorrow.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मनुष्य जेवढा काळ स्थूलदेहतादात्म्याने, चैतन्यहीनतेमुळे त्याचे शवत्व असताना, पादाङ्गुष्ठापासून शिरापर्यन्त जे शरीर तेच मी असे शवाकार भजतो, तेवढा काळ त्याच्या मलमयतेमुळे अशुचित्व असल्यामुळे हाही स्वतः शुचि असूनही अशुचि असतो. तसेच परांपासून, शत्रु-व्याघ्रादींपासून, क्लेश होतो. जनन-मरण-व्याधी-निरय: या लोकात जनन-मरण-व्याधी; आणि देह आत्मत्वाने मानून स्थित असलेल्याला पापवत्त्व असल्यामुळे, &#x27;योऽन्यथा सन्तमात्मानम्&#x27; या स्मृतीनुसार, देहपातावर निरय. अशा प्रकारे सदा दुःखवत्त्वच असते, &#x27;न ह वै सशरीरस्य सतः प्रियाप्रिययोरपहतिरस्ति&#x27; या श्रुतीनुसार आणि &#x27;न साम्परायः प्रतिभाति बालं प्रमाद्यन्तं वित्तमोहेन मूढम् । अयं लोको नास्ति पर इति मानी पुनः पुनर्वशमापद्यते मे&#x27; या यमवचनरूप श्रुतीनुसारही. जेव्हा साधनचतुष्टयसम्पन्न, विधिवत् गुरूला उपसदन करून, त्याच्या मुखारविन्दातून गलित श्रुत्यन्तवाक्यांनी व तदनुसारी युक्तींनी आत्म्याला शुद्ध, देहत्रयातीत, शिवाकार, आनन्दस्वरूप, अचल, अप्रमाद होईल तसे कलयति — जाणतो — तेव्हा त्यांपासून, परकृत क्लेशांपासून व जनन-मरण-व्याधी-निरयांपासून, मुक्त होतो. हि म्हणजे निश्चय. तत् श्रुतिरप्याह किंवा तदपि श्रुतिराह: अपिशब्द भिन्नक्रम आहे, किंवा पूर्वार्धाचे समुच्चयन करतो. यथाश्रुत अपिने अनुभव समुच्चित होतो, गुरूही; किंवा आहापि असा अन्वय आहे: &#x27;अशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः&#x27;, &#x27;आनन्दं ब्रह्मणो विद्वान् न बिभेति कुतश्चन&#x27;, &#x27;तरति शोकमात्मवित्&#x27;, &#x27;ज्ञात्वा देवं मुच्यते सर्वपाशैः&#x27;, &#x27;तमेवं विद्वानमृत इह भवति&#x27;, &#x27;क्षीणैः क्लेशैर्जन्ममृत्युप्रहाणिः&#x27;, &#x27;ज्ञात्वा शिवं शान्तिमत्यन्तमेति&#x27; इत्यादी; आणि &#x27;समाने वृक्षे पुरुषो निमग्नोऽनीशया शोचति मुह्यमानः । जुष्टं यदा पश्यत्यन्यमीशमस्य महिमानमिति वीतशोकः&#x27;. या श्लोकाने पूर्वश्लोकोपदिष्ट अर्थ फलकथनाने उपपादित केला आहे: अनात्मज्ञानात दुष्फल, आत्मयाथात्म्यज्ञानात आत्यन्तिकी दुःखनिवृत्ती.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda footnotes: cf. Bṛhadāraṇyaka II.iv.6 and I.iv.2 (&#x27;so long as there is a second, there is fear&#x27;); Śruti e.g. Chāndogya VIII.xii.1 (&#x27;this body is mortal, O Indra&#x27;). śavākāra: corpse-like (body supplied). Vyākhyā recovery: No avataranika printed. Sringeri mula nirayah (Madhavananda nilayah); gloss kept as printed.</div>
+
+<div class="pagenav"><a href="verse-395.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 395</div></a><a class="next" href="verse-397.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 397</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

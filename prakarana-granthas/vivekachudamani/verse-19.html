@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 19 — Ādi Śaṅkarācārya: “आदौ नित्यानित्यवस्तुविवेकः परिगण्यते ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 19 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 19</span>
+</div>
+<h1>Verse 19</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="metre">Chandas &middot; <span class="deva">Anuṣṭubh</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">आदौ नित्यानित्यवस्तुविवेकः परिगण्यते ।<br>इहामुत्रफलभोगविरागस्तदनन्तरम् ।<br>शमादिषट्कसम्पत्तिर्मुमुक्षुत्वमिति स्फुटम् ॥</div>
+  <div class="verse-iast">ādau nityānityavastuvivekaḥ parigaṇyate /<br>ihāmutraphalabhogavirāgas tadanantaram /<br>śamādiṣaṭkasampattir mumukṣutvam iti sphuṭam //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">आदौ नित्य-अनित्य-वस्तु-विवेकः परिगण्यते ।<br>इह-अमुत्र-फल-भोग-विरागः तद्-अनन्तरम् ।<br>शम-आदि-षट्क-सम्पत्तिः मुमुक्षुत्वम् इति स्फुटम् ॥</div><div class="vig-iast">ādau nitya-anitya-vastu-vivekaḥ parigaṇyate /<br>iha-amutra-phala-bhoga-virāgaḥ tad-anantaram /<br>śama-ādi-ṣaṭka-sampattiḥ mumukṣutvam iti sphuṭam ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">आदौ नित्य-अनित्य-वस्तु-विवेकः परिगण्यते । तद्-अनन्तरम् इह-अमुत्र-फल-भोग-विरागः (परिगण्यते) । शम-आदि-षट्क-सम्पत्तिः मुमुक्षुत्वम् इति स्फुटम् (परिगण्यते) ॥</div><div class="vig-iast">ādau nitya-anitya-vastu-vivekaḥ parigaṇyate | tad-anantaram iha-amutra-phala-bhoga-virāgaḥ (parigaṇyate) | śama-ādi-ṣaṭka-sampattiḥ mumukṣutvam iti sphuṭam (parigaṇyate) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>First is enumerated discrimination between the Real and the unreal; next comes aversion to the enjoyment of fruits (of one&#x27;s actions) here and hereafter; (next is) the group of six attributes, viz. calmness and the rest; and (last) is clearly the yearning for liberation.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रथम नित्य व अनित्य वस्तूंचा विवेक मोजला आहे; त्यानंतर इहलोक व परलोक येथील फलभोगाविषयी वैराग्य; नंतर शम आदी षट्काची संपत्ती; आणि शेवटी स्पष्टपणे मुमुक्षुत्व.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आदि</span>
+    <span class="word-iast">ādi</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, locative singular; also in compound शमादि</span></div>
+  <div class="word-form">In this verse: आदौ / आदि</div>
+  <p class="word-meaning lang-en">beginning; beginning with, and the rest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आरंभ; आदी, इत्यादी</p>
+  <div class="word-usage">
+    <div class="deva">शमादयो गुणाः साधकस्य।</div>
+    <div class="usage-iast">śamādayo guṇāḥ sādhakasya.</div>
+    <div class="usage-meaning lang-en">Calmness and the rest are the seeker&#x27;s virtues.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शम आदी साधकाचे गुण आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नित्य</span>
+    <span class="word-iast">nitya</span>
+  </div>
+  <div><span class="word-grammar">adjective, in compound नित्यानित्यवस्तुविवेकः</span></div>
+  <div class="word-form">In this verse: नित्य</div>
+  <p class="word-meaning lang-en">eternal, permanent, Real</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नित्य, शाश्वत</p>
+  <div class="word-usage">
+    <div class="deva">नित्यं ब्रह्म सत्यम्।</div>
+    <div class="usage-iast">nityaṃ brahma satyam.</div>
+    <div class="usage-meaning lang-en">Eternal Brahman is real.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नित्य ब्रह्म सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनित्य</span>
+    <span class="word-iast">anitya</span>
+  </div>
+  <div><span class="word-grammar">adjective (नञ् + नित्य), in compound</span></div>
+  <div class="word-form">In this verse: अनित्य</div>
+  <p class="word-meaning lang-en">impermanent, transient, unreal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनित्य, क्षणिक</p>
+  <div class="word-usage">
+    <div class="deva">अनित्यं जगत् त्यज।</div>
+    <div class="usage-iast">anityaṃ jagat tyaja.</div>
+    <div class="usage-meaning lang-en">Abandon the transient world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनित्य जग सोड.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वस्तु</span>
+    <span class="word-iast">vastu</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, in compound नित्यानित्यवस्तुविवेकः</span></div>
+  <div class="word-form">In this verse: वस्तु</div>
+  <p class="word-meaning lang-en">Reality, the real thing, substance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वस्तू, परम सत्य</p>
+  <div class="word-usage">
+    <div class="deva">वस्तु एकं ब्रह्म।</div>
+    <div class="usage-iast">vastu ekaṃ brahma.</div>
+    <div class="usage-meaning lang-en">The Reality is one Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वस्तू एकच ब्रह्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विवेक</span>
+    <span class="word-iast">viveka</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular in compound नित्यानित्यवस्तुविवेकः</span></div>
+  <div class="word-form">In this verse: विवेकः</div>
+  <p class="word-meaning lang-en">discrimination, discernment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विवेक, ओळख</p>
+  <div class="word-usage">
+    <div class="deva">विवेकेन सत्यं ज्ञायते।</div>
+    <div class="usage-iast">vivekena satyaṃ jñāyate.</div>
+    <div class="usage-meaning lang-en">By discrimination truth is known.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विवेकाने सत्य कळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिगण्</span>
+    <span class="word-iast">parigaṇ</span>
+  </div>
+  <div><span class="word-grammar">verb, परि + √गण् &#x27;to enumerate, reckon&#x27;, passive present 3rd singular</span></div>
+  <div class="word-form">In this verse: परिगण्यते</div>
+  <p class="word-meaning lang-en">is enumerated, is reckoned</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोजले जाते, गणले जाते</p>
+  <div class="word-usage">
+    <div class="deva">साधनं परिगण्यते शास्त्रे।</div>
+    <div class="usage-iast">sādhanaṃ parigaṇyate śāstre.</div>
+    <div class="usage-meaning lang-en">The means is enumerated in scripture.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शास्त्रात साधन मोजले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इह</span>
+    <span class="word-iast">iha</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb, in compound इहामुत्रफलभोगविरागः</span></div>
+  <div class="word-form">In this verse: इह</div>
+  <p class="word-meaning lang-en">here, in this world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इह, या लोकात</p>
+  <div class="word-usage">
+    <div class="deva">इह शान्तिं लभस्व।</div>
+    <div class="usage-iast">iha śāntiṃ labhasva.</div>
+    <div class="usage-meaning lang-en">Attain peace here.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथे शांती मिळव.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमुत्र</span>
+    <span class="word-iast">amutra</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb, in compound</span></div>
+  <div class="word-form">In this verse: अमुत्र</div>
+  <p class="word-meaning lang-en">there, in the other world, hereafter</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परलोकात, तेथे</p>
+  <div class="word-usage">
+    <div class="deva">अमुत्र फलं भुङ्क्ते।</div>
+    <div class="usage-iast">amutra phalaṃ bhuṅkte.</div>
+    <div class="usage-meaning lang-en">One enjoys the fruit hereafter.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परलोकात फळ भोगावे लागते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">फल</span>
+    <span class="word-iast">phala</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, in compound इहामुत्रफलभोगविरागः</span></div>
+  <div class="word-form">In this verse: फल</div>
+  <p class="word-meaning lang-en">fruit, result, success</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फळ, परिणाम</p>
+  <div class="word-usage">
+    <div class="deva">कर्मणः फलं भुङ्क्ते।</div>
+    <div class="usage-iast">karmaṇaḥ phalaṃ bhuṅkte.</div>
+    <div class="usage-meaning lang-en">One enjoys the fruit of action.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्माचे फळ भोगावे लागते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भोग</span>
+    <span class="word-iast">bhoga</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, in compound</span></div>
+  <div class="word-form">In this verse: भोग</div>
+  <p class="word-meaning lang-en">enjoyment, experience of fruits</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोग, उपभोग</p>
+  <div class="word-usage">
+    <div class="deva">भोगो बन्धनं भवति।</div>
+    <div class="usage-iast">bhogo bandhanaṃ bhavati.</div>
+    <div class="usage-meaning lang-en">Enjoyment becomes bondage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोग बंधन होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विराग</span>
+    <span class="word-iast">virāga</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular in compound इहामुत्रफलभोगविरागः</span></div>
+  <div class="word-form">In this verse: विरागः</div>
+  <p class="word-meaning lang-en">aversion, dispassion, detachment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वैराग्य, विरक्ती</p>
+  <div class="word-usage">
+    <div class="deva">विरागेण मनः शान्तं भवति।</div>
+    <div class="usage-iast">virāgeṇa manaḥ śāntaṃ bhavati.</div>
+    <div class="usage-meaning lang-en">By dispassion the mind becomes calm.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वैराग्याने मन शांत होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, in compound तदनन्तरम्</span></div>
+  <div class="word-form">In this verse: तद्</div>
+  <p class="word-meaning lang-en">that, him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो, त्याला</p>
+  <div class="word-usage">
+    <div class="deva">तं गुरुं नमामि।</div>
+    <div class="usage-iast">taṃ guruṃ namāmi.</div>
+    <div class="usage-meaning lang-en">I bow to that guru.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या गुरूंना मी वंदन करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनन्तर</span>
+    <span class="word-iast">anantara</span>
+  </div>
+  <div><span class="word-grammar">adjective/adverb, neuter, nominative/accusative singular in compound तदनन्तरम्</span></div>
+  <div class="word-form">In this verse: अनन्तरम्</div>
+  <p class="word-meaning lang-en">next, immediately after</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यानंतर, पुढचे</p>
+  <div class="word-usage">
+    <div class="deva">अनन्तरं गुरुं पृच्छ।</div>
+    <div class="usage-iast">anantaraṃ guruṃ pṛccha.</div>
+    <div class="usage-meaning lang-en">Next, ask the guru.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यानंतर गुरूंना विचार.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शम</span>
+    <span class="word-iast">śama</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, in compound शमादिषट्कसम्पत्तिः</span></div>
+  <div class="word-form">In this verse: शम</div>
+  <p class="word-meaning lang-en">calmness, tranquillity of mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शम, मनाची शांतता</p>
+  <div class="word-usage">
+    <div class="deva">शमेन मनः स्थिरं भवति।</div>
+    <div class="usage-iast">śamena manaḥ sthiraṃ bhavati.</div>
+    <div class="usage-meaning lang-en">By calmness the mind becomes steady.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शमाने मन स्थिर होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">षट्क</span>
+    <span class="word-iast">ṣaṭka</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, in compound</span></div>
+  <div class="word-form">In this verse: षट्क</div>
+  <p class="word-meaning lang-en">group of six, hexad</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>षट्क, सहांचा समूह</p>
+  <div class="word-usage">
+    <div class="deva">षट्कं गुणानां साधनम्।</div>
+    <div class="usage-iast">ṣaṭkaṃ guṇānāṃ sādhanam.</div>
+    <div class="usage-meaning lang-en">The group of six virtues is a means.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सहा गुणांचा समूह साधन आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सम्पत्ति</span>
+    <span class="word-iast">sampatti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular in compound शमादिषट्कसम्पत्तिः</span></div>
+  <div class="word-form">In this verse: सम्पत्तिः</div>
+  <p class="word-meaning lang-en">wealth, endowment, attainment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपत्ती, प्राप्ती</p>
+  <div class="word-usage">
+    <div class="deva">सम्पत्तिः गुणैर्भवति।</div>
+    <div class="usage-iast">sampattiḥ guṇair bhavati.</div>
+    <div class="usage-meaning lang-en">Endowment comes by virtues.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपत्ती गुणांनी मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुमुक्षुत्व</span>
+    <span class="word-iast">mumukṣutva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: मुमुक्षुत्वम्</div>
+  <p class="word-meaning lang-en">longing for liberation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुमुक्षुत्व, मुक्तीची तळमळ</p>
+  <div class="word-usage">
+    <div class="deva">मुमुक्षुत्वं साधकं प्रेरयति।</div>
+    <div class="usage-iast">mumukṣutvaṃ sādhakaṃ prerayati.</div>
+    <div class="usage-meaning lang-en">Longing for liberation impels the seeker.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुमुक्षुत्व साधकाला प्रेरणा देते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: इति</div>
+  <p class="word-meaning lang-en">thus, so (marking quoted words)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे, इति (उद्धरण दर्शवणारे)</p>
+  <div class="word-usage">
+    <div class="deva">सत्यमिति गुरुरुवाच।</div>
+    <div class="usage-iast">satyam iti gurur uvāca.</div>
+    <div class="usage-meaning lang-en">&#x27;Truth,&#x27; thus spoke the guru.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;सत्य&#x27; असे गुरू म्हणाले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्फुट</span>
+    <span class="word-iast">sphuṭa</span>
+  </div>
+  <div><span class="word-grammar">adjective/adverb, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: स्फुटम्</div>
+  <p class="word-meaning lang-en">clear, manifest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्पष्ट</p>
+  <div class="word-usage">
+    <div class="deva">स्फुटं सत्यं शृणु।</div>
+    <div class="usage-iast">sphuṭaṃ satyaṃ śṛṇu.</div>
+    <div class="usage-meaning lang-en">Hear the clear truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्पष्ट सत्य ऐक.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The famous sādhana-catuṣṭaya is ordered with intent: discrimination first, because seeing the transient as transient loosens desire for its fruits here and hereafter. Then the sixfold inner wealth steadies the mind, and longing for liberation gives the whole movement its fire. The list is a psychology of freedom, not a bureaucratic checklist. Each means nourishes the next.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रसिद्ध साधनचतुष्टय हेतुपुरस्सर क्रमाने मांडले आहे : प्रथम विवेक, कारण क्षणिकाला क्षणिक पाहिल्याने इह-परलोकातील फलांची इच्छा सैल होते. मग षट्संपत्ती मन स्थिर करते आणि मुमुक्षुत्व संपूर्ण हालचालीला अग्नी देते. ही यादी स्वातंत्र्याचे मानसशास्त्र आहे, नोकरशाहीची तपासणी-यादी नव्हे. प्रत्येक साधन पुढच्याला पोषण देते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>तत्र विवेकिनो विरक्तस्येत्यादिना कथितं विवेकादिकं क्रमतो निर्दिशति आदावित्यादिना ।</p><p>विवेकादीनां मध्ये पूर्वपूर्वस्य उत्तरोत्तरहेतुत्वात् क्रमः समाश्रितः । इदं नित्यम्, इदमनित्यमिति जानानः किल अनित्याद्विरज्येत । अतः नित्यानित्यवस्तुविवेकाभावे वैराग्यं दुस्सम्पादमिति विवेकस्य वैराग्यहेतुत्वम् । वैराग्यवत एव पुरुषस्य अन्तर्बहिरिन्द्रियनिरोधरूपशान्तिदान्ती । तत्रापि निरुद्धान्तःकरणस्यैव बहिरिन्द्रियनिरोधरूपदमः, मनस्सम्बन्धाभावे इतरेषामिन्द्रियाणामकिञ्चित्करत्वात् । तर्हि शमे सति दमस्य स्वतःसिद्धत्वात् किमिति तस्य साधनकोटिप्रविष्टत्वमिति चेत्, “इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः” इति गीतोकरीत्या बाह्येन्द्रियनिरोधाभावे शमस्य दृढत्वाभावात् । जितेन्द्रियस्यैवोपरमशब्दितसंन्यासः, तस्यैव शीतोष्णादिद्वन्द्वसहिष्णुत्वरूपा तितिक्षा, तस्यैव बाह्यविक्षेपाभावाद् ब्रह्मण्यैकपर्येणावस्थानरक्षणं समाधानम्, एतादृशगुणविशिष्टस्यैव “ब्रह्मैकमस्ति जगन्मिथ्या” इत्युपदिश्यमानगुरुवेदान्तवाक्यविश्वासरूपा श्रद्धेति शमादिषट्कमध्येपि पूर्वापरीभावे कारणं सुवचम् । एतादृशः किल पुरुषधौरेयो मोक्षादन्यन्न कामयते, तत्र विलम्बं च न सहत इति तीव्रमुमुक्षावान् भवितुमर्हतीत्यभिप्रायेण “आदौ नित्यानित्येत्याद्याह” । तदनन्तरमिहामुत्रफलभोगविराग इति च । तेन विवेकानन्तर्यस्य वैराग्ये कथनेन “तदुदितस्स हि यो यदनन्तरः” इति न्यायेन विवेककार्यत्वं वैराग्ये उक्तप्रायम् । तदनन्तरमित्युत्तरत्राप्यनुषज्यते, वैराग्यानन्तरं शमादिसम्पत्तिः, तदनन्तरं मुमुक्षुत्वमिति ।</p></div><div class="lang-en"><div class="trans-label">English</div><p>There he indicates in order, by “first” and the rest, discrimination and the rest stated by “of the discriminating, dispassionate one” and so on.</p><p>Among discrimination and the rest, order is adopted because each preceding is the cause of each succeeding. One who knows “this is eternal, this is non-eternal” will indeed become dispassionate toward the non-eternal. Hence in the absence of discrimination between eternal and non-eternal things dispassion is hard to accomplish; thus discrimination is the cause of dispassion. Only for a dispassionate man are calmness and self-control, of the form of restraint of inner and outer senses. Even there, restraint of the outer senses in the form of dama belongs only to one whose inner organ is restrained, since in the absence of the mind&#x27;s connection the other senses do nothing. If it be asked, then, since when calmness is present dama is accomplished of itself, why is it included in the category of means? Because, in the manner stated in the Gītā, “the turbulent senses forcibly carry away the mind,” in the absence of restraint of the outer senses calmness has no firmness. Only for one who has conquered the senses is there saṃnyāsa denoted by withdrawal; only for him forbearance of the form of enduring pairs such as cold and heat; only for him, through absence of outward distraction, preservation of abiding with single intent in Brahman, which is concentration; only for one qualified by such qualities faith of the form of trust in the guru&#x27;s and Vedānta&#x27;s sentence being taught, “Brahman alone is, the world is unreal”: thus even among the six beginning with calmness the reason for precedence and succession is easy to state. Such a foremost man indeed desires nothing other than liberation and does not bear delay in it, so he is fit to be one of intense longing for liberation: with this intent he says “first, discrimination between eternal and non-eternal” and the rest, and “next, dispassion toward enjoyment of fruits here and hereafter.” By stating immediate succession after discrimination for dispassion, by the maxim “he who is immediately after that is born of that,” dispassion&#x27;s being the effect of discrimination is as good as stated. “Next” is to be carried over later too: after dispassion, endowment with calmness and the rest; after that, longing for liberation.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तेथे “विवेकिनो विरक्तस्य” इत्यादींनी सांगितलेले विवेकादी क्रमाने “आदौ” इत्यादींनी निर्दिशितो.</p><p>विवेकादींमध्ये पूर्वपूर्वाचे उत्तरोत्तरहेतुत्व असल्यामुळे क्रम समाश्रित केला आहे. “हे नित्य, हे अनित्य” असे जाणणारा अनित्यापासून विरक्त होईलच. म्हणून नित्यानित्यवस्तुविवेकाच्या अभावी वैराग्य दुस्संपाद्य असल्यामुळे विवेकाचे वैराग्यहेतुत्व आहे. वैराग्यवंत पुरुषालाच अन्तर्बहिरिन्द्रियनिरोधरूप शान्ती व दान्ती असतात. तेथेही निरुद्धान्तःकरण असलेल्यालाच बहिरिन्द्रियनिरोधरूप दम असतो, कारण मनस्संबंधाच्या अभावी इतर इन्द्रिये अकिञ्चित्कर असतात. तर शम असताना दम स्वतःसिद्ध असल्यामुळे त्याचे साधनकोटिप्रविष्टत्व का असे विचाराल तर “इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः” या गीतोक रीतीने बाह्येन्द्रियनिरोधाच्या अभावी शमाला दृढत्व नसल्यामुळे. जितेन्द्रियालाच उपरमशब्दित संन्यास, त्यालाच शीतोष्णादी द्वन्द्वसहिष्णुत्वरूप तितिक्षा, त्यालाच बाह्यविक्षेपाच्या अभावामुळे ब्रह्मात एकपर्याने अवस्थानरक्षण म्हणजे समाधान, अशा गुणांनी विशिष्ट असलेल्यालाच “ब्रह्मैकमस्ति जगन्मिथ्या” असे उपदिश्यमान गुरुवेदान्तवाक्यविश्वासरूप श्रद्धा; याप्रमाणे शमादी षट्कातही पूर्वापरीभावाचे कारण सुवच आहे. असा पुरुषधौरेय मोक्षाहून अन्य काही कामत नाही व तेथे विलंबही सहन करत नाही, म्हणून तीव्रमुमुक्षावान् होण्यास अर्ह आहे या अभिप्रायाने “आदौ नित्यानित्य” इत्यादी म्हणतो, आणि “तदनन्तरमिहामुत्रफलभोगविरागः”. वैराग्यात विवेकानन्तर्य सांगितल्याने “तदुदितस्स हि यो यदनन्तरः” या न्यायाने वैराग्यात विवेककार्यत्व उक्तप्राय आहे. “तदनन्तरम्” हे पुढेही अनुषक्त करावे: वैराग्यानंतर शमादिसंपत्ती, त्यानंतर मुमुक्षुत्व.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">GRETIL reads parigamyate (परिगम्यते); corrected to parigaṇyate (परिगण्यते) with Madhavananda and the select-verses cross-check. The verse has six anuṣṭubh pādas (three 16-syllable lines); metre is given as Anuṣṭubh. Vyākhyā recovery: Intro sentence printed at end of v.18 gloss, filed here.; Verse printed as two units in edition (19 marker mid-verse); gloss treats as one.</div>
+
+<div class="pagenav"><a href="verse-18.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 18</div></a><a class="next" href="verse-20.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 20</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

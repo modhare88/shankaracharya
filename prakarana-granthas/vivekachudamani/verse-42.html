@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 42 — Ādi Śaṅkarācārya: “विद्वान् स तस्मा उपसत्तिमीयुषे” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 42 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 42</span>
+</div>
+<h1>Verse 42</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="metre">Chandas &middot; <span class="deva">Upajāti (11 × 4)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">विद्वान् स तस्मा उपसत्तिमीयुषे<br>मुमुक्षवे साधु यथोक्तकारिणे ।<br>प्रशान्तचित्ताय शमान्विताय<br>तत्त्वोपदेशं कृपयैव कुर्यात् ॥</div>
+  <div class="verse-iast">vidvān sa tasmā upasattim īyuṣe<br>mumukṣave sādhu yathoktakāriṇe |<br>praśāntacittāya śamānvitāya<br>tattvopadeśaṃ kṛpayaiva kuryāt ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">विद्वान् सः तस्मै उपसत्तिम् ईयुषे ।<br>मुमुक्षवे साधु यथोक्तकारिणे ।<br>प्रशान्तचित्ताय शमान्विताय ।<br>तत्त्वोपदेशम् कृपया एव कुर्यात् ॥</div><div class="vig-iast">vidvān saḥ tasmai upasattim īyuṣe /<br>mumukṣave sādhu yathoktakāriṇe /<br>praśāntacittāya śamānvitāya /<br>tattvopadeśam kṛpayā eva kuryāt //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">सः विद्वान् तस्मै उपसत्तिम् ईयुषे मुमुक्षवे साधु यथोक्तकारिणे प्रशान्तचित्ताय शमान्विताय कृपया एव तत्त्वोपदेशम् कुर्यात् ॥</div><div class="vig-iast">saḥ vidvān tasmai upasattim īyuṣe mumukṣave sādhu yathoktakāriṇe praśāntacittāya śamānvitāya kṛpayā eva tattvopadeśam kuryāt ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>To him who has sought his protection, thirsting for liberation, who duly obeys the injunctions of the scriptures, who is of a serene mind, and endowed with calmness—(to such a one) the sage proceeds to inculcate the truth out of sheer grace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जो त्याच्या शरण आला आहे, मुक्तीची तळमळ बाळगतो, शास्त्रांच्या आज्ञांचे यथोचित पालन करतो, ज्याचे मन प्रशान्त आहे आणि जो शमाने युक्त आहे, अशा त्याला विद्वान केवळ कृपेने तत्त्वाचा उपदेश करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्वस्</span>
+    <span class="word-iast">vidvas</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine nominative singular</span></div>
+  <div class="word-form">In this verse: विद्वान्</div>
+  <p class="word-meaning lang-en">the learned one, the sage</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्वान</p>
+  <div class="word-usage">
+    <div class="deva">विद्वान् उपदिशति ।</div>
+    <div class="usage-iast">vidvān upadiśati.</div>
+    <div class="usage-meaning lang-en">The sage teaches.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्वान उपदेश करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · masculine nominative singular</span></div>
+  <div class="word-form">In this verse: सः</div>
+  <p class="word-meaning lang-en">he, that one</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">सः आगच्छति ।</div>
+    <div class="usage-iast">saḥ āgacchati.</div>
+    <div class="usage-meaning lang-en">He comes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो येतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · masculine dative singular</span></div>
+  <div class="word-form">In this verse: तस्मै</div>
+  <p class="word-meaning lang-en">to him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला</p>
+  <div class="word-usage">
+    <div class="deva">तस्मै उपदिशति ।</div>
+    <div class="usage-iast">tasmai upadiśati.</div>
+    <div class="usage-meaning lang-en">He teaches him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो त्याला उपदेश करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपसत्ति</span>
+    <span class="word-iast">upasatti</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine accusative singular</span></div>
+  <div class="word-form">In this verse: उपसत्तिम्</div>
+  <p class="word-meaning lang-en">approach, resort (to a guru)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरणागती; गुरूकडे येणे</p>
+  <div class="word-usage">
+    <div class="deva">उपसत्तिं करोति ।</div>
+    <div class="usage-iast">upasattiṃ karoti.</div>
+    <div class="usage-meaning lang-en">He approaches (the guru).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो गुरूकडे येतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ईयिवस्</span>
+    <span class="word-iast">īyivas</span>
+  </div>
+  <div><span class="word-grammar">perfect participle of √i · masculine dative singular</span></div>
+  <div class="word-form">In this verse: ईयुषे</div>
+  <p class="word-meaning lang-en">to one who has come/approached</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आलेल्याला</p>
+  <div class="word-usage">
+    <div class="deva">उपसत्तिम् ईयुषे उपदिशेत् ।</div>
+    <div class="usage-iast">upasattim īyuṣe upadiśet.</div>
+    <div class="usage-meaning lang-en">He should teach one who has approached.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरण आलेल्याला उपदेश करावा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुमुक्षु</span>
+    <span class="word-iast">mumukṣu</span>
+  </div>
+  <div><span class="word-grammar">desiderative adjective · masculine dative singular</span></div>
+  <div class="word-form">In this verse: मुमुक्षवे</div>
+  <p class="word-meaning lang-en">to one thirsting for liberation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुमुक्षूला; मुक्तीची इच्छा असलेल्याला</p>
+  <div class="word-usage">
+    <div class="deva">मुमुक्षवे तत्त्वं वदेत् ।</div>
+    <div class="usage-iast">mumukṣave tattvaṃ vadet.</div>
+    <div class="usage-meaning lang-en">He should speak the truth to the seeker of liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुमुक्षूला तत्त्व सांगावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">साधु</span>
+    <span class="word-iast">sādhu</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  <div class="word-form">In this verse: साधु</div>
+  <p class="word-meaning lang-en">duly, well, properly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यथोचितपणे</p>
+  <div class="word-usage">
+    <div class="deva">साधु आचरति ।</div>
+    <div class="usage-iast">sādhu ācarati.</div>
+    <div class="usage-meaning lang-en">He acts properly.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो यथोचित आचरण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यथोक्तकारिन्</span>
+    <span class="word-iast">yathoktakārin</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine dative singular</span></div>
+  <div class="word-form">In this verse: यथोक्तकारिणे</div>
+  <p class="word-meaning lang-en">to one who does as enjoined</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांगितल्याप्रमाणे करणाऱ्याला</p>
+  <div class="word-usage">
+    <div class="deva">यथोक्तकारिणे फलं भवति ।</div>
+    <div class="usage-iast">yathoktakāriṇe phalaṃ bhavati.</div>
+    <div class="usage-meaning lang-en">Fruit comes to one who does as enjoined.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांगितल्याप्रमाणे करणाऱ्याला फळ मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रशान्तचित्त</span>
+    <span class="word-iast">praśāntacitta</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine dative singular</span></div>
+  <div class="word-form">In this verse: प्रशान्तचित्ताय</div>
+  <p class="word-meaning lang-en">to one of serene mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रशान्त मन असलेल्याला</p>
+  <div class="word-usage">
+    <div class="deva">प्रशान्तचित्ताय शान्तिः ।</div>
+    <div class="usage-iast">praśāntacittāya śāntiḥ.</div>
+    <div class="usage-meaning lang-en">Peace is for the serene-minded.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रशान्त मन असलेल्याला शांती मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शमान्वित</span>
+    <span class="word-iast">śamānvita</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine dative singular</span></div>
+  <div class="word-form">In this verse: शमान्विताय</div>
+  <p class="word-meaning lang-en">to one endowed with calmness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शमाने युक्त असलेल्याला</p>
+  <div class="word-usage">
+    <div class="deva">शमान्विताय उपदिशेत् ।</div>
+    <div class="usage-iast">śamānvitāya upadiśet.</div>
+    <div class="usage-meaning lang-en">He should teach one endowed with calmness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शमाने युक्त असलेल्याला उपदेश करावा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्त्वोपदेश</span>
+    <span class="word-iast">tattvopadeśa</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine accusative singular</span></div>
+  <div class="word-form">In this verse: तत्त्वोपदेशम्</div>
+  <p class="word-meaning lang-en">instruction in the Truth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्वाचा उपदेश</p>
+  <div class="word-usage">
+    <div class="deva">तत्त्वोपदेशं करोति ।</div>
+    <div class="usage-iast">tattvopadeśaṃ karoti.</div>
+    <div class="usage-meaning lang-en">He gives instruction in the Truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो तत्त्वाचा उपदेश करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृपा</span>
+    <span class="word-iast">kṛpā</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine instrumental singular</span></div>
+  <div class="word-form">In this verse: कृपया</div>
+  <p class="word-meaning lang-en">by grace, out of compassion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृपेने</p>
+  <div class="word-usage">
+    <div class="deva">कृपया रक्षति ।</div>
+    <div class="usage-iast">kṛpayā rakṣati.</div>
+    <div class="usage-meaning lang-en">He protects out of compassion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो कृपेने रक्षण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: एव</div>
+  <p class="word-meaning lang-en">only, indeed, sheer</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ; च</p>
+  <div class="word-usage">
+    <div class="deva">कृपयैव ददाति ।</div>
+    <div class="usage-iast">kṛpayaiva dadāti.</div>
+    <div class="usage-meaning lang-en">He gives out of sheer grace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो केवळ कृपेने देतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृ</span>
+    <span class="word-iast">kṛ</span>
+  </div>
+  <div><span class="word-grammar">verb √kṛ · optative 3rd person singular</span></div>
+  <div class="word-form">In this verse: कुर्यात्</div>
+  <p class="word-meaning lang-en">should do, should impart</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करावा</p>
+  <div class="word-usage">
+    <div class="deva">उपदेशं कुर्यात् ।</div>
+    <div class="usage-iast">upadeśaṃ kuryāt.</div>
+    <div class="usage-meaning lang-en">He should impart instruction.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याने उपदेश करावा.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The verse lists the adhikārin&#x27;s marks—approach to the guru, mumukṣā, obedience, serenity, calm—and echoes Muṇḍaka Upaniṣad 1.2.13. Teaching is given out of grace, not sold or earned as a wage.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक अधिकारी शिष्याची लक्षणे सांगतो — गुरूकडे येणे, मुमुक्षा, आज्ञापालन, प्रशान्तता, शम — आणि मुण्डक उपनिषद 1.2.13 चा प्रतिध्वनी आहे. उपदेश कृपेने दिला जातो; तो विकला जात नाही किंवा मजुरी म्हणून मिळवला जात नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>स विद्वान् ब्रह्मवित्तमो देशिक उपसत्तिमीयुषे विधिवत् समीपं गताय मुमुक्षवे मोक्षं कामयमानाय साधु यथोक्तकारिणे सम्यग्विहितानुष्ठात्रे । एतेन शिष्टत्वमुक्तम् । “नाविरतो दुश्चरितान्नाशान्तो नासमाहितः । नाशान्तमानसो वापि प्रज्ञानेनैनमाप्नुयात्” इत्युक्तत्वात् । श्रोत्रियत्वमवृजिनत्वं मोक्षकामनातिरिक्तकामशून्यत्वं च शिष्येऽवेक्षणीयमिति भावः । प्रशान्तचित्ताय देहादिब्रह्मपर्यन्तभोग्यवस्तुनो विरज्य स्वलक्ष्ये नियतावस्थितमनस्काय, शमान्विताय निगृहीतबहिरिन्द्रियाय, एतेन शमादिषट्कमुक्तमधिकारिविशेषणम् । तस्मै वैराग्यादिगुणगणमण्डिताय तत्त्वोपदेशं कृपया तदीयदुःखप्रहाणेच्छयाप्तकामस्य स्पृहान्तराभावात् कृपयैवेत्येवकारो भिन्नक्रमः । अधिकारिणि लब्धे नोदासितव्यं, पात्रे दत्ता ब्रह्मविद्या लोकानुग्रहार्थं प्रतिष्ठिता भवतीति भावः । इत्थं च सर्वानर्थहेतुभूताविद्यानिवर्तकब्रह्मविद्यापारम्पर्याविच्छेदः स्वशिष्यमोचनं चोपदेशस्य फलम् । तत्र गुरुशिष्यसंवादरूपेण प्रकरणप्रणयनं सुलभतया तत्त्वस्य श्रोतृबुद्ध्यारोहाय । अत एव किलाख्यायिकामाख्यायिकां तत्र तत्र श्रुतिरपि । तेन गुरुलक्षणं शिष्यलक्षणं प्रष्टव्याद्यंशाः सर्वेऽनायासेनास्माभिर्ज्ञातुं शक्यन्त इति ।</p></div><div class="lang-en"><div class="trans-label">English</div><p>That wise one, the most eminent knower of Brahman, the teacher, to him who has come for approach, who has duly come near, who longs for release, who desires release, who duly does as stated, who properly performs what is enjoined — by this, being well-conducted is stated, since it is said, “Not one who has not desisted from evil conduct, not one who is not calm, not one who is not composed, nor one whose mind is not calm, can attain Him by knowledge”. The purport is that being a śrotriya, sinlessness and freedom from desire other than the desire for release are to be observed in the disciple. To him whose mind is tranquil, whose mind, having become dispassionate towards enjoyable things from the body up to Brahmā, is steadily fixed on his own goal; endowed with śama, whose external senses are restrained — by this the sixfold śama and the rest is stated as a qualifier of the aspirant. To him, adorned with the host of qualities, dispassion and the rest, instruction in the truth, out of compassion, out of the desire to remove his suffering: since one whose desires are fulfilled has no other longing, the “eva” in “kṛpayaiva” is in a different order. When a qualified person is obtained, one should not be indifferent; imparted to a worthy recipient, the knowledge of Brahman becomes established for the benefit of the world; such is the purport. Thus the fruit of instruction is the unbroken continuity of the tradition of the knowledge of Brahman, which removes ignorance, the cause of all calamity, and the release of one&#x27;s own disciple. There, the composition of the treatise in the form of a dialogue between guru and disciple is for the truth to ascend easily into the hearer&#x27;s intellect. For that very reason, indeed, śruti too tells story after story here and there. By that, the characteristics of the guru, the characteristics of the disciple, the points to be asked and the rest can all be known by us without effort.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तो विद्वान्, ब्रह्मवित्तम देशिक, उपसत्तीला आलेल्याला, विधिपूर्वक समीप गेलेल्याला, मुमुक्षूला, मोक्षाची कामना करणाऱ्याला, साधु यथोक्तकारीला, सम्यक् विहिताचे अनुष्ठान करणाऱ्याला — याने शिष्टत्व सांगितले आहे, कारण म्हटले आहे, ‘दुश्चरितापासून न विरत झालेला, अशांत, असमाहित किंवा अशांत मनाचा मनुष्य प्रज्ञानाने याला प्राप्त होत नाही’. श्रोत्रियत्व, अवृजिनत्व व मोक्षकामनेहून अतिरिक्त कामशून्यत्व शिष्यात अवेक्षणीय आहे, असा भाव. प्रशांतचित्ताला, देहापासून ब्रह्मापर्यंतच्या भोग्य वस्तूपासून विरक्त होऊन स्वलक्ष्यात नियत अवस्थित मन असलेल्याला; शमान्विताला, निगृहीत बहिरिंद्रिय असलेल्याला — याने शमादी षट्क अधिकारीविशेषण म्हणून सांगितले आहे. त्या वैराग्यादी गुणगणाने मंडित असलेल्याला तत्त्वोपदेश कृपेने, त्याच्या दुःखनिवारणाच्या इच्छेने — आप्तकामाला अन्य स्पृहा नसल्याने ‘कृपयैव’ यातील एवकार भिन्नक्रम आहे. अधिकारी मिळाला असता उदासीन राहू नये; पात्राला दिलेली ब्रह्मविद्या लोकानुग्रहार्थ प्रतिष्ठित होते, असा भाव. अशा प्रकारे सर्व अनर्थांचे कारण असलेल्या अविद्येचे निवर्तन करणाऱ्या ब्रह्मविद्यापरंपरेचा अविच्छेद व स्वशिष्यमोचन हे उपदेशाचे फळ आहे. तेथे गुरुशिष्यसंवादरूपाने प्रकरणाचे प्रणयन तत्त्व श्रोत्याच्या बुद्धीत सुलभतेने आरोहण व्हावे म्हणून आहे. म्हणूनच खरोखर श्रुतीही तेथे तेथे आख्यायिका आख्यायिका सांगते. त्याने गुरुलक्षण, शिष्यलक्षण, प्रष्टव्यादी अंश सर्व आम्हाला अनायासे जाणता येतात.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Narrative verse; no speaker marker. An adaptation of Muṇḍaka Upaniṣad 1.2.13 (Madhavananda&#x27;s note). Vyākhyā recovery: Second paragraph of combined Sringeri 43+44 gloss.</div>
+
+<div class="pagenav"><a href="verse-41.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 41</div></a><a class="next" href="verse-43.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 43</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

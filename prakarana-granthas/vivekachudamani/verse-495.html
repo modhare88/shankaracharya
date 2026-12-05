@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 495 — Ādi Śaṅkarācārya: “सर्वेषु भूतेष्वहमेव संस्थितो ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 495 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 495</span>
+</div>
+<h1>Verse 495</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Upajāti (mixed; 12, 11, 11, 12)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">सर्वेषु भूतेष्वहमेव संस्थितो ।<br>ज्ञानात्मनान्तर्बहिराश्रयः सन् ।<br>भोक्ता च भोग्यं स्वयमेव सर्वं ।<br>यद्यत्पृथग्दृष्टमिदन्तया पुरा ॥</div>
+  <div class="verse-iast">sarveṣu bhūteṣv aham eva saṃsthito /<br>jñānātmanāntarbahirāśrayaḥ san /<br>bhoktā ca bhogyaṃ svayam eva sarvaṃ /<br>yad yat pṛthag dṛṣṭam idantayā purā //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सर्वेषु भूतेषु अहम् एव संस्थितः ।<br>ज्ञानात्मना अन्तर्बहिराश्रयः सन् ।<br>भोक्ता च भोग्यम् स्वयम् एव सर्वम् ।<br>यत् यत् पृथक् दृष्टम् इदन्तया पुरा ॥</div><div class="vig-iast">sarveṣu bhūteṣu aham eva saṃsthitaḥ /<br>jñānātmanā antarbahirāśrayaḥ san /<br>bhoktā ca bhogyam svayam eva sarvam /<br>yat yat pṛthak dṛṣṭam idantayā purā //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">ज्ञानात्मना अन्तर्बहिराश्रयः सन् अहम् एव सर्वेषु भूतेषु संस्थितः । भोक्ता च भोग्यम् सर्वम् स्वयम् एव, यत् यत् पुरा इदन्तया पृथक् दृष्टम् ॥</div><div class="vig-iast">jñānātmanā antarbahirāśrayaḥ san aham eva sarveṣu bhūteṣu saṃsthitaḥ | bhoktā ca bhogyam sarvam svayam eva, yat yat purā idantayā pṛthak dṛṣṭam ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>I alone reside in all beings as Knowledge, being their internal and external support. I myself am the enjoyer and all that is enjoyable, — whatever I looked upon as &#x27;this&#x27; or the not-Self previously.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानस्वरूपाने अंतर व बाह्य आश्रय असलेला मीच सर्व भूतांमध्ये स्थित आहे. भोक्ता व भोग्य सर्व काही मीच आहे — जे जे पूर्वी &#x27;हे&#x27; म्हणून, पृथक् पाहिले होते ते सर्व.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">pronoun/adjective · neuter · locative plural</span></div>
+  <div class="word-form">In this verse: सर्वेषु</div>
+  <p class="word-meaning lang-en">in all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">सर्वेषु भूतेष्वात्मा ।</div>
+    <div class="usage-iast">sarveṣu bhūteṣv ātmā.</div>
+    <div class="usage-meaning lang-en">The Self is in all beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा सर्व भूतांमध्ये आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूत</span>
+    <span class="word-iast">bhūta</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · locative plural</span></div>
+  <div class="word-form">In this verse: भूतेषु</div>
+  <p class="word-meaning lang-en">in beings</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूतांमध्ये; प्राण्यांमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">भूतेष्वहमेव संस्थितः ।</div>
+    <div class="usage-iast">bhūteṣv aham eva saṃsthitaḥ.</div>
+    <div class="usage-meaning lang-en">In beings I alone reside.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूतांमध्ये मीच स्थित आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun · nominative singular</span></div>
+  <div class="word-form">In this verse: अहम्</div>
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहमेव सर्वम् ।</div>
+    <div class="usage-iast">aham eva sarvam.</div>
+    <div class="usage-meaning lang-en">I alone am all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मीच सर्व आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable emphatic particle</span></div>
+  <div class="word-form">In this verse: एव</div>
+  <p class="word-meaning lang-en">alone, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च</p>
+  <div class="word-usage">
+    <div class="deva">अहमेव संस्थितः ।</div>
+    <div class="usage-iast">aham eva saṃsthitaḥ.</div>
+    <div class="usage-meaning lang-en">I alone reside.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मीच स्थित आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संस्थित</span>
+    <span class="word-iast">saṃsthita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of sam-√sthā · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: संस्थितः</div>
+  <p class="word-meaning lang-en">residing, established</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थित; वसलेला</p>
+  <div class="word-usage">
+    <div class="deva">सर्वेषु संस्थित आत्मा ।</div>
+    <div class="usage-iast">sarveṣu saṃsthita ātmā.</div>
+    <div class="usage-meaning lang-en">The Self resides in all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा सर्वांमध्ये स्थित आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञानात्मन्</span>
+    <span class="word-iast">jñānātman</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · instrumental singular</span></div>
+  <div class="word-form">In this verse: ज्ञानात्मना</div>
+  <p class="word-meaning lang-en">as Knowledge itself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानस्वरूपाने</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानात्मनाश्रय आत्मा ।</div>
+    <div class="usage-iast">jñānātmanāśraya ātmā.</div>
+    <div class="usage-meaning lang-en">As Knowledge itself the Self is the support.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानस्वरूपाने आत्मा आश्रय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तर्बहिराश्रय</span>
+    <span class="word-iast">antarbahirāśraya</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: अन्तर्बहिराश्रयः</div>
+  <p class="word-meaning lang-en">the internal and external support</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंतर व बाह्य आश्रय</p>
+  <div class="word-usage">
+    <div class="deva">अन्तर्बहिराश्रय आत्मा ।</div>
+    <div class="usage-iast">antarbahirāśraya ātmā.</div>
+    <div class="usage-meaning lang-en">The Self is the internal and external support.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा अंतर व बाह्य आश्रय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्</span>
+    <span class="word-iast">sat</span>
+  </div>
+  <div><span class="word-grammar">present participle of √as · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: सन्</div>
+  <p class="word-meaning lang-en">being</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असलेला; असून</p>
+  <div class="word-usage">
+    <div class="deva">आश्रयः सन्नहमेव स्थितः ।</div>
+    <div class="usage-iast">āśrayaḥ sann aham eva sthitaḥ.</div>
+    <div class="usage-meaning lang-en">Being the support, I alone stand.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आश्रय असून मीच स्थित आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भोक्तृ</span>
+    <span class="word-iast">bhoktṛ</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: भोक्ता</div>
+  <p class="word-meaning lang-en">the enjoyer</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोक्ता</p>
+  <div class="word-usage">
+    <div class="deva">भोक्ता च भोग्यं चात्मा ।</div>
+    <div class="usage-iast">bhoktā ca bhogyaṃ cātmā.</div>
+    <div class="usage-meaning lang-en">The Self is enjoyer and enjoyed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा भोक्ता व भोग्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: च</div>
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि; व</p>
+  <div class="word-usage">
+    <div class="deva">भोक्ता च भोग्यं च ।</div>
+    <div class="usage-iast">bhoktā ca bhogyaṃ ca.</div>
+    <div class="usage-meaning lang-en">The enjoyer and the enjoyed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोक्ता व भोग्य.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भोग्य</span>
+    <span class="word-iast">bhogya</span>
+  </div>
+  <div><span class="word-grammar">gerundive/noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: भोग्यम्</div>
+  <p class="word-meaning lang-en">all that is enjoyable, the enjoyed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोग्य</p>
+  <div class="word-usage">
+    <div class="deva">भोग्यं सर्वमात्मैव ।</div>
+    <div class="usage-iast">bhogyaṃ sarvam ātmaiva.</div>
+    <div class="usage-meaning lang-en">All that is enjoyable is the Self alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोग्य सर्व आत्माच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वयम्</span>
+    <span class="word-iast">svayam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable reflexive pronoun</span></div>
+  <div class="word-form">In this verse: स्वयम्</div>
+  <p class="word-meaning lang-en">myself, oneself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतः; मीच</p>
+  <div class="word-usage">
+    <div class="deva">स्वयमेव सर्वमहम् ।</div>
+    <div class="usage-iast">svayam eva sarvam aham.</div>
+    <div class="usage-meaning lang-en">Myself alone am I all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतः मीच सर्व आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">pronoun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: सर्वम्</div>
+  <p class="word-meaning lang-en">all, everything</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व; सर्व काही</p>
+  <div class="word-usage">
+    <div class="deva">सर्वं ब्रह्मैव ।</div>
+    <div class="usage-iast">sarvaṃ brahmaiva.</div>
+    <div class="usage-meaning lang-en">All is Brahman alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व ब्रह्मच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यद्</span>
+    <span class="word-iast">yad</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun · neuter · nominative singular (yad yat, whatever)</span></div>
+  <div class="word-form">In this verse: यत्</div>
+  <p class="word-meaning lang-en">whatever</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे जे</p>
+  <div class="word-usage">
+    <div class="deva">यद्यद्दृष्टं तदात्मा ।</div>
+    <div class="usage-iast">yad yad dṛṣṭaṃ tad ātmā.</div>
+    <div class="usage-meaning lang-en">Whatever was seen, that is the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे जे पाहिले ते आत्मा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पृथक्</span>
+    <span class="word-iast">pṛthak</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  <div class="word-form">In this verse: पृथक्</div>
+  <p class="word-meaning lang-en">separately, as different</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पृथक्; वेगळे</p>
+  <div class="word-usage">
+    <div class="deva">पृथग्दृष्टं पुरा जगत् ।</div>
+    <div class="usage-iast">pṛthag dṛṣṭaṃ purā jagat.</div>
+    <div class="usage-meaning lang-en">The world was formerly seen as separate.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्वी जग पृथक् पाहिले होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृष्ट</span>
+    <span class="word-iast">dṛṣṭa</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of √dṛś · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: दृष्टम्</div>
+  <p class="word-meaning lang-en">seen, looked upon</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहिलेले</p>
+  <div class="word-usage">
+    <div class="deva">मया दृष्टं सर्वम् ।</div>
+    <div class="usage-iast">mayā dṛṣṭaṃ sarvam.</div>
+    <div class="usage-meaning lang-en">All was seen by me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी सर्व पाहिले होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदन्ता</span>
+    <span class="word-iast">idantā</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · instrumental singular</span></div>
+  <div class="word-form">In this verse: इदन्तया</div>
+  <p class="word-meaning lang-en">as &#x27;this&#x27; (thisness)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;हे&#x27; म्हणून; इदंतया</p>
+  <div class="word-usage">
+    <div class="deva">इदन्तया दृष्टं जगत् ।</div>
+    <div class="usage-iast">idantayā dṛṣṭaṃ jagat.</div>
+    <div class="usage-meaning lang-en">The world was seen as &#x27;this&#x27;.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग &#x27;हे&#x27; म्हणून पाहिले होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरा</span>
+    <span class="word-iast">purā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  <div class="word-form">In this verse: पुरा</div>
+  <p class="word-meaning lang-en">previously, before</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्वी</p>
+  <div class="word-usage">
+    <div class="deva">पुरा पृथग्दृष्टम् ।</div>
+    <div class="usage-iast">purā pṛthag dṛṣṭam.</div>
+    <div class="usage-meaning lang-en">Previously it was seen as separate.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्वी पृथक् पाहिले होते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The negation turns to inclusion: the Self that is none of the objects is the support of all beings, inside and outside, as knowledge. Enjoyer and enjoyed, formerly seen as separate &#x27;this&#x27;, are recognised as oneself — nothing is left outside to be renounced.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>निषेध समावेशाकडे वळतो: जो आत्मा विषयांपैकी काहीही नाही, तोच सर्व भूतांचा, आत व बाहेर, ज्ञानरूप आश्रय आहे. भोक्ता व भोग्य, पूर्वी पृथक् &#x27;हे&#x27; म्हणून पाहिलेले, स्वतःच म्हणून ओळखले जातात — त्यागायला बाहेर काही उरत नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>सर्वेषु भूतेषु वियदादिषु अन्तर्बहिराश्रयः सन् ज्ञानात्मना अहमेव संस्थितः स्वोपाध्यन्तःकरणवृत्त्या व्याप्य हि सर्वं जानाति, ज्ञानकाले सर्वस्यापि अन्तःकरणावच्छिन्नचैतन्यरूपप्रमात्रभिन्नस्वावच्छिन्नचैतन्याध्यस्ततया अधिष्ठानं सर्वस्य स्वयमेवेति भावः । नाधिष्ठानाद् भिन्नतारोपितस्येति भोक्ता च भोग्यं शब्दादि स्वयमेव सर्वं पुरा यद्यत् पृथग्दृष्टं तत् सत्तास्फूर्तिव्यतिरिक्तसत्तास्फूर्तिकत्वाभावात् शुक्तिरजतरज्जुसर्पादिवत् ॥४९६॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>&#x27;In all beings&#x27;, ether and the rest, &#x27;being the support within and without, I alone am established in the form of knowledge&#x27;: pervading by the function of the inner organ, his own limiting adjunct, he indeed knows everything; at the time of knowing, because everything too is superimposed on consciousness delimited by itself, non-different from the knower whose form is consciousness delimited by the inner organ, he himself alone is the substratum of everything — this is the purport. Since what is superimposed is not different from the substratum, &#x27;the enjoyer and the enjoyed&#x27;, sound and the rest, &#x27;are oneself alone, everything&#x27; that &#x27;formerly, whatever was seen as separate&#x27;, because it has no existence or manifestation apart from [the substratum&#x27;s] existence and manifestation, like shell-silver, rope-snake and the rest.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;सर्वेषु भूतेषु&#x27; वियदादींत &#x27;अन्तर्बहिराश्रयः सन् ज्ञानात्मना अहमेव संस्थितः&#x27;: स्वोपाधी अन्तःकरणाच्या वृत्तीने व्यापून तो सर्व जाणतोच; ज्ञानकाळी सर्वही अन्तःकरणावच्छिन्नचैतन्यरूप प्रमात्याहून अभिन्न अशा स्वावच्छिन्नचैतन्यावर अध्यस्त असल्यामुळे सर्वाचे अधिष्ठान तो स्वतःच आहे, असा भाव आहे. आरोपित अधिष्ठानाहून भिन्न नसल्यामुळे &#x27;भोक्ता च भोग्यं&#x27; शब्दादी &#x27;स्वयमेव सर्वं&#x27;, &#x27;पुरा यद्यत् पृथग्दृष्टं&#x27; ते, सत्तास्फूर्तीहून व्यतिरिक्त सत्तास्फूर्तिकत्व नसल्यामुळे, शुक्तिरजत, रज्जुसर्प इत्यादींप्रमाणे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Pāda counts 12, 11, 11, 12. Madhavananda&#x27;s notes: &#x27;support&#x27; = the substratum of all superimpositions; &#x27;previously&#x27; = before Realisation. He renders idantayā pṛthag dṛṣṭam as &#x27;looked upon as this or the not-Self&#x27;. Vyākhyā recovery: OCR svesu read sarvesu (verse lemma); OCR svavacchinna-caitanya- phrase reconstructed as svavacchinnacaitanyadhyastataya (flagged); verse variant jnatratmana noted in BVB, gloss reads jnanatmana.</div>
+
+<div class="pagenav"><a href="verse-494.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 494</div></a><a class="next" href="verse-496.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 496</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

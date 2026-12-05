@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 405 — Ādi Śaṅkarācārya: “मायामात्रमिदं द्वैतमद्वैतं परमार्थतः ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 405 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 405</span>
+</div>
+<h1>Verse 405</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Anuṣṭubh (8 × 4)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">मायामात्रमिदं द्वैतमद्वैतं परमार्थतः ।<br>इति ब्रूते श्रुतिः साक्षात्सुषुप्तावनुभूयते ॥</div>
+  <div class="verse-iast">māyāmātram idaṃ dvaitam advaitaṃ paramārthataḥ /<br>iti brūte śrutiḥ sākṣāt suṣuptāv anubhūyate //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">मायामात्रम् इदम् द्वैतम् अद्वैतम् परमार्थतः ।<br>इति ब्रूते श्रुतिः साक्षात् सुषुप्तौ अनुभूयते ॥</div><div class="vig-iast">māyāmātram idam dvaitam advaitam paramārthataḥ /<br>iti brūte śrutiḥ sākṣāt suṣuptau anubhūyate //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">इदम् द्वैतम् मायामात्रम्, परमार्थतः अद्वैतम् इति श्रुतिः साक्षात् ब्रूते । सुषुप्तौ अनुभूयते ॥</div><div class="vig-iast">idam dvaitam māyāmātram, paramārthataḥ advaitam iti śrutiḥ sākṣāt brūte | suṣuptau anubhūyate ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The Śrutis themselves declare that this dualistic universe is but a delusion, and that non-duality alone is the absolute Truth. This is also experienced in the state of dreamless sleep.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे द्वैत केवळ माया आहे, परमार्थतः अद्वैतच आहे, असे श्रुती साक्षात् सांगते; सुषुप्तीमध्येही तेच अनुभवले जाते.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मायामात्र</span>
+    <span class="word-iast">māyāmātra</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: मायामात्रम्</div>
+  <p class="word-meaning lang-en">mere māyā, mere delusion/appearance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ माया</p>
+  <div class="word-usage">
+    <div class="deva">द्वैतं मायामात्रम् ।</div>
+    <div class="usage-iast">dvaitaṃ māyāmātram.</div>
+    <div class="usage-meaning lang-en">Duality is mere māyā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>द्वैत केवळ माया आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">pronoun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: इदम्</div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">इदं द्वैतं मायामात्रम् ।</div>
+    <div class="usage-iast">idaṃ dvaitaṃ māyāmātram.</div>
+    <div class="usage-meaning lang-en">This duality is mere māyā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे द्वैत केवळ माया आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">द्वैत</span>
+    <span class="word-iast">dvaita</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: द्वैतम्</div>
+  <p class="word-meaning lang-en">duality, the dualistic universe</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>द्वैत</p>
+  <div class="word-usage">
+    <div class="deva">द्वैतं परमार्थतो नास्ति ।</div>
+    <div class="usage-iast">dvaitaṃ paramārthato nāsti.</div>
+    <div class="usage-meaning lang-en">Duality does not exist in absolute Truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>द्वैत परमार्थतः नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अद्वैत</span>
+    <span class="word-iast">advaita</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: अद्वैतम्</div>
+  <p class="word-meaning lang-en">non-duality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अद्वैत</p>
+  <div class="word-usage">
+    <div class="deva">अद्वैतं परमार्थतः सत्यम् ।</div>
+    <div class="usage-iast">advaitaṃ paramārthataḥ satyam.</div>
+    <div class="usage-meaning lang-en">Non-duality is true in absolute Truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अद्वैत परमार्थतः सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परमार्थतः</span>
+    <span class="word-iast">paramārthataḥ</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (ablative/adverbial -tas)</span></div>
+  <div class="word-form">In this verse: परमार्थतः</div>
+  <p class="word-meaning lang-en">from the standpoint of absolute Truth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमार्थतः; परमार्थाने</p>
+  <div class="word-usage">
+    <div class="deva">परमार्थतोऽद्वैतम् एव ।</div>
+    <div class="usage-iast">paramārthato &#x27;dvaitam eva.</div>
+    <div class="usage-meaning lang-en">In absolute Truth, non-duality alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमार्थतः अद्वैतच.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable quotative particle</span></div>
+  <div class="word-form">In this verse: इति</div>
+  <p class="word-meaning lang-en">thus, so (marking the declaration)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे</p>
+  <div class="word-usage">
+    <div class="deva">इति श्रुतिः ब्रूते ।</div>
+    <div class="usage-iast">iti śrutiḥ brūte.</div>
+    <div class="usage-meaning lang-en">Thus declares the Śruti.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे श्रुती सांगते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रू</span>
+    <span class="word-iast">brū</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present</span></div>
+  <div class="word-form">In this verse: ब्रूते</div>
+  <p class="word-meaning lang-en">declares, says</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांगते; म्हणते</p>
+  <div class="word-usage">
+    <div class="deva">श्रुतिः तत्त्वं ब्रूते ।</div>
+    <div class="usage-iast">śrutiḥ tattvaṃ brūte.</div>
+    <div class="usage-meaning lang-en">The Śruti declares the Truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुती तत्त्व सांगते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रुति</span>
+    <span class="word-iast">śruti</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: श्रुतिः</div>
+  <p class="word-meaning lang-en">the Śruti, revealed scripture</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुती</p>
+  <div class="word-usage">
+    <div class="deva">श्रुतिरद्वैतं ब्रूते ।</div>
+    <div class="usage-iast">śrutir advaitaṃ brūte.</div>
+    <div class="usage-meaning lang-en">The Śruti declares non-duality.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुती अद्वैत सांगते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">साक्षात्</span>
+    <span class="word-iast">sākṣāt</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this verse: साक्षात्</div>
+  <p class="word-meaning lang-en">directly, plainly, itself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साक्षात्; प्रत्यक्ष</p>
+  <div class="word-usage">
+    <div class="deva">श्रुतिः साक्षाद् ब्रूते ।</div>
+    <div class="usage-iast">śrutiḥ sākṣād brūte.</div>
+    <div class="usage-meaning lang-en">The Śruti declares directly.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुती साक्षात् सांगते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुषुप्ति</span>
+    <span class="word-iast">suṣupti</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · locative singular</span></div>
+  <div class="word-form">In this verse: सुषुप्तौ</div>
+  <p class="word-meaning lang-en">in dreamless sleep</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुषुप्तीमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">सुषुप्तावद्वैतम् अनुभूयते ।</div>
+    <div class="usage-iast">suṣuptāv advaitam anubhūyate.</div>
+    <div class="usage-meaning lang-en">In dreamless sleep non-duality is experienced.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुषुप्तीमध्ये अद्वैत अनुभवले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुभूयते</span>
+    <span class="word-iast">anubhūyate</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present passive of anu-√bhū</span></div>
+  <div class="word-form">In this verse: अनुभूयते</div>
+  <p class="word-meaning lang-en">is experienced</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुभवले जाते</p>
+  <div class="word-usage">
+    <div class="deva">सुखं सुषुप्तावनुभूयते ।</div>
+    <div class="usage-iast">sukhaṃ suṣuptāv anubhūyate.</div>
+    <div class="usage-meaning lang-en">Bliss is experienced in dreamless sleep.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख सुषुप्तीमध्ये अनुभवले जाते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Two witnesses are called: śruti speaking plainly, and deep sleep experienced nightly. Duality is māyā-mātra, mere appearance; non-duality is not a theory added to experience but what experience itself shows when the mind rests.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दोन साक्षी बोलावले आहेत: स्पष्ट बोलणारी श्रुती आणि दररोज रात्री अनुभवली जाणारी सुषुप्ती. द्वैत हे मायामात्र, केवळ आभास आहे; अद्वैत हा अनुभवावर लादलेला सिद्धांत नव्हे, तर मन विश्रांत असताना अनुभव स्वतःच दाखवतो तेच आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>तद्विषये स्फुटार्थां श्रुतिमाह । मायेति ।</p><p>मायया मीयते प्रतीयत इति मायामात्रम् इदं दृश्यं द्वैतं भेद इत्यर्थः । परमार्थतः सत्यभूतम् अद्वैतं निर्भेदं ब्रह्मेत्यर्थः । इति साक्षाद् वाच्यवृत्त्या श्रुतिर्ब्रूते । सर्वैरपि साक्षात् सुषुप्तावनुभूयते अतो नात्र विवादावसर इति भावः । अनुभवस्यापौरुषेयतया निर्दोषश्रुत्यनुसारित्वात् ॥४०६॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>On this subject he cites a śruti of clear meaning, beginning &#x27;māyā&#x27;.</p><p>&#x27;Only māyā&#x27;: it is measured out, made to appear, by māyā — this visible duality, difference, is the meaning. In ultimate truth, the really existent is non-duality, differenceless Brahman. This śruti says directly, in its primary denotation. And it is directly experienced by all in deep sleep, so there is no room for dispute here — this is the purport, since experience follows the faultless śruti, which is not of human origin.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>या विषयावर स्पष्ट अर्थाची श्रुती सांगतात, &#x27;माया&#x27; या श्लोकाने.</p><p>&#x27;मायामात्रम्&#x27;: मायेने मोजले जाते, प्रतीत केले जाते — हे दृश्य द्वैत, भेद, असा अर्थ आहे. परमार्थतः सत्यभूत असलेले अद्वैत, निर्भेद ब्रह्म, असा अर्थ आहे. हे श्रुती साक्षात्, वाच्यवृत्तीने सांगते. आणि सर्वांनाही ते सुषुप्तीत साक्षात् अनुभवास येते, म्हणून येथे विवादाला अवसर नाही, असा भाव आहे; कारण अनुभव अपौरुषेय असल्यामुळे निर्दोष श्रुतीचे अनुसरण करतो.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda cites Kaṭha, Bṛhadāraṇyaka, Muṇḍaka, Chāndogya etc. for the śruti declaration (note in ambuda/djvu).</div>
+
+<div class="pagenav"><a href="verse-404.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 404</div></a><a class="next" href="verse-406.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 406</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

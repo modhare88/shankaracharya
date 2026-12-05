@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 251 — Ādi Śaṅkarācārya: “मृत्कार्यं सकलं घटादि सततं मृन्मात्रमेवाहितं” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 251 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 251</span>
+</div>
+<h1>Verse 251</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Śārdūlavikrīḍita (19 × 4)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">मृत्कार्यं सकलं घटादि सततं मृन्मात्रमेवाहितं<br>तद्वत् सज्जनितं सदात्मकमिदं सन्मात्रमेवाखिलम् ।<br>यस्मान्नास्ति सतः परं किमपि तत् सत्यं स आत्मा स्वयं<br>तस्मात् तत्त्वमसि प्रशान्तममलं ब्रह्माद्वयं यत् परम् ॥</div>
+  <div class="verse-iast">mṛtkāryaṃ sakalaṃ ghaṭādi satataṃ mṛnmātram evāhitaṃ<br>tadvat sajjanitaṃ sadātmakam idaṃ sanmātram evākhilam /<br>yasmān nāsti sataḥ paraṃ kim api tat satyaṃ sa ātmā svayaṃ<br>tasmāt tattvam asi praśāntam amalaṃ brahmādvayaṃ yat param //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">मृत्-कार्यम् सकलम् घट-आदि सततम् मृन्-मात्रम् एव आहितम् ।<br>तद्वत् सत्-जनितम् सत्-आत्मकम् इदम् सन्-मात्रम् एव अखिलम् ।<br>यस्मात् न अस्ति सतः परम् किम् अपि तत् सत्यम् सः आत्मा स्वयम् ।<br>तस्मात् तत् त्वम् असि प्रशान्तम् अमलम् ब्रह्म अद्वयम् यत् परम् ॥</div><div class="vig-iast">mṛt-kāryam sakalam ghaṭa-ādi satatam mṛn-mātram eva āhitam /<br>tadvat sat-janitam sat-ātmakam idam san-mātram eva akhilam /<br>yasmāt na asti sataḥ param kim api tat satyam saḥ ātmā svayam /<br>tasmāt tat tvam asi praśāntam amalam brahma advayam yat param ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">घट-आदि सकलम् मृत्-कार्यम् सततम् मृन्-मात्रम् एव आहितम् । तद्वत् सत्-जनितम् सत्-आत्मकम् इदम् अखिलम् सन्-मात्रम् एव । यस्मात् सतः परम् किम् अपि न अस्ति, तत् सत्यम्, सः स्वयम् आत्मा । तस्मात् यत् परम् प्रशान्तम् अमलम् अद्वयम् ब्रह्म, तत् त्वम् असि ॥</div><div class="vig-iast">ghaṭa-ādi sakalam mṛt-kāryam satatam mṛn-mātram eva āhitam | tadvat sat-janitam sat-ātmakam idam akhilam san-mātram eva | yasmāt sataḥ param kim api na asti, tat satyam, saḥ svayam ātmā | tasmāt yat param praśāntam amalam advayam brahma, tat tvam asi ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>All modifications of clay, such as a jar, which are always accepted by the mind as real, are (in reality) nothing but clay. Similarly, this entire universe which is produced from the real Brahman, is Brahman Itself and nothing but That. Because there is nothing else whatever but Brahman, and That is the only self-existent Reality, our very Self, therefore art thou that serene, pure, Supreme Brahman, the One without a second.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>घट आदी मातीचे सर्व विकार, जे मन नेहमी खरे म्हणून स्वीकारते, ते (वास्तवात) केवळ मातीच आहेत. तसेच खऱ्या ब्रह्मापासून निर्माण झालेले हे संपूर्ण जग ब्रह्मच आहे, त्याहून वेगळे काही नाही. कारण ब्रह्माशिवाय दुसरे काहीच नाही आणि तेच एकमेव स्वतःसिद्ध सत्य, आपला स्वतःचा आत्मा आहे, म्हणून ते प्रशान्त, निर्मळ, परम, अद्वितीय ब्रह्म तू आहेस.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मृत्कार्य</span>
+    <span class="word-iast">mṛtkārya</span>
+  </div>
+  <div><span class="word-grammar">compound noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: मृत्-कार्यम्</div>
+  <p class="word-meaning lang-en">modification / product of clay</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मातीचा विकार</p>
+  <div class="word-usage">
+    <div class="deva">मृत्कार्यं मृन्मात्रम् ।</div>
+    <div class="usage-iast">mṛtkāryaṃ mṛnmātram.</div>
+    <div class="usage-meaning lang-en">A product of clay is nothing but clay.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मातीचा विकार केवळ मातीच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकल</span>
+    <span class="word-iast">sakala</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: सकलम्</div>
+  <p class="word-meaning lang-en">all, entire</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व; संपूर्ण</p>
+  <div class="word-usage">
+    <div class="deva">सकलं जगत् सन्मात्रम् ।</div>
+    <div class="usage-iast">sakalaṃ jagat sanmātram.</div>
+    <div class="usage-meaning lang-en">The entire world is sheer Being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण जग केवळ सत्ता आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">घटादि</span>
+    <span class="word-iast">ghaṭādi</span>
+  </div>
+  <div><span class="word-grammar">compound noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: घट-आदि</div>
+  <p class="word-meaning lang-en">jar and the rest, such as a jar</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घट आदी</p>
+  <div class="word-usage">
+    <div class="deva">घटादि मृन्मात्रम् ।</div>
+    <div class="usage-iast">ghaṭādi mṛnmātram.</div>
+    <div class="usage-meaning lang-en">Jar and the rest are nothing but clay.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घट आदी केवळ मातीच आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सततम्</span>
+    <span class="word-iast">satatam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  <div class="word-form">In this verse: सततम्</div>
+  <p class="word-meaning lang-en">always, constantly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नेहमी; सतत</p>
+  <div class="word-usage">
+    <div class="deva">सततं मृन्मात्रमेव घटः ।</div>
+    <div class="usage-iast">satataṃ mṛnmātram eva ghaṭaḥ.</div>
+    <div class="usage-meaning lang-en">The jar is always nothing but clay.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घट नेहमी केवळ मातीच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मृन्मात्र</span>
+    <span class="word-iast">mṛnmātra</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: मृन्-मात्रम्</div>
+  <p class="word-meaning lang-en">nothing but clay, clay alone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ माती</p>
+  <div class="word-usage">
+    <div class="deva">घटो मृन्मात्रम् ।</div>
+    <div class="usage-iast">ghaṭo mṛnmātram.</div>
+    <div class="usage-meaning lang-en">The jar is nothing but clay.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घट केवळ माती आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable emphatic particle</span></div>
+  <div class="word-form">In this verse: एव</div>
+  <p class="word-meaning lang-en">only, itself, nothing but</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च; केवळ</p>
+  <div class="word-usage">
+    <div class="deva">मृन्मात्रमेव घटः ।</div>
+    <div class="usage-iast">mṛnmātram eva ghaṭaḥ.</div>
+    <div class="usage-meaning lang-en">The jar is nothing but clay.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घट केवळ मातीच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आहित</span>
+    <span class="word-iast">āhita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of ā-√dhā · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: आहितम्</div>
+  <p class="word-meaning lang-en">accepted (by the mind as real), placed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वीकारलेले</p>
+  <div class="word-usage">
+    <div class="deva">मृन्मात्रमेवाहितं घटादि ।</div>
+    <div class="usage-iast">mṛnmātram evāhitaṃ ghaṭādi.</div>
+    <div class="usage-meaning lang-en">Jar etc. are accepted as nothing but clay.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घट आदी केवळ माती म्हणून स्वीकारले आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्वत्</span>
+    <span class="word-iast">tadvat</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  <div class="word-form">In this verse: तद्वत्</div>
+  <p class="word-meaning lang-en">similarly, likewise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तसेच</p>
+  <div class="word-usage">
+    <div class="deva">तद्वज् जगत् सन्मात्रम् ।</div>
+    <div class="usage-iast">tadvaj jagat sanmātram.</div>
+    <div class="usage-meaning lang-en">Similarly the world is sheer Being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तसेच जग केवळ सत्ता आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सज्जनित</span>
+    <span class="word-iast">sajjanita</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: सत्-जनितम्</div>
+  <p class="word-meaning lang-en">produced from the Real (Brahman)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सतापासून निर्माण झालेले</p>
+  <div class="word-usage">
+    <div class="deva">सज्जनितं जगत् सन्मात्रम् ।</div>
+    <div class="usage-iast">sajjanitaṃ jagat sanmātram.</div>
+    <div class="usage-meaning lang-en">The world produced from the Real is sheer Being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सतापासून निर्माण झालेले जग केवळ सत्ता आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सदात्मक</span>
+    <span class="word-iast">sadātmaka</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: सत्-आत्मकम्</div>
+  <p class="word-meaning lang-en">whose essence is the Real, Brahman Itself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्स्वरूप; ब्रह्मस्वरूप</p>
+  <div class="word-usage">
+    <div class="deva">सदात्मकमिदं जगत् ।</div>
+    <div class="usage-iast">sadātmakam idaṃ jagat.</div>
+    <div class="usage-meaning lang-en">This world is of the essence of the Real.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे जग सत्स्वरूप आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: इदम्</div>
+  <p class="word-meaning lang-en">this (entire universe)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">इदं जगत् सन्मात्रम् ।</div>
+    <div class="usage-iast">idaṃ jagat sanmātram.</div>
+    <div class="usage-meaning lang-en">This universe is sheer Being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे जग केवळ सत्ता आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सन्मात्र</span>
+    <span class="word-iast">sanmātra</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: सन्-मात्रम्</div>
+  <p class="word-meaning lang-en">nothing but Being, sheer Reality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ सत्ता</p>
+  <div class="word-usage">
+    <div class="deva">जगत् सन्मात्रमेव ।</div>
+    <div class="usage-iast">jagat sanmātram eva.</div>
+    <div class="usage-meaning lang-en">The world is nothing but Being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग केवळ सत्ताच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अखिल</span>
+    <span class="word-iast">akhila</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: अखिलम्</div>
+  <p class="word-meaning lang-en">entire, whole</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण; अखिल</p>
+  <div class="word-usage">
+    <div class="deva">अखिलं जगद् ब्रह्म ।</div>
+    <div class="usage-iast">akhilaṃ jagad brahma.</div>
+    <div class="usage-meaning lang-en">The entire world is Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण जग ब्रह्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यस्मात्</span>
+    <span class="word-iast">yasmāt</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun · neuter · ablative singular (causal)</span></div>
+  <div class="word-form">In this verse: यस्मात्</div>
+  <p class="word-meaning lang-en">because, since</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारण</p>
+  <div class="word-usage">
+    <div class="deva">यस्मात् सतः परं नास्ति ।</div>
+    <div class="usage-iast">yasmāt sataḥ paraṃ nāsti.</div>
+    <div class="usage-meaning lang-en">Because there is nothing beyond the Real.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारण सताहून वेगळे काही नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable negative particle</span></div>
+  <div class="word-form">In this verse: न</div>
+  <p class="word-meaning lang-en">not, nothing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही</p>
+  <div class="word-usage">
+    <div class="deva">नास्ति परं किमपि ।</div>
+    <div class="usage-iast">nāsti paraṃ kim api.</div>
+    <div class="usage-meaning lang-en">There is nothing else whatever.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुसरे काहीच नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्</span>
+    <span class="word-iast">as</span>
+  </div>
+  <div><span class="word-grammar">verb √as ‘to be’ · present 3rd person singular</span></div>
+  <div class="word-form">In this verse: अस्ति</div>
+  <p class="word-meaning lang-en">is, exists</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहे</p>
+  <div class="word-usage">
+    <div class="deva">सतः परं नास्ति ।</div>
+    <div class="usage-iast">sataḥ paraṃ nāsti.</div>
+    <div class="usage-meaning lang-en">Nothing exists beyond the Real.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सताहून वेगळे काही नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्</span>
+    <span class="word-iast">sat</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · ablative singular (and in compounds)</span></div>
+  <div class="word-form">In this verse: सतः</div>
+  <p class="word-meaning lang-en">than / apart from the Real, Brahman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सताहून; ब्रह्माशिवाय</p>
+  <div class="word-usage">
+    <div class="deva">सतः परं न किञ्चित् ।</div>
+    <div class="usage-iast">sataḥ paraṃ na kiñcit.</div>
+    <div class="usage-meaning lang-en">There is nothing apart from the Real.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सताशिवाय काही नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पर</span>
+    <span class="word-iast">para</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: परम्</div>
+  <p class="word-meaning lang-en">other, beyond; Supreme</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुसरे; परम</p>
+  <div class="word-usage">
+    <div class="deva">परं ब्रह्म सत्यम् ।</div>
+    <div class="usage-iast">paraṃ brahma satyam.</div>
+    <div class="usage-meaning lang-en">The Supreme Brahman is the Reality.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम ब्रह्म सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किमपि</span>
+    <span class="word-iast">kimapi</span>
+  </div>
+  <div><span class="word-grammar">indefinite pronoun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: किम् अपि</div>
+  <p class="word-meaning lang-en">anything whatever</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काहीही</p>
+  <div class="word-usage">
+    <div class="deva">न किमपि सतः परम् ।</div>
+    <div class="usage-iast">na kim api sataḥ param.</div>
+    <div class="usage-meaning lang-en">Nothing whatever is apart from the Real.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सताशिवाय काहीही नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · neuter nominative singular and masculine nominative singular</span></div>
+  <div class="word-form">In this verse: तत्, सः</div>
+  <p class="word-meaning lang-en">That; He / that (Self)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते; तो</p>
+  <div class="word-usage">
+    <div class="deva">तत् सत्यं स आत्मा ।</div>
+    <div class="usage-iast">tat satyaṃ sa ātmā.</div>
+    <div class="usage-meaning lang-en">That is the Reality, that is the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते सत्य आहे, तो आत्मा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्य</span>
+    <span class="word-iast">satya</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: सत्यम्</div>
+  <p class="word-meaning lang-en">the Reality, the true</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं ब्रह्म एव ।</div>
+    <div class="usage-iast">satyaṃ brahma eva.</div>
+    <div class="usage-meaning lang-en">Brahman alone is the Reality.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मच सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: आत्मा</div>
+  <p class="word-meaning lang-en">the Self, our very Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा</p>
+  <div class="word-usage">
+    <div class="deva">स आत्मा स्वयम् ।</div>
+    <div class="usage-iast">sa ātmā svayam.</div>
+    <div class="usage-meaning lang-en">That is the Self itself.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो स्वतः आत्मा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वयम्</span>
+    <span class="word-iast">svayam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  <div class="word-form">In this verse: स्वयम्</div>
+  <p class="word-meaning lang-en">itself, very (Self)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतः</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा स्वयं सत्यम् ।</div>
+    <div class="usage-iast">ātmā svayaṃ satyam.</div>
+    <div class="usage-meaning lang-en">The Self itself is the Reality.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा स्वतः सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्मात्</span>
+    <span class="word-iast">tasmāt</span>
+  </div>
+  <div><span class="word-grammar">pronoun · neuter · ablative singular (causal)</span></div>
+  <div class="word-form">In this verse: तस्मात्</div>
+  <p class="word-meaning lang-en">therefore</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून</p>
+  <div class="word-usage">
+    <div class="deva">तस्मात् तत्त्वमसि ।</div>
+    <div class="usage-iast">tasmāt tattvam asi.</div>
+    <div class="usage-meaning lang-en">Therefore thou art That.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून तू ते आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्वम्</span>
+    <span class="word-iast">tvam</span>
+  </div>
+  <div><span class="word-grammar">pronoun · 2nd person nominative singular</span></div>
+  <div class="word-form">In this verse: त्वम्</div>
+  <p class="word-meaning lang-en">thou</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू</p>
+  <div class="word-usage">
+    <div class="deva">त्वं ब्रह्म असि ।</div>
+    <div class="usage-iast">tvaṃ brahma asi.</div>
+    <div class="usage-meaning lang-en">Thou art Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू ब्रह्म आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असि</span>
+    <span class="word-iast">asi</span>
+  </div>
+  <div><span class="word-grammar">verb √as · present 2nd person singular</span></div>
+  <div class="word-form">In this verse: असि</div>
+  <p class="word-meaning lang-en">art</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहेस</p>
+  <div class="word-usage">
+    <div class="deva">तत्त्वमसि ।</div>
+    <div class="usage-iast">tattvam asi.</div>
+    <div class="usage-meaning lang-en">Thou art That.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू ते आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रशान्त</span>
+    <span class="word-iast">praśānta</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: प्रशान्तम्</div>
+  <p class="word-meaning lang-en">serene, perfectly calm</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रशान्त</p>
+  <div class="word-usage">
+    <div class="deva">प्रशान्तं ब्रह्म ।</div>
+    <div class="usage-iast">praśāntaṃ brahma.</div>
+    <div class="usage-meaning lang-en">Brahman is serene.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म प्रशान्त आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमल</span>
+    <span class="word-iast">amala</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: अमलम्</div>
+  <p class="word-meaning lang-en">pure, stainless</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्मळ; अमल</p>
+  <div class="word-usage">
+    <div class="deva">अमलं ब्रह्म ।</div>
+    <div class="usage-iast">amalaṃ brahma.</div>
+    <div class="usage-meaning lang-en">Brahman is pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म निर्मळ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्माद्वय</span>
+    <span class="word-iast">brahmādvaya</span>
+  </div>
+  <div><span class="word-grammar">compound noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: ब्रह्म अद्वयम्</div>
+  <p class="word-meaning lang-en">Brahman, the One without a second</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अद्वितीय ब्रह्म</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्माद्वयं परम् ।</div>
+    <div class="usage-iast">brahmādvayaṃ param.</div>
+    <div class="usage-meaning lang-en">Brahman the non-dual is supreme.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अद्वितीय ब्रह्म परम आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यद्</span>
+    <span class="word-iast">yad</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: यत्</div>
+  <p class="word-meaning lang-en">which, that which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे</p>
+  <div class="word-usage">
+    <div class="deva">यत् परं तत्त्वमसि ।</div>
+    <div class="usage-iast">yat paraṃ tattvam asi.</div>
+    <div class="usage-meaning lang-en">That Supreme which (it is), thou art That.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे परम आहे, ते तू आहेस.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The clay-jar logic of Chāndogya 6 is turned into identity: the effect never acquires a reality apart from its material cause. If the universe is sanmātra, sheer Being, and nothing exists apart from Sat, then the conclusion is not ‘thou art like Brahman’ but tattvamasi. Serene, pure, non-dual are not ornaments added to thou; they are what thou already art.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>छान्दोग्य 6 चे माती-घट तर्क अभेदात रूपांतरित केले आहे : कार्याला त्याच्या उपादान कारणाहून वेगळे वास्तव कधीच मिळत नाही. जग सन्मात्र, केवळ सत्ता, असेल आणि सताशिवाय काहीच नसेल, तर निष्कर्ष ‘तू ब्रह्मासारखा आहेस’ असा नाही, तर ‘तत्त्वमसि’ असा आहे. प्रशान्त, निर्मळ, अद्वय हे तुला जोडलेले अलंकार नाहीत; तू आधीच तेच आहेस.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>छान्दोग्यषष्ठाध्याये श्वेतकेतुं प्रति उद्दालकेन कृतमुपदेशं शिष्यसुखबोधाय सङ्गृह्योपदिशति । मृत्कार्यमिति ।</p><p>मृत्कार्यं मृदुपादानकं घटादि घटशरावोदञ्चनादि सकलं सततं कालत्रयेऽपि उत्पत्तेः प्रागुत्पत्त्यनन्तरं नाशानन्तरं च अभितः सर्वशः प्रागूर्ध्वं पश्चादधः पार्श्वयोः मृन्मात्रमेव मृद्व्यतिरेकेण नास्ति विस्तरेणेदमुपपादितमधस्तात् “मृत्कार्यभूतः” इत्यादिश्लोकाभ्याम् । तद्वत् “सदेव सोम्येदमग्र आसीत् एकमेवाद्वितीयं तदैक्षत तत्तेजोऽसृजत तदपोऽसृजत तदन्नमसृजत” इत्यादिना “सन्मूलाः सोम्येमाः सर्वाः प्रजाः सदायतनाः सत्प्रतिष्ठाः” इत्यन्तं श्रुत्या बोधितप्रकारेण सज्जनितं घटः सन् पटः सन्निति सामानाधिकरण्यविषयकप्रतीत्या च सदात्मकमिदमखिलं सन्मात्रमेव । यस्मात् सतः परब्रह्मणः परं भिन्नं किमपि नास्ति तत् सर्वोपादानभूतं सत्यं कालत्रयाबाध्यं सः आत्मा तव मुख्यं स्वरूपं स्वयं सत्तास्फूर्त्योः परनिरपेक्षम् । तस्माद्धेतोः अद्वयं स्वसत्ताव्यतिरिक्तसत्ताकपदार्थशून्यं प्रशान्तं निर्विकारममलमज्ञानाद्यस्पृष्टं यत्परं ब्रह्म तदेव त्वमसीत्यर्थः ॥२५३॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>The teaching given by Uddālaka to Śvetaketu in the sixth chapter of the Chāndogya he gathers and teaches for the disciple&#x27;s easy understanding, beginning “the effect of clay”.</p><p>“The effect of clay”, having clay as material cause, “pot and the rest”, pot, dish, ladle and the rest, “whole”, “always”, in all three times too — before arising, after arising and after destruction — “on all sides”, everywhere, in front, above, behind, below and at the sides, is “mere clay alone”, does not exist apart from clay; this was substantiated at length below by the two verses beginning “though an effect of clay”. Likewise, in the manner made known by śruti beginning “Being alone, dear one, this was in the beginning, one alone without a second; it saw; it created tejas; it created water; it created food” and ending “Rooted in Being, dear one, are all these creatures, having Being as abode, established in Being”, and by the apprehension concerning common reference, “a pot is, a cloth is”, this whole, “born of Being, whose nature is Being, is mere Being alone”. Since nothing other, different, than Sat, the supreme Brahman, exists, that, material cause of all, is “true”, unsublated in the three times; “he is the Self”, your primary nature, “himself”, independent of another for existence and manifestation. For that reason, what supreme Brahman is “non-dual”, free of a thing having existence apart from its own existence, “tranquil”, without change, “stainless”, untouched by ignorance and the rest — that alone “thou art”: this is the meaning. ॥253॥</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>छान्दोग्याच्या षष्ठाध्यायात श्वेतकेतूला उद्दालकाने केलेला उपदेश शिष्याच्या सुखबोधासाठी संग्रहित करून ‘मृत्कार्यम्’ इत्यादीने उपदेशतात.</p><p>‘मृत्कार्यम्’ मृदुपादानक ‘घटादि’ घट, शराव, उदंचनादी ‘सकलम्’ ‘सततम्’ कालत्रयातही — उत्पत्तीपूर्वी, उत्पत्तीनंतर व नाशानंतर — ‘अभितः’ सर्वशः पुढे, वर, मागे, खाली व पार्श्वांत ‘मृन्मात्रमेव’, मृदेहून वेगळे नाही; हे विस्ताराने खाली ‘मृत्कार्यभूतः’ इत्यादी दोन श्लोकांनी उपपादित केले आहे. तसे ‘सदेव सोम्येदमग्र आसीत् एकमेवाद्वितीयं तदैक्षत तत्तेजोऽसृजत तदपोऽसृजत तदन्नमसृजत’ इत्यादीपासून ‘सन्मूलाः सोम्येमाः सर्वाः प्रजाः सदायतनाः सत्प्रतिष्ठाः’ पर्यंत श्रुतीने बोधित प्रकाराने व ‘घटः सन् पटः सन्’ अशा सामानाधिकरण्यविषयक प्रतीतीने हे अखिल ‘सज्जनितं सदात्मकं सन्मात्रमेव’ आहे. कारण सताहून, परब्रह्माहून, पर, भिन्न काही नाही, ते सर्वोपादानभूत ‘सत्यम्’ कालत्रयाबाध्य आहे; ‘सः आत्मा’ तुझे मुख्य स्वरूप, ‘स्वयम्’ सत्तास्फूर्तींबाबत परनिरपेक्ष. त्या हेतूमुळे ‘अद्वयम्’ स्वसत्ताव्यतिरिक्तसत्ताक पदार्थाने शून्य, ‘प्रशान्तम्’ निर्विकार, ‘अमलम्’ अज्ञानादींनी अस्पृष्ट, जे परब्रह्म तेच ‘त्वमसि’, असा अर्थ आहे. ॥२५३॥</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Pāda counts 19 × 4 (Śārdūlavikrīḍita). Refrain ‘tasmāt tattvamasi praśāntamamalaṃ brahmādvayaṃ yatparam’ shared with v.252. Vyākhyā recovery: Gloss end-number OCR 252 for 253; next verse is Sringeri 254, confirming.</div>
+
+<div class="pagenav"><a href="verse-250.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 250</div></a><a class="next" href="verse-252.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 252</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

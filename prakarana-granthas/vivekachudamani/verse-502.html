@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 502 — Ādi Śaṅkarācārya: “न मे प्रवृत्तिर्न च मे निवृत्तिः” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 502 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 502</span>
+</div>
+<h1>Verse 502</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">शिष्यः</span> &middot; Disciple</div><div class="speaker">&rarr; <span class="deva">श्रीगुरुः</span> &middot; Guru</div><div class="metre">Chandas &middot; <span class="deva">Upajāti (11 × 4)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">न मे प्रवृत्तिर्न च मे निवृत्तिः<br>सदैकरूपस्य निरंशकस्य ।<br>एकात्मको यो निविडो निरन्तरो<br>व्योमेव पूर्णः स कथं नु चेष्टते ॥</div>
+  <div class="verse-iast">na me pravṛttir na ca me nivṛttiḥ<br>sadaikarūpasya niraṃśakasya /<br>ekātmako yo niviḍo nirantaro<br>vyomeva pūrṇaḥ sa kathaṃ nu ceṣṭate //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">न मे प्रवृत्तिः न च मे निवृत्तिः<br>सदैकरूपस्य निरंशकस्य ।<br>एकात्मकः यः निविडः निरन्तरः<br>व्योम इव पूर्णः सः कथम् नु चेष्टते ॥</div><div class="vig-iast">na me pravṛttiḥ na ca me nivṛttiḥ<br>sadaikarūpasya niraṃśakasya /<br>ekātmakaḥ yaḥ niviḍaḥ nirantaraḥ<br>vyoma iva pūrṇaḥ saḥ katham nu ceṣṭate //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">सदैकरूपस्य निरंशकस्य मे प्रवृत्तिः न, निवृत्तिः च न । यः एकात्मकः निविडः निरन्तरः व्योम इव पूर्णः, सः कथं नु चेष्टते ॥</div><div class="vig-iast">sadaikarūpasya niraṃśakasya me pravṛttiḥ na, nivṛttiḥ ca na | yaḥ ekātmakaḥ niviḍaḥ nirantaraḥ vyoma iva pūrṇaḥ, saḥ kathaṃ nu ceṣṭate ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>There is neither engaging in work nor cessation from it for me who am always the same and devoid of parts. How can that which is One, concentrated, without break, and infinite like the sky, ever exert?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सदा एकरूप व निरंश असलेल्या माझी प्रवृत्तीही नाही आणि निवृत्तीही नाही. जो एकात्मक, निविड, निरन्तर व आकाशाप्रमाणे पूर्ण आहे, तो कसा बरे चेष्टा करील?</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable negative particle</span></div>
+  <div class="word-form">In this verse: न</div>
+  <p class="word-meaning lang-en">not, neither</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही; न</p>
+  <div class="word-usage">
+    <div class="deva">न मे प्रवृत्तिः ।</div>
+    <div class="usage-iast">na me pravṛttiḥ.</div>
+    <div class="usage-meaning lang-en">There is no engaging for me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझी प्रवृत्ती नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मद्</span>
+    <span class="word-iast">asmad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · genitive singular (enclitic)</span></div>
+  <div class="word-form">In this verse: मे</div>
+  <p class="word-meaning lang-en">for/of me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझी; मला</p>
+  <div class="word-usage">
+    <div class="deva">मे निवृत्तिर्नास्ति ।</div>
+    <div class="usage-iast">me nivṛttir nāsti.</div>
+    <div class="usage-meaning lang-en">There is no cessation for me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझी निवृत्ती नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रवृत्ति</span>
+    <span class="word-iast">pravṛtti</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: प्रवृत्तिः</div>
+  <p class="word-meaning lang-en">engaging in work, activity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रवृत्ती</p>
+  <div class="word-usage">
+    <div class="deva">प्रवृत्तिर्मनसो धर्मः ।</div>
+    <div class="usage-iast">pravṛttir manaso dharmaḥ.</div>
+    <div class="usage-meaning lang-en">Engaging is a property of the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रवृत्ती मनाचा धर्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: च</div>
+  <p class="word-meaning lang-en">and, nor</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि; व</p>
+  <div class="word-usage">
+    <div class="deva">न प्रवृत्तिर्न च निवृत्तिः ।</div>
+    <div class="usage-iast">na pravṛttir na ca nivṛttiḥ.</div>
+    <div class="usage-meaning lang-en">Neither engaging nor cessation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रवृत्तीही नाही व निवृत्तीही नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निवृत्ति</span>
+    <span class="word-iast">nivṛtti</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: निवृत्तिः</div>
+  <p class="word-meaning lang-en">cessation, withdrawal from work</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निवृत्ती</p>
+  <div class="word-usage">
+    <div class="deva">निवृत्तिरपि मनोधर्मः ।</div>
+    <div class="usage-iast">nivṛttir api manodharmaḥ.</div>
+    <div class="usage-meaning lang-en">Cessation too is a property of the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निवृत्तीही मनाचा धर्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सदैकरूप</span>
+    <span class="word-iast">sadaikarūpa</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine · genitive singular</span></div>
+  <div class="word-form">In this verse: सदैकरूपस्य</div>
+  <p class="word-meaning lang-en">of one always of the same form</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सदा एकरूप असलेल्याची</p>
+  <div class="word-usage">
+    <div class="deva">सदैकरूपस्यात्मनो न विकारः ।</div>
+    <div class="usage-iast">sadaikarūpasyātmano na vikāraḥ.</div>
+    <div class="usage-meaning lang-en">The ever-same Self has no change.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सदा एकरूप आत्म्याला विकार नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निरंशक</span>
+    <span class="word-iast">niraṃśaka</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine · genitive singular</span></div>
+  <div class="word-form">In this verse: निरंशकस्य</div>
+  <p class="word-meaning lang-en">devoid of parts</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निरंश असलेल्याची</p>
+  <div class="word-usage">
+    <div class="deva">निरंशकस्य न चेष्टा ।</div>
+    <div class="usage-iast">niraṃśakasya na ceṣṭā.</div>
+    <div class="usage-meaning lang-en">The partless has no exertion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निरंशाला चेष्टा नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकात्मक</span>
+    <span class="word-iast">ekātmaka</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: एकात्मकः</div>
+  <p class="word-meaning lang-en">of one nature, unitary</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकात्मक</p>
+  <div class="word-usage">
+    <div class="deva">एकात्मक आत्मा पूर्णः ।</div>
+    <div class="usage-iast">ekātmaka ātmā pūrṇaḥ.</div>
+    <div class="usage-meaning lang-en">The unitary Self is full.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकात्मक आत्मा पूर्ण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यद्</span>
+    <span class="word-iast">yad</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: यः</div>
+  <p class="word-meaning lang-en">who, that which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो</p>
+  <div class="word-usage">
+    <div class="deva">यः पूर्णः स न चेष्टते ।</div>
+    <div class="usage-iast">yaḥ pūrṇaḥ sa na ceṣṭate.</div>
+    <div class="usage-meaning lang-en">Who is full does not exert.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो पूर्ण आहे तो चेष्टा करत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निविड</span>
+    <span class="word-iast">niviḍa</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: निविडः</div>
+  <p class="word-meaning lang-en">concentrated, dense, compact</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निविड; घन</p>
+  <div class="word-usage">
+    <div class="deva">निविडो निरन्तर आत्मा ।</div>
+    <div class="usage-iast">niviḍo nirantara ātmā.</div>
+    <div class="usage-meaning lang-en">The Self is concentrated and unbroken.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा निविड व निरन्तर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निरन्तर</span>
+    <span class="word-iast">nirantara</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: निरन्तरः</div>
+  <p class="word-meaning lang-en">without break, continuous</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निरन्तर; अखंड</p>
+  <div class="word-usage">
+    <div class="deva">निरन्तरं ब्रह्म ।</div>
+    <div class="usage-iast">nirantaraṃ brahma.</div>
+    <div class="usage-meaning lang-en">Brahman is without break.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म निरन्तर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्योमन्</span>
+    <span class="word-iast">vyoman</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: व्योम</div>
+  <p class="word-meaning lang-en">the sky, space</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाश</p>
+  <div class="word-usage">
+    <div class="deva">व्योमेव पूर्ण आत्मा ।</div>
+    <div class="usage-iast">vyomeva pūrṇa ātmā.</div>
+    <div class="usage-meaning lang-en">The Self is full like the sky.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा आकाशाप्रमाणे पूर्ण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इव</span>
+    <span class="word-iast">iva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable comparative particle</span></div>
+  <div class="word-form">In this verse: इव</div>
+  <p class="word-meaning lang-en">like, as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रमाणे; सारखा</p>
+  <div class="word-usage">
+    <div class="deva">व्योमेवानन्तः ।</div>
+    <div class="usage-iast">vyomevānantaḥ.</div>
+    <div class="usage-meaning lang-en">Infinite like the sky.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाशाप्रमाणे अनंत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूर्ण</span>
+    <span class="word-iast">pūrṇa</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: पूर्णः</div>
+  <p class="word-meaning lang-en">full, infinite, complete</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्ण</p>
+  <div class="word-usage">
+    <div class="deva">पूर्णः स कथं चेष्टते ।</div>
+    <div class="usage-iast">pūrṇaḥ sa kathaṃ ceṣṭate.</div>
+    <div class="usage-meaning lang-en">How can the full one exert?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्ण तो कसा चेष्टा करील?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: सः</div>
+  <p class="word-meaning lang-en">he, that one</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">स न चेष्टते ।</div>
+    <div class="usage-iast">sa na ceṣṭate.</div>
+    <div class="usage-meaning lang-en">He does not exert.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो चेष्टा करत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कथम्</span>
+    <span class="word-iast">katham</span>
+  </div>
+  <div><span class="word-grammar">interrogative indeclinable</span></div>
+  <div class="word-form">In this verse: कथम्</div>
+  <p class="word-meaning lang-en">how?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कसा? कसे?</p>
+  <div class="word-usage">
+    <div class="deva">कथं पूर्णश्चेष्टते ।</div>
+    <div class="usage-iast">kathaṃ pūrṇaś ceṣṭate.</div>
+    <div class="usage-meaning lang-en">How can the full exert?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्ण कसा चेष्टा करील?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नु</span>
+    <span class="word-iast">nu</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: नु</div>
+  <p class="word-meaning lang-en">indeed, pray (emphatic question)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बरे</p>
+  <div class="word-usage">
+    <div class="deva">कथं नु चेष्टते ।</div>
+    <div class="usage-iast">kathaṃ nu ceṣṭate.</div>
+    <div class="usage-meaning lang-en">How indeed could he exert?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो कसा बरे चेष्टा करील?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चेष्ट्</span>
+    <span class="word-iast">ceṣṭ</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present (ātmanepada)</span></div>
+  <div class="word-form">In this verse: चेष्टते</div>
+  <p class="word-meaning lang-en">exerts, strives, acts</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चेष्टा करतो</p>
+  <div class="word-usage">
+    <div class="deva">मनश्चेष्टते नात्मा ।</div>
+    <div class="usage-iast">manaś ceṣṭate nātmā.</div>
+    <div class="usage-meaning lang-en">The mind exerts, not the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन चेष्टा करते, आत्मा नाही.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Both poles of the spiritual life — engaging and withdrawing — belong to a parted, changing agent. For the partless, sky-full Self the question &#x27;how could it act?&#x27; is not a puzzle but a proof: exertion would need an outside to move toward, and there is none.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आध्यात्मिक जीवनाचे दोन्ही ध्रुव — प्रवृत्ती व निवृत्ती — अंशयुक्त, बदलणाऱ्या कर्त्याचे आहेत. निरंश, आकाशाप्रमाणे पूर्ण आत्म्यासाठी &#x27;तो कसा कृती करील?&#x27; हा प्रश्न कोडे नव्हे, पुरावा आहे: चेष्टेसाठी जाण्यासाठी बाहेर काहीतरी लागते, आणि ते नाहीच.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>“उत्क्रान्तिगत्यागतीनाम्” “तद्गुणसारत्वात्तद्व्यपदेशः प्राज्ञवत्” “कर्ता शास्त्रार्थवत्त्वात्” “यथा च तक्षोभयथा” “चराचरव्यपाश्रयस्तु स्यात्तद्व्यपदेशो भाक्तस्तद्भावभावित्वात्” इति क्रमेण तत्र तत्र सूत्राणि । सदाहं कुलाद्रिवन्निश्चल एव संस्थितः । प्रवृत्तिनिवृत्त्योर्यौगपद्ये वा क्रमिकत्वे वा एकरूपत्वं न सम्भवति, निरंशकस्य निरवयवस्य विक्रियाऽसम्भवाच्च । तदुपपादयति एकात्मको यो निबिडः सान्द्रः, निरन्तरः निरवकाशः, व्योमेव गगनमिव पूर्णः स कथं नु चेष्टते ॥५०३॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>“Of passing out, going and returning”, “because its essence is the qualities of that, it is so designated, like the Prājña”, “an agent, because scripture would otherwise be purposeless”, “and as the carpenter, in both ways”, “but the designation rests on moving and unmoving things; applied to it, it is figurative, because it exists when that exists” — such, in order, are the sūtras at the several places. I abide always motionless indeed, like a Kula mountain. Whether activity and withdrawal were simultaneous or successive, sameness of form would be impossible, and change is impossible for what is partless, without limbs. He substantiates that: how indeed should he act who is of one nature, compact, dense, uninterrupted, without interval, full like the sky, like the firmament?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>‘उत्क्रान्तिगत्यागतीनाम्’, ‘तद्गुणसारत्वात्तद्व्यपदेशः प्राज्ञवत्’, ‘कर्ता शास्त्रार्थवत्त्वात्’, ‘यथा च तक्षोभयथा’, ‘चराचरव्यपाश्रयस्तु स्यात्तद्व्यपदेशो भाक्तस्तद्भावभावित्वात्’ अशी क्रमाने त्या त्या ठिकाणी सूत्रे आहेत. मी सदैव कुलपर्वताप्रमाणे निश्चलच स्थित आहे. प्रवृत्ती व निवृत्ती युगपत् असोत वा क्रमिक असोत, एकरूपत्व संभवत नाही, आणि निरंशक, निरवयव असलेल्याला विक्रिया असंभव आहे. त्याचे उपपादन करतात: जो एकात्मक, निबिड, सान्द्र, निरन्तर, निरवकाश, व्योमाप्रमाणे, गगनाप्रमाणे पूर्ण आहे, तो कसा बरे चेष्टा करील?</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda&#x27;s note: &#x27;concentrated&#x27; — like a lump of salt which consists of nothing but salt. Vyākhyā recovery: Joint gloss: Sringeri 502 (upadhir ayati = M501) and 503 (na me pravrttih = M502) printed together, one gloss ending ||503||; filed under M502 as in BVB placement. No separate gloss for M501.; Mula printed निरङ्कुशस्य in Sringeri edition; gloss reads निरंशकस्य (Madhavananda reading), kept.; OCR विक्रियासंभवाच्च read विक्रियाऽसम्भवाच्च (sense: partless cannot change; BVB sense confirms).</div>
+
+<div class="pagenav"><a href="verse-501.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 501</div></a><a class="next" href="verse-503.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 503</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

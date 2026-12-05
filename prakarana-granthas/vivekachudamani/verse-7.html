@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 7 — Ādi Śaṅkarācārya: “अमृतत्वस्य नाशास्ति वित्तेनेत्येव हि श्रुतिः ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 7 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 7</span>
+</div>
+<h1>Verse 7</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="metre">Chandas &middot; <span class="deva">Anuṣṭubh</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अमृतत्वस्य नाशास्ति वित्तेनेत्येव हि श्रुतिः ।<br>ब्रवीति कर्मणो मुक्तेरहेतुत्वं स्फुटं यतः ॥</div>
+  <div class="verse-iast">amṛtatvasya nāśāsti vittenety eva hi śrutiḥ /<br>bravīti karmaṇo mukter ahetutvaṃ sphuṭaṃ yataḥ //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अमृतत्वस्य न आशा अस्ति वित्तेन इति एव हि श्रुतिः ।<br>ब्रवीति कर्मणः मुक्तेः अहेतुत्वम् स्फुटम् यतः ॥</div><div class="vig-iast">amṛtatvasya na āśā asti vittena iti eva hi śrutiḥ /<br>bravīti karmaṇaḥ mukteḥ ahetutvam sphuṭam yataḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">वित्तेन अमृतत्वस्य आशा न अस्ति इति एव हि श्रुतिः ब्रवीति । यतः कर्मणः मुक्तेः अहेतुत्वम् स्फुटम् (अस्ति) ॥</div><div class="vig-iast">vittena amṛtatvasya āśā na asti iti eva hi śrutiḥ bravīti | yataḥ karmaṇaḥ mukteḥ ahetutvam sphuṭam (asti) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>There is no hope of immortality by means of riches — such indeed is the declaration of the Vedas. Hence it is clear that works cannot be the cause of liberation.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>धनाने अमरत्वाची आशा नाही — अशीच श्रुतीची घोषणा आहे. म्हणून कर्म हे मुक्तीचे कारण होऊ शकत नाही हे स्पष्ट आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतत्व</span>
+    <span class="word-iast">amṛtatva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, genitive singular</span></div>
+  <div class="word-form">In this verse: अमृतत्वस्य</div>
+  <p class="word-meaning lang-en">immortality, deathlessness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमरत्व</p>
+  <div class="word-usage">
+    <div class="deva">अमृतत्वं ज्ञानेन लभ्यते।</div>
+    <div class="usage-iast">amṛtatvaṃ jñānena labhyate.</div>
+    <div class="usage-meaning lang-en">Immortality is attained by knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमरत्व ज्ञानाने मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable negative particle</span></div>
+  <div class="word-form">In this verse: न</div>
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">न भयं मम।</div>
+    <div class="usage-iast">na bhayaṃ mama.</div>
+    <div class="usage-meaning lang-en">I have no fear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला भय नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आशा</span>
+    <span class="word-iast">āśā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: आशा</div>
+  <p class="word-meaning lang-en">hope, expectation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आशा, अपेक्षा</p>
+  <div class="word-usage">
+    <div class="deva">आशा मनो बध्नाति।</div>
+    <div class="usage-iast">āśā mano badhnāti.</div>
+    <div class="usage-meaning lang-en">Hope binds the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आशा मनाला बांधते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्</span>
+    <span class="word-iast">as</span>
+  </div>
+  <div><span class="word-grammar">verb, √अस् &#x27;to be&#x27;, present 3rd singular</span></div>
+  <div class="word-form">In this verse: अस्ति</div>
+  <p class="word-meaning lang-en">am, I am</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहे, मी आहे</p>
+  <div class="word-usage">
+    <div class="deva">अहं शान्तोऽस्मि।</div>
+    <div class="usage-iast">ahaṃ śānto &#x27;smi.</div>
+    <div class="usage-meaning lang-en">I am calm.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शांत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वित्त</span>
+    <span class="word-iast">vitta</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, instrumental singular</span></div>
+  <div class="word-form">In this verse: वित्तेन</div>
+  <p class="word-meaning lang-en">wealth, riches, property</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धन, संपत्ती</p>
+  <div class="word-usage">
+    <div class="deva">वित्तेन सुखं न लभ्यते।</div>
+    <div class="usage-iast">vittena sukhaṃ na labhyate.</div>
+    <div class="usage-meaning lang-en">Happiness is not obtained by wealth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धनाने सुख मिळत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable quotative particle</span></div>
+  <div class="word-form">In this verse: इति</div>
+  <p class="word-meaning lang-en">thus, so (marking quoted words)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे, इति (उद्धरण दर्शवणारे)</p>
+  <div class="word-usage">
+    <div class="deva">सत्यमिति गुरुरुवाच।</div>
+    <div class="usage-iast">satyam iti gurur uvāca.</div>
+    <div class="usage-meaning lang-en">&#x27;Truth,&#x27; thus spoke the guru.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;सत्य&#x27; असे गुरू म्हणाले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable emphatic particle</span></div>
+  <div class="word-form">In this verse: एव</div>
+  <p class="word-meaning lang-en">indeed, only, just</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च, खरोखरच</p>
+  <div class="word-usage">
+    <div class="deva">सत्यमेव जयते।</div>
+    <div class="usage-iast">satyam eva jayate.</div>
+    <div class="usage-meaning lang-en">Truth alone triumphs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्याचाच विजय होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable emphatic/causal particle</span></div>
+  <div class="word-form">In this verse: हि</div>
+  <p class="word-meaning lang-en">verily, for, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर, कारण</p>
+  <div class="word-usage">
+    <div class="deva">स हि सत्यवादी।</div>
+    <div class="usage-iast">sa hi satyavādī.</div>
+    <div class="usage-meaning lang-en">He is indeed truthful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो खरोखर सत्यवादी आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रुति</span>
+    <span class="word-iast">śruti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: श्रुतिः</div>
+  <p class="word-meaning lang-en">the Veda as heard revelation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुती, वेद</p>
+  <div class="word-usage">
+    <div class="deva">श्रुतिः ब्रह्म बोधयति।</div>
+    <div class="usage-iast">śrutiḥ brahma bodhayati.</div>
+    <div class="usage-meaning lang-en">Śruti teaches Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुती ब्रह्माचे ज्ञान देते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रू</span>
+    <span class="word-iast">brū</span>
+  </div>
+  <div><span class="word-grammar">verb, √ब्रू &#x27;to say, declare&#x27;, present 3rd singular</span></div>
+  <div class="word-form">In this verse: ब्रवीति</div>
+  <p class="word-meaning lang-en">says, declares</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणते, घोषित करते</p>
+  <div class="word-usage">
+    <div class="deva">गुरुः सत्यं ब्रवीति।</div>
+    <div class="usage-iast">guruḥ satyaṃ bravīti.</div>
+    <div class="usage-meaning lang-en">The guru declares the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरू सत्य सांगतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मन्</span>
+    <span class="word-iast">karman</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, genitive singular</span></div>
+  <div class="word-form">In this verse: कर्मणः</div>
+  <p class="word-meaning lang-en">action, ritual act, karma</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म, कर्मकांड</p>
+  <div class="word-usage">
+    <div class="deva">कर्म चित्तं शोधयति।</div>
+    <div class="usage-iast">karma cittaṃ śodhayati.</div>
+    <div class="usage-meaning lang-en">Action purifies the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म चित्त शुद्ध करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुक्ति</span>
+    <span class="word-iast">mukti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, genitive singular</span></div>
+  <div class="word-form">In this verse: मुक्तेः</div>
+  <p class="word-meaning lang-en">liberation, release</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुक्ती, मोक्ष</p>
+  <div class="word-usage">
+    <div class="deva">मुक्तिर्ज्ञानेन लभ्यते।</div>
+    <div class="usage-iast">muktir jñānena labhyate.</div>
+    <div class="usage-meaning lang-en">Liberation is attained by knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुक्ती ज्ञानाने मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहेतुत्व</span>
+    <span class="word-iast">ahetutva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: अहेतुत्वम्</div>
+  <p class="word-meaning lang-en">not being a cause, causelessness in this respect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारण नसणे</p>
+  <div class="word-usage">
+    <div class="deva">कर्मणोऽहेतुत्वं मुक्तौ स्फुटम्।</div>
+    <div class="usage-iast">karmaṇo &#x27;hetutvaṃ muktau sphuṭam.</div>
+    <div class="usage-meaning lang-en">That action is not a cause of liberation is clear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म मुक्तीचे कारण नाही हे स्पष्ट आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्फुट</span>
+    <span class="word-iast">sphuṭa</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: स्फुटम्</div>
+  <p class="word-meaning lang-en">clear, manifest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्पष्ट</p>
+  <div class="word-usage">
+    <div class="deva">स्फुटं सत्यं शृणु।</div>
+    <div class="usage-iast">sphuṭaṃ satyaṃ śṛṇu.</div>
+    <div class="usage-meaning lang-en">Hear the clear truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्पष्ट सत्य ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यतस्</span>
+    <span class="word-iast">yatas</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  <div class="word-form">In this verse: यतः</div>
+  <p class="word-meaning lang-en">hence, because, from which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून, कारण</p>
+  <div class="word-usage">
+    <div class="deva">यतः सत्यं ततो धर्मः।</div>
+    <div class="usage-iast">yataḥ satyaṃ tato dharmaḥ.</div>
+    <div class="usage-meaning lang-en">Where there is truth, there is dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेथे सत्य तेथे धर्म.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Wealth can buy comfort, status and even the means of ritual, but it cannot buy deathlessness. Śruti is invoked so that the limit of action is not a matter of opinion but of revealed teaching. Whatever is produced by an act begins and ends; liberation, being one&#x27;s own nature, cannot be manufactured. The seeker is thus freed from bargaining with the finite for the infinite.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>धनाने सुख, प्रतिष्ठा आणि कर्मकांडाची साधनेही विकत घेता येतात, पण अमरत्व विकत घेता येत नाही. कर्माची मर्यादा ही मताचा विषय नसून श्रुतीचा उपदेश आहे म्हणून श्रुतीचा आधार दिला आहे. कर्माने उत्पन्न होणारे सर्व सुरू होते व संपते; मुक्ती हे स्वतःचे स्वरूप असल्याने ती निर्माण करता येत नाही. अशा प्रकारे साधक मर्यादित गोष्टींशी अमर्यादासाठी सौदा करण्यापासून मुक्त होतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>यतश्च श्रुतिरेव साक्षादिममर्थं “अमृतत्वस्य नाशास्ति वित्तेन” इति वित्तसाध्यकर्मणः साक्षान्मोक्षोपयोगित्वं प्रत्याचष्ट, अतः “विमुक्त्यै प्रयतेत विद्वान्” इति ।</p></div><div class="lang-en"><div class="trans-label">English</div><p>and since śruti itself directly rejects, in “there is no hope of immortality through wealth,” the direct usefulness for liberation of karma accomplished through wealth — therefore, “the wise man should strive for liberation.”</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आणि श्रुतीच “अमृतत्वस्य नाशास्ति वित्तेन” याने वित्तसाध्य कर्माचे साक्षात् मोक्षोपयोगित्व प्रत्यक्ष नाकारते, म्हणून “विमुक्त्यै प्रयतेत विद्वान्”.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda&#x27;s note: the reference is to Yājñavalkya&#x27;s words to his wife Maitreyī, Bṛhadāraṇyaka II.iv.2. Cf. the Vedic dictum, न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः — &#x27;Neither by rituals, nor by progeny, nor by riches, but by renunciation alone some attained immortality.&#x27; GRETIL joins nāśāsti and vittenety; the words are separated in the vigraha. Vyākhyā recovery: Joint gloss: vv.3-7 are printed together with a single gloss paragraph after v.7; filed here split at its clause boundaries, nothing omitted or duplicated.; OCR प्रत्यक्षेप्सीत् read प्रत्याचष्ट (sense; BVB sense-control agrees śruti rejects karma&#x27;s direct use for liberation).; Closing &#x27;vimuktyai prayateta vidvān&#x27; is the transition to v.8, kept here as printed at the end of the joint gloss.</div>
+
+<div class="pagenav"><a href="verse-6.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 6</div></a><a class="next" href="verse-8.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 8</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

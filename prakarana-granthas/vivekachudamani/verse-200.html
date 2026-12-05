@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 200 — Ādi Śaṅkarācārya: “अनादेरपि विध्वंसः प्रागभावस्य वीक्षितः ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 200 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 200</span>
+</div>
+<h1>Verse 200</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Anuṣṭubh (8 × 4)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अनादेरपि विध्वंसः प्रागभावस्य वीक्षितः ।<br>यद्बुद्ध्युपाधिसंबन्धात्परिकल्पितमात्मनि ॥</div>
+  <div class="verse-iast">anāder api vidhvaṃsaḥ prāgabhāvasya vīkṣitaḥ /<br>yad buddhyupādhisaṃbandhāt parikalpitam ātmani //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अनादेः अपि विध्वंसः प्राग्-अभावस्य वीक्षितः ।<br>यत् बुद्धि-उपाधि-संबन्धात् परिकल्पितम् आत्मनि ॥</div><div class="vig-iast">anādeḥ api vidhvaṃsaḥ prāg-abhāvasya vīkṣitaḥ /<br>yat buddhi-upādhi-saṃbandhāt parikalpitam ātmani ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">अनादेः अपि प्राग्-अभावस्य विध्वंसः वीक्षितः । यत् बुद्धि-उपाधि-संबन्धात् आत्मनि परिकल्पितम् (तत् जीवत्वम् न सत्यम्) ॥</div><div class="vig-iast">anādeḥ api prāg-abhāvasya vidhvaṃsaḥ vīkṣitaḥ | yat buddhi-upādhi-saṃbandhāt ātmani parikalpitam (tat jīvatvam na satyam) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Previous non-existence, even though beginningless, is observed to have an end. So the Jivahood which is imagined to be in the Atman through its relation with superimposed attributes such as the buddhi, is not real.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अनादि प्रागभावाचाही अंत दिसतो. बुद्धी इत्यादी उपाधींशी संबंधामुळे आत्म्यावर कल्पिलेले जीवत्व सत्य नाही.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनादि</span>
+    <span class="word-iast">anādi</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · genitive singular</span></div>
+  <div class="word-form">In this verse: अनादेः</div>
+  <p class="word-meaning lang-en">of the beginningless</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनादिचा</p>
+  <div class="word-usage">
+    <div class="deva">अनादेरपि विध्वंसः ।</div>
+    <div class="usage-iast">anāder api vidhvaṃsaḥ.</div>
+    <div class="usage-meaning lang-en">Even the beginningless has an end.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनादिचाही अंत होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: अपि</div>
+  <p class="word-meaning lang-en">even, though</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असूनही; ही</p>
+  <div class="word-usage">
+    <div class="deva">अनादेरपि नाशः ।</div>
+    <div class="usage-iast">anāder api nāśaḥ.</div>
+    <div class="usage-meaning lang-en">Even of the beginningless, an end.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनादिचाही नाश होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विध्वंस</span>
+    <span class="word-iast">vidhvaṃsa</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: विध्वंसः</div>
+  <p class="word-meaning lang-en">end, destruction</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंत; विध्वंस</p>
+  <div class="word-usage">
+    <div class="deva">प्रागभावस्य विध्वंसो वीक्षितः ।</div>
+    <div class="usage-iast">prāgabhāvasya vidhvaṃso vīkṣitaḥ.</div>
+    <div class="usage-meaning lang-en">The end of prior non-existence is observed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रागभावाचा अंत दिसतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रागभाव</span>
+    <span class="word-iast">prāgabhāva</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · genitive singular</span></div>
+  <div class="word-form">In this verse: प्रागभावस्य</div>
+  <p class="word-meaning lang-en">of previous non-existence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रागभावाचा</p>
+  <div class="word-usage">
+    <div class="deva">प्रागभावस्य विध्वंसः ।</div>
+    <div class="usage-iast">prāgabhāvasya vidhvaṃsaḥ.</div>
+    <div class="usage-meaning lang-en">The end of prior non-existence.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रागभावाचा अंत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वीक्षित</span>
+    <span class="word-iast">vīkṣita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of vi-√īkṣ · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: वीक्षितः</div>
+  <p class="word-meaning lang-en">is observed, seen</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिसतो; पाहिला आहे</p>
+  <div class="word-usage">
+    <div class="deva">विध्वंसो वीक्षितः ।</div>
+    <div class="usage-iast">vidhvaṃso vīkṣitaḥ.</div>
+    <div class="usage-meaning lang-en">An end is observed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंत दिसतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यद्</span>
+    <span class="word-iast">yad</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: यत्</div>
+  <p class="word-meaning lang-en">which (jīvahood)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे</p>
+  <div class="word-usage">
+    <div class="deva">यत् परिकल्पितं तन्न सत्यम् ।</div>
+    <div class="usage-iast">yat parikalpitaṃ tan na satyam.</div>
+    <div class="usage-meaning lang-en">What is imagined is not real.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे कल्पिलेले ते सत्य नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्ध्युपाधिसंबन्ध</span>
+    <span class="word-iast">buddhyupādhisaṃbandha</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · ablative singular</span></div>
+  <div class="word-form">In this verse: बुद्ध्युपाधिसंबन्धात्</div>
+  <p class="word-meaning lang-en">through relation with superimposed attributes such as the buddhi</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी इत्यादी उपाधींशी संबंधामुळे</p>
+  <div class="word-usage">
+    <div class="deva">बुद्ध्युपाधिसंबन्धाज्जीवत्वं कल्पितम् ।</div>
+    <div class="usage-iast">buddhyupādhisaṃbandhāj jīvatvaṃ kalpitam.</div>
+    <div class="usage-meaning lang-en">Jīvahood is imagined through relation with buddhi etc.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्ध्युपाधिसंबंधामुळे जीवत्व कल्पिले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिकल्पित</span>
+    <span class="word-iast">parikalpita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of pari-√kḷp · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: परिकल्पितम्</div>
+  <p class="word-meaning lang-en">imagined, superimposed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कल्पिलेले</p>
+  <div class="word-usage">
+    <div class="deva">आत्मनि जीवत्वं परिकल्पितम् ।</div>
+    <div class="usage-iast">ātmani jīvatvaṃ parikalpitam.</div>
+    <div class="usage-meaning lang-en">Jīvahood is imagined in the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्यावर जीवत्व कल्पिले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · locative singular</span></div>
+  <div class="word-form">In this verse: आत्मनि</div>
+  <p class="word-meaning lang-en">in/on the Atman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्यावर; आत्म्यात</p>
+  <div class="word-usage">
+    <div class="deva">आत्मनि कल्पितं बन्धः ।</div>
+    <div class="usage-iast">ātmani kalpitaṃ bandhaḥ.</div>
+    <div class="usage-meaning lang-en">Bondage is imagined on the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्यावर बंध कल्पिला आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The disciple&#x27;s premise is turned into the proof: we actually observe a beginningless thing — prior non-existence — coming to an end. So jīvahood, imagined on the Self through the buddhi-upādhi, can end without anything real being lost.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शिष्याचा आधारच पुरावा बनवला आहे: अनादि वस्तू — प्रागभाव — संपताना आपण प्रत्यक्ष पाहतो. म्हणून बुद्धिरूपी उपाधीमुळे आत्म्यावर कल्पिलेले जीवत्व काहीही खरे न गमावता संपू शकते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>कार्योत्पत्तेः प्राक् कार्यसमवायिकारणे इह कपाले घटो नास्तीति व्यवहारसाक्षिकोऽभावः प्रागभाव इत्युच्यते । स च घट उत्पन्ने नश्यति, अतः अनादेरप्युत्पत्तेः प्रागनादितया स्थितस्य कार्योत्पत्त्यनन्तरं प्रागभावस्य विध्वंसो वीक्षितः, तथा ज्ञानोत्पत्तावज्ञानमनाद्यपि नश्यति । नष्टे तस्मिन् तत्कार्यं कुतस्त्यमिति भावः ॥२०१॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>Before the origination of an effect, the absence in the effect&#x27;s inherent cause, witnessed by the usage &#x27;Here in the potsherd there is no pot&#x27;, is called prior absence. And that, when the pot has arisen, perishes; therefore &#x27;even of the beginningless&#x27; prior absence, standing as beginningless before origination, after origination of the effect &#x27;destruction is seen&#x27;; likewise on origination of knowledge ignorance, though beginningless, perishes. When that is destroyed, whence would its effect come? — this is the purport.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कार्योत्पत्तीपूर्वी कार्यसमवायिकारणात येथे कपालात घट नाही या व्यवहाराचा साक्षी अभाव प्रागभाव म्हटला जातो. तो घट उत्पन्न झाला असता नष्ट होतो; म्हणून &#x27;अनादेरपि&#x27; उत्पत्तीपूर्वी अनादित्वाने स्थित प्रागभावाचा कार्योत्पत्तीनंतर &#x27;विध्वंसो वीक्षितः&#x27;; तसे ज्ञानोत्पत्तीत अज्ञान अनादी असूनही नष्ट होते. ते नष्ट झाला असता तत्कार्य कोठचे? असा भाव आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda translates 200–201 jointly; split here — &#x27;is not real&#x27; renders v.201&#x27;s na (jīvatvaṃ na) completing this verse&#x27;s relative clause, declared in anvaya by the supplied (tat jīvatvam na satyam). Vyākhyā recovery: Joint gloss for Sringeri 200-201; see v.198 crux. Madhavananda 200b (yadbuddhyupadhi...) is Sringeri 202a, glossed under M201.</div>
+
+<div class="pagenav"><a href="verse-199.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 199</div></a><a class="next" href="verse-201.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 201</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

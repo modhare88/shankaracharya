@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 206 — Ādi Śaṅkarācārya: “अतो नायं परात्मा स्याद्विज्ञानमयशब्दभाक् ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 206 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 206</span>
+</div>
+<h1>Verse 206</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="metre">Chandas &middot; <span class="deva">Anuṣṭubh (8 × 6; three half-verses)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अतो नायं परात्मा स्याद्विज्ञानमयशब्दभाक् ।<br>विकारित्वाज्जडत्वाच्च परिच्छिन्नत्वहेतुतः ।<br>दृश्यत्वाद्व्यभिचारित्वान्नानित्यो नित्य इष्यते ॥</div>
+  <div class="verse-iast">ato nāyaṃ parātmā syād vijñānamayaśabdabhāk |<br>vikāritvāj jaḍatvāc ca paricchinnatvahetutaḥ |<br>dṛśyatvād vyabhicāritvān nānityo nitya iṣyate ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अतः न अयम् परात्मा स्यात् विज्ञानमय-शब्द-भाक् ।<br>विकारित्वात् जडत्वात् च परिच्छिन्नत्व-हेतुतः ।<br>दृश्यत्वात् व्यभिचारित्वात् न अनित्यः नित्यः इष्यते ॥</div><div class="vig-iast">ataḥ na ayam parātmā syāt vijñānamaya-śabda-bhāk |<br>vikāritvāt jaḍatvāt ca paricchinnatva-hetutaḥ |<br>dṛśyatvāt vyabhicāritvāt na anityaḥ nityaḥ iṣyate ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">अतः अयं विज्ञानमयशब्दभाक् परात्मा न स्यात् — विकारित्वात्, जडत्वात्, परिच्छिन्नत्वहेतुतः च, दृश्यत्वात्, व्यभिचारित्वात् (च) । अनित्यः नित्यः न इष्यते ॥</div><div class="vig-iast">ataḥ ayaṃ vijñānamayaśabdabhāk parātmā na syāt — vikāritvāt, jaḍatvāt, paricchinnatvahetutaḥ ca, dṛśyatvāt, vyabhicāritvāt (ca) | anityaḥ nityaḥ na iṣyate ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>This knowledge sheath (Vijñānamaya Kośa) that we have been speaking of, cannot be the Supreme Self for the following reasons—because it is subject to change, is insentient, is a limited thing, an object of the senses, and is not constantly present. An unreal thing cannot indeed be taken for the real Ātman.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा विज्ञानमय म्हणून सांगितलेला कोश परमात्मा होऊ शकत नाही — कारण तो विकारी आहे, जड आहे, परिच्छिन्न आहे, दृश्य आहे आणि व्यभिचारी (कधी असणारा कधी नसणारा) आहे. अनित्य वस्तू नित्य म्हणून मानली जात नाही.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अतस्</span>
+    <span class="word-iast">atas</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this verse: अतः</div>
+  <p class="word-meaning lang-en">therefore, hence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून</p>
+  <div class="word-usage">
+    <div class="deva">अतो नायं परात्मा ।</div>
+    <div class="usage-iast">ato nāyaṃ parātmā.</div>
+    <div class="usage-meaning lang-en">Therefore this is not the Supreme Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून हा परमात्मा नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable negative particle</span></div>
+  <div class="word-form">In this verse: न</div>
+  <p class="word-meaning lang-en">not, cannot</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही</p>
+  <div class="word-usage">
+    <div class="deva">नायं परात्मा स्यात् ।</div>
+    <div class="usage-iast">nāyaṃ parātmā syāt.</div>
+    <div class="usage-meaning lang-en">This cannot be the Supreme Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा परमात्मा होऊ शकत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">pronoun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: अयम्</div>
+  <p class="word-meaning lang-en">this (knowledge sheath)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा</p>
+  <div class="word-usage">
+    <div class="deva">अयं विज्ञानमयः कोशः ।</div>
+    <div class="usage-iast">ayaṃ vijñānamayaḥ kośaḥ.</div>
+    <div class="usage-meaning lang-en">This is the knowledge sheath.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा विज्ञानमय कोश आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परात्मन्</span>
+    <span class="word-iast">parātman</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: परात्मा</div>
+  <p class="word-meaning lang-en">the Supreme Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमात्मा</p>
+  <div class="word-usage">
+    <div class="deva">परात्मा नित्योऽस्ति ।</div>
+    <div class="usage-iast">parātmā nityo &#x27;sti.</div>
+    <div class="usage-meaning lang-en">The Supreme Self is eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमात्मा नित्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्</span>
+    <span class="word-iast">as</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular optative</span></div>
+  <div class="word-form">In this verse: स्यात्</div>
+  <p class="word-meaning lang-en">would be, could be</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होऊ शकेल; असेल</p>
+  <div class="word-usage">
+    <div class="deva">नायं परात्मा स्यात् ।</div>
+    <div class="usage-iast">nāyaṃ parātmā syāt.</div>
+    <div class="usage-meaning lang-en">This could not be the Supreme Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा परमात्मा होऊ शकत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विज्ञानमयशब्दभाक्</span>
+    <span class="word-iast">vijñānamayaśabdabhāk</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: विज्ञानमयशब्दभाक्</div>
+  <p class="word-meaning lang-en">called by the name Vijñānamaya (knowledge sheath)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विज्ञानमय म्हणून सांगितलेला</p>
+  <div class="word-usage">
+    <div class="deva">विज्ञानमयशब्दभाक्कोशोऽयम् ।</div>
+    <div class="usage-iast">vijñānamayaśabdabhāk kośo &#x27;yam.</div>
+    <div class="usage-meaning lang-en">This sheath is called Vijñānamaya.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा कोश विज्ञानमय म्हणून सांगितला आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विकारित्व</span>
+    <span class="word-iast">vikāritva</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · ablative singular</span></div>
+  <div class="word-form">In this verse: विकारित्वात्</div>
+  <p class="word-meaning lang-en">because it is subject to change</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विकारी असल्यामुळे</p>
+  <div class="word-usage">
+    <div class="deva">विकारित्वान्नायमात्मा ।</div>
+    <div class="usage-iast">vikāritvān nāyam ātmā.</div>
+    <div class="usage-meaning lang-en">Because it changes, this is not the Ātman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विकारी असल्याने हा आत्मा नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जडत्व</span>
+    <span class="word-iast">jaḍatva</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · ablative singular</span></div>
+  <div class="word-form">In this verse: जडत्वात्</div>
+  <p class="word-meaning lang-en">because it is insentient</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जड असल्यामुळे</p>
+  <div class="word-usage">
+    <div class="deva">जडत्वान्नायं चेतनः ।</div>
+    <div class="usage-iast">jaḍatvān nāyaṃ cetanaḥ.</div>
+    <div class="usage-meaning lang-en">Because it is insentient, this is not conscious.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जड असल्याने हा चेतन नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: च</div>
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि; व</p>
+  <div class="word-usage">
+    <div class="deva">विकारित्वाज्जडत्वाच्च ।</div>
+    <div class="usage-iast">vikāritvāj jaḍatvāc ca.</div>
+    <div class="usage-meaning lang-en">Because it changes and is insentient.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विकारी व जड असल्यामुळे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिच्छिन्नत्वहेतु</span>
+    <span class="word-iast">paricchinnatvahetu</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · ablative singular (hetutaḥ)</span></div>
+  <div class="word-form">In this verse: परिच्छिन्नत्वहेतुतः</div>
+  <p class="word-meaning lang-en">because it is limited</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परिच्छिन्न (मर्यादित) असल्यामुळे</p>
+  <div class="word-usage">
+    <div class="deva">परिच्छिन्नत्वहेतुतो नात्मा ।</div>
+    <div class="usage-iast">paricchinnatvahetuto nātmā.</div>
+    <div class="usage-meaning lang-en">Because it is limited, it is not the Ātman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मर्यादित असल्याने तो आत्मा नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृश्यत्व</span>
+    <span class="word-iast">dṛśyatva</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · ablative singular</span></div>
+  <div class="word-form">In this verse: दृश्यत्वात्</div>
+  <p class="word-meaning lang-en">because it is an object seen</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दृश्य असल्यामुळे</p>
+  <div class="word-usage">
+    <div class="deva">दृश्यत्वान्न द्रष्टा ।</div>
+    <div class="usage-iast">dṛśyatvān na draṣṭā.</div>
+    <div class="usage-meaning lang-en">Because it is seen, it is not the seer.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दृश्य असल्याने तो द्रष्टा नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यभिचारित्व</span>
+    <span class="word-iast">vyabhicāritva</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · ablative singular</span></div>
+  <div class="word-form">In this verse: व्यभिचारित्वात्</div>
+  <p class="word-meaning lang-en">because it is inconstant, not always present</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यभिचारी असल्यामुळे</p>
+  <div class="word-usage">
+    <div class="deva">व्यभिचारित्वान्न नित्यः ।</div>
+    <div class="usage-iast">vyabhicāritvān na nityaḥ.</div>
+    <div class="usage-meaning lang-en">Because it is inconstant, it is not eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यभिचारी असल्याने तो नित्य नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनित्य</span>
+    <span class="word-iast">anitya</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: अनित्यः</div>
+  <p class="word-meaning lang-en">the impermanent (thing)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनित्य</p>
+  <div class="word-usage">
+    <div class="deva">अनित्यो न नित्य इष्यते ।</div>
+    <div class="usage-iast">anityo na nitya iṣyate.</div>
+    <div class="usage-meaning lang-en">The impermanent is not accepted as eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनित्य नित्य मानले जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नित्य</span>
+    <span class="word-iast">nitya</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: नित्यः</div>
+  <p class="word-meaning lang-en">eternal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नित्य</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा नित्य इष्यते ।</div>
+    <div class="usage-iast">ātmā nitya iṣyate.</div>
+    <div class="usage-meaning lang-en">The Ātman is accepted as eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा नित्य मानला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इष्</span>
+    <span class="word-iast">iṣ</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present passive</span></div>
+  <div class="word-form">In this verse: इष्यते</div>
+  <p class="word-meaning lang-en">is accepted, is regarded</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मानले जाते</p>
+  <div class="word-usage">
+    <div class="deva">अनित्यो नित्यो नेष्यते ।</div>
+    <div class="usage-iast">anityo nityo neṣyate.</div>
+    <div class="usage-meaning lang-en">The impermanent is not regarded as eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनित्य नित्य मानले जात नाही.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Five marks disqualify the knowledge sheath: it changes, it is insentient, limited, an object seen, and inconstant — each the opposite of the Ātman. The conclusion is a rule of discrimination: the impermanent can never be taken for the eternal, however inward or luminous it feels.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पाच लक्षणे विज्ञानमय कोशाला अपात्र ठरवतात: तो बदलतो, जड आहे, मर्यादित आहे, दृश्य आहे आणि व्यभिचारी आहे — प्रत्येक आत्म्याच्या उलट. निष्कर्ष हा विवेकाचा नियम आहे: अनित्य कितीही आंतरिक वा तेजस्वी वाटले तरी ते नित्य मानता येत नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>इदानीं विज्ञानमयस्य अनात्मत्वं निगमयति । अत इति ।</p><p>अतः वक्ष्यमाणहेतुभ्यः विकारित्वजडत्वपरिच्छिन्नत्वदृश्यत्वव्यभिचारित्वरूपेभ्यः, विज्ञानमयशब्दभाक् — विज्ञानमय इति शब्दं भजत इति विज्ञानमयशब्दभाक् — अयं कोशः परात्मा मुख्यात्मा न स्यात्, मरुतोयवद् आभासमात्रसत्ताश्रयत्वतः दृष्टनष्टस्वरूपत्वात् । &#x27;नित्यो नित्यानाम्&#x27; इत्यादिश्रुतेः, &#x27;नित्यत्वाच्च ताभ्यः&#x27; इति सूत्रेण नित्यमुक्त्यन्वयित्वयुक्त्या च नित्य आत्मा विकारित्वादिहेतुभिरनित्यो विज्ञानमयकोशो नेष्यते । विज्ञानमयकोश आत्मभिन्नः विकारित्वात् जडत्वात् परिच्छिन्नत्वात् दृश्यत्वात् व्यभिचारित्वात् स्थूलदेहवदिति प्रयोगः । हेतुबाहुल्यम् अनात्मत्वदार्ढ्यार्थम् । एतावत्सु हेतुषु सत्स्वपि तत्र मोहादात्मत्वं कल्पितमिति पौनःपुन्येन बहुविधतया अनात्मत्वं दृढनीयमिति वैभवम् । तत्र विकारित्वं जन्मनाशवत्त्वम्, जडत्वम् अस्वप्रकाशत्वम्, परिच्छिन्नत्वम् असर्वगतत्वम्, दृश्यत्वं चिद्विषयत्वम्, व्यभिचारित्वम् अभावप्रतियोगित्वमिति भेदः ॥२०८॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>Now he concludes the non-Selfhood of the knowledge-made sheath, beginning &#x27;therefore&#x27;.</p><p>&#x27;Therefore&#x27;, for the reasons to be stated, in the form of changefulness, insentience, limitedness, objecthood and inconstancy, &#x27;this&#x27; sheath &#x27;bearing the name vijñānamaya&#x27; — it bears the word &#x27;vijñānamaya&#x27;, so it is name-bearing — &#x27;would not be the supreme Self&#x27;, the principal Self, because like mirage-water it rests on merely apparent existence, its nature being seen-and-lost. By the śruti &#x27;the eternal among eternals&#x27; and the like, and by the sūtra &#x27;and because of eternality, from those&#x27;, by the reasoning of connection with eternal liberation, the eternal Self is not accepted as the knowledge-made sheath, non-eternal for reasons of changefulness and the rest. The formal inference is: the knowledge-made sheath is different from the Self, because of changefulness, insentience, limitedness, objecthood and inconstancy, like the gross body. The multiplicity of reasons is for firmness of non-Selfhood. Even though so many reasons exist, Selfhood is superimposed there through delusion; so non-Selfhood must be made firm repeatedly, in many ways — this is the grandeur. Among them, changefulness is having birth and destruction, insentience is not being self-luminous, limitedness is not being all-pervading, objecthood is being an object of consciousness, inconstancy is being the counterpositive of absence: such is the distinction.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आता विज्ञानमयाचे अनात्मत्व &#x27;अतः&#x27; इत्यादीने निगमन करतात.</p><p>&#x27;अतः&#x27; वक्ष्यमाण हेतूंमुळे, विकारित्व, जडत्व, परिच्छिन्नत्व, दृश्यत्व, व्यभिचारित्व या रूपांच्या, &#x27;विज्ञानमयशब्दभाक्&#x27; — &#x27;विज्ञानमय&#x27; हा शब्द भजतो म्हणून विज्ञानमयशब्दभाक् — हा कोश &#x27;परात्मा&#x27; मुख्यात्मा &#x27;न स्यात्&#x27;, मरुतोयाप्रमाणे आभासमात्र सत्तेचा आश्रय असल्यामुळे, दृष्टनष्टस्वरूप असल्यामुळे. &#x27;नित्यो नित्यानाम्&#x27; इत्यादी श्रुतीने व &#x27;नित्यत्वाच्च ताभ्यः&#x27; या सूत्राने, नित्यमुक्त्यन्वयित्वाच्या युक्तीने, नित्य आत्मा विकारित्वादी हेतूंनी अनित्य असलेला विज्ञानमयकोश मानला जात नाही. विज्ञानमयकोश आत्मभिन्न आहे, विकारित्वामुळे, जडत्वामुळे, परिच्छिन्नत्वामुळे, दृश्यत्वामुळे, व्यभिचारित्वामुळे, स्थूलदेहाप्रमाणे, असा प्रयोग आहे. हेतुबाहुल्य अनात्मत्वाच्या दार्ढ्यासाठी आहे. एवढे हेतू असूनही तेथे मोहाने आत्मत्व कल्पित आहे, म्हणून पौनःपुन्याने बहुविधतेने अनात्मत्व दृढ करावे, हे वैभव आहे. त्यांत विकारित्व म्हणजे जन्मनाशवत्त्व, जडत्व म्हणजे अस्वप्रकाशत्व, परिच्छिन्नत्व म्हणजे असर्वगतत्व, दृश्यत्व म्हणजे चिद्विषयत्व, व्यभिचारित्व म्हणजे अभावप्रतियोगित्व, असा भेद आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Three half-verses (8×6, counted). Madhavananda&#x27;s note: the Ātman by contrast is changeless, Knowledge Absolute, unlimited, the eternal subject. His rendering of the last pāda (&#x27;an unreal thing...&#x27;) paraphrases nānityo nitya iṣyate, lit. &#x27;the impermanent is not accepted as eternal&#x27;. Vyākhyā recovery: OCR मरुतोयवत् read as printed (mirage-water); हेतुबाहुल्यम् restored.</div>
+
+<div class="pagenav"><a href="verse-205.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 205</div></a><a class="next" href="verse-207.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 207</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

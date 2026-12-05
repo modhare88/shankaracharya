@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 9 — Ādi Śaṅkarācārya: “उद्धरेदात्मनात्मानं मग्नं संसारवारिधौ ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 9 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 9</span>
+</div>
+<h1>Verse 9</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="metre">Chandas &middot; <span class="deva">Anuṣṭubh</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">उद्धरेदात्मनात्मानं मग्नं संसारवारिधौ ।<br>योगारूढत्वमासाद्य सम्यग्दर्शननिष्ठया ॥</div>
+  <div class="verse-iast">uddhared ātmanātmānaṃ magnaṃ saṃsāravāridhau /<br>yogārūḍhatvam āsādya samyagdarśananiṣṭhayā //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">उद्धरेत् आत्मना आत्मानम् मग्नम् संसार-वारिधौ ।<br>योग-आरूढत्वम् आसाद्य सम्यक्-दर्शन-निष्ठया ॥</div><div class="vig-iast">uddharet ātmanā ātmānam magnam saṃsāra-vāridhau /<br>yoga-ārūḍhatvam āsādya samyak-darśana-niṣṭhayā //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">योग-आरूढत्वम् आसाद्य सम्यक्-दर्शन-निष्ठया आत्मना संसार-वारिधौ मग्नम् आत्मानम् उद्धरेत् ॥</div><div class="vig-iast">yoga-ārūḍhatvam āsādya samyak-darśana-niṣṭhayā ātmanā saṃsāra-vāridhau magnam ātmānam uddharet ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Having attained the yogārūḍha state, one should recover oneself, immersed in the sea of birth and death, by means of devotion to right discrimination.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>योगारूढ अवस्था प्राप्त करून, सम्यक् दर्शनावरील निष्ठेने, जन्म-मरणाच्या समुद्रात बुडलेल्या स्वतःला स्वतःच उद्धरावे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उद्धृ</span>
+    <span class="word-iast">uddhṛ</span>
+  </div>
+  <div><span class="word-grammar">verb, उत् + √हृ &#x27;to lift up, rescue&#x27;, optative 3rd singular</span></div>
+  <div class="word-form">In this verse: उद्धरेत्</div>
+  <p class="word-meaning lang-en">should lift up, rescue, recover</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उद्धरावे, वर काढावे</p>
+  <div class="word-usage">
+    <div class="deva">आत्मानमुद्धरेत् साधकः।</div>
+    <div class="usage-iast">ātmānam uddharet sādhakaḥ.</div>
+    <div class="usage-meaning lang-en">The seeker should lift up himself.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधकाने स्वतःचा उद्धार करावा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental singular (आत्मना, by oneself) and accusative singular (आत्मानम्, oneself)</span></div>
+  <div class="word-form">In this verse: आत्मना / आत्मानम्</div>
+  <p class="word-meaning lang-en">the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा नित्यः शुद्धः।</div>
+    <div class="usage-iast">ātmā nityaḥ śuddhaḥ.</div>
+    <div class="usage-meaning lang-en">The Self is eternal and pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा नित्य व शुद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मग्न</span>
+    <span class="word-iast">magna</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of √मज्ज् &#x27;to sink&#x27;, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: मग्नम्</div>
+  <p class="word-meaning lang-en">immersed, sunk</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुडलेला</p>
+  <div class="word-usage">
+    <div class="deva">जले मग्नः काष्ठं गृह्णाति।</div>
+    <div class="usage-iast">jale magnaḥ kāṣṭhaṃ gṛhṇāti.</div>
+    <div class="usage-meaning lang-en">One sunk in water grasps a log.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाण्यात बुडलेला लाकूड धरतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संसार</span>
+    <span class="word-iast">saṃsāra</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, in compound संसारवारिधौ</span></div>
+  <div class="word-form">In this verse: संसार</div>
+  <p class="word-meaning lang-en">transmigration, birth and death, worldly existence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संसार, जन्म-मरणाचे चक्र</p>
+  <div class="word-usage">
+    <div class="deva">संसारो दुःखमयः।</div>
+    <div class="usage-iast">saṃsāro duḥkhamayaḥ.</div>
+    <div class="usage-meaning lang-en">Saṃsāra is full of sorrow.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संसार दुःखमय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वारिधि</span>
+    <span class="word-iast">vāridhi</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, locative singular in compound संसारवारिधौ</span></div>
+  <div class="word-form">In this verse: वारिधौ</div>
+  <p class="word-meaning lang-en">ocean, sea</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समुद्र</p>
+  <div class="word-usage">
+    <div class="deva">वारिधौ नौका तरति।</div>
+    <div class="usage-iast">vāridhau naukā tarati.</div>
+    <div class="usage-meaning lang-en">A boat floats on the ocean.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समुद्रावर नौका तरते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">योग</span>
+    <span class="word-iast">yoga</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, in compound योगारूढत्वम्</span></div>
+  <div class="word-form">In this verse: योग</div>
+  <p class="word-meaning lang-en">yoga, disciplined union/steadiness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग, स्थिर साधना</p>
+  <div class="word-usage">
+    <div class="deva">योगश्चित्तवृत्तिनिरोधः।</div>
+    <div class="usage-iast">yogaś cittavṛttinirodhaḥ.</div>
+    <div class="usage-meaning lang-en">Yoga is restraint of the mind&#x27;s modifications.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग म्हणजे चित्तवृत्तींचा निरोध.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आरूढत्व</span>
+    <span class="word-iast">ārūḍhatva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular in compound योगारूढत्वम्</span></div>
+  <div class="word-form">In this verse: आरूढत्वम्</div>
+  <p class="word-meaning lang-en">the state of having ascended (yogārūḍha)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आरूढ अवस्था</p>
+  <div class="word-usage">
+    <div class="deva">आरूढत्वं शान्तिं ददाति।</div>
+    <div class="usage-iast">ārūḍhatvaṃ śāntiṃ dadāti.</div>
+    <div class="usage-meaning lang-en">The ascended state gives peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आरूढ अवस्था शांती देते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आसाद्य</span>
+    <span class="word-iast">āsādya</span>
+  </div>
+  <div><span class="word-grammar">absolutive of आ + √सद् (causative sense) &#x27;to attain, reach&#x27;</span></div>
+  <div class="word-form">In this verse: आसाद्य</div>
+  <p class="word-meaning lang-en">having attained, having reached</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्त करून, पोहोचून</p>
+  <div class="word-usage">
+    <div class="deva">शान्तिमासाद्य सुखी भवति।</div>
+    <div class="usage-iast">śāntim āsādya sukhī bhavati.</div>
+    <div class="usage-meaning lang-en">Having attained peace, one becomes happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांती प्राप्त करून मनुष्य सुखी होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सम्यक्</span>
+    <span class="word-iast">samyak</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb/adjective, in compound सम्यग्दर्शननिष्ठया</span></div>
+  <div class="word-form">In this verse: सम्यक्</div>
+  <p class="word-meaning lang-en">right, correct, complete</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सम्यक्, योग्य, पूर्ण</p>
+  <div class="word-usage">
+    <div class="deva">सम्यक् पश्य सत्यम्।</div>
+    <div class="usage-iast">samyak paśya satyam.</div>
+    <div class="usage-meaning lang-en">See the truth rightly.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य योग्य प्रकारे पहा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दर्शन</span>
+    <span class="word-iast">darśana</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, in compound सम्यग्दर्शननिष्ठया</span></div>
+  <div class="word-form">In this verse: दर्शन</div>
+  <p class="word-meaning lang-en">seeing, mastery, knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दर्शन, पारंगत ज्ञान</p>
+  <div class="word-usage">
+    <div class="deva">तत्त्वदर्शनं मुक्तये।</div>
+    <div class="usage-iast">tattvadarśanaṃ muktaye.</div>
+    <div class="usage-meaning lang-en">Vision of truth is for liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्वदर्शन मुक्तीसाठी आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निष्ठा</span>
+    <span class="word-iast">niṣṭhā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, instrumental singular in compound सम्यग्दर्शननिष्ठया</span></div>
+  <div class="word-form">In this verse: निष्ठया</div>
+  <p class="word-meaning lang-en">devotion, steadfast abiding, firm commitment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निष्ठा, दृढ स्थिती</p>
+  <div class="word-usage">
+    <div class="deva">निष्ठया ज्ञानं सिध्यति।</div>
+    <div class="usage-iast">niṣṭhayā jñānaṃ sidhyati.</div>
+    <div class="usage-meaning lang-en">By steadfast devotion knowledge is accomplished.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निष्ठेने ज्ञान सिद्ध होते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>No external rescuer is promised: by the Self one lifts oneself. The sea of saṃsāra is real as experience, yet the one immersed is not truly other than the Self that rescues. Devotion to right seeing, not mere mood or effort, is the means of recovery. Yoga here is steadiness in discrimination until identity is no longer a thought but abiding.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>बाहेरचा कोणी उद्धारकर्ता असल्याचे आश्वासन नाही : आत्म्यानेच स्वतःचा उद्धार करायचा आहे. संसारसमुद्र अनुभव म्हणून खरा आहे, तरी बुडलेला जीव उद्धार करणाऱ्या आत्म्याहून खरोखर वेगळा नाही. केवळ भावना किंवा प्रयत्न नव्हे, तर सम्यक् दर्शनावरील निष्ठा हेच उद्धाराचे साधन आहे. येथे योग म्हणजे एकरूपता केवळ विचार न राहता स्थिर स्थिती होईपर्यंत विवेकात स्थिर राहणे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>सङ्ग्रहेणोक्तमर्थं सप्तभिः श्लोकैर्विवृणोति । तत्र मुक्त्यर्थं क्रियमाणप्रयत्नस्य सम्यग्दर्शननिष्ठान्तत्वात्, मोक्षसाक्षात्साधनं सम्यग्दर्शननिष्ठां तत्र मुख्यहेतुं परवैराग्यापरपर्यायं योगारूढत्वं चाह अनेन श्लोकेन । “यदा हि नेन्द्रियार्थेषु न कर्मस्वनुषज्जते । सर्वसङ्कल्पसंन्यासी योगारूढस्तदोच्यते ॥” इति भगवद्वचनात् परवैराग्यपुरस्सरसम्यग्दर्शननिष्ठैव संसारान्धिपतितात्मोद्धरणे हेतुरिति भावः । “क्लेशादिपञ्चकतरङ्गयुतं भ्रमाढ्यं दारात्मजाप्तधनबन्धुझषाभियुक्तम् । यौवनलाभनिजरोषमनङ्गजालं संसारसागरमतीत्य हरिं व्रजामि ॥ संसारसागरविदालकरालकाल नक्रग्रहग्रसननिग्रहविग्रहस्य । व्यग्रस्य रागनिचयोर्मिनिपीडितस्य लक्ष्मीनृसिंह मम देहि करावलम्बम् ॥” इत्यादिरीत्या अविद्यातद्विलासरूपस्य संसारस्य सम्यग्ज्ञानं विना दुस्तरत्वात् वारिधित्वेन रूपणम् ।</p><p>नह्यनात्मानं देहमात्मत्वेन मन्वानस्य तस्मिन् जायमाने म्रियमाणे वा तद्गतधर्माः स्वस्मिन्नास्तीति विज्ञातुं शक्यम्, क्षुत्पिपासायुते वा प्राणे, सुखिनि दुःखिनि वान्तःकरणे । एवमविद्यास्मितारागद्वेषाभिनिवेशानां सन्ततत्वात् क्लेशादिपञ्चकस्य तरङ्गतया रूपणम्, भ्रम एव भ्रमः, अतस्मिंस्तद्बुद्धिरेव आवर्त इत्यादि स्पष्टम् । अनाद्यविद्यावशात् “अज्ञः कर्ता मनुष्योऽहम्” इत्यादिरीत्या स्थूलसूक्ष्मकारणशरीरेष्वनात्मसु अहमिति स्वरूपाप्राप्त्या स्थितिरेव संसारवारिधिमग्नत्वमसङ्गसच्चिदानन्दरूपस्यात्मनः । तत्रापि सुषुप्तौ संसाराननुभवादविवेकिमनोरूपोपाधिमूलकत्वमेव वक्तव्यं संसारस्य । श्रूयते हि “मन एव मनुष्याणां कारणं बन्धमोक्षयोः । बन्धाय विषयासक्तं मुक्त्यै निर्विषयं स्मृतम् ॥” इति । अतः विवेचनशून्यस्य मनसः शरीरादिसंसक्तत्वमात्मनः संसारवारिधिमग्नत्वम् । अतः श्रवणमननादिशास्त्रीयसंस्कारसंस्कृतं मनो यदा भवति तदा भ्रमशून्यमात्मयाथात्म्यज्ञानावाप्त्या भवतीति, अविवेकि मनः शास्त्रजन्यविवेकवता मनसा उद्धरेत्, अनात्मभ्योऽपनयेत् । तथाच तस्मिन् पराङ्मुखत्वस्वाभाव्याद् बाह्येषु शरीरादिषु सक्ते वस्तुतोऽसङ्गस्यापि लोहितस्फटिकवत् संसक्तस्येव भासमानस्यात्मन उपाधेरनात्मसम्बन्धाभावे प्रत्यङ्मुखतयात्ममात्रसंस्थत्वे च आत्मा उद्धृत इव भवतीति भावः । “संसारवारिधौ मग्नमात्मानं योगारूढत्वमासाद्य सम्यग्दर्शननिष्ठया आत्मना उद्धरेत्” इत्यन्वयः । योगारूढत्वं विशदयन्नेव श्रवणमनननिदिध्यासनानि संन्यासोत्तरकालिकानि सम्यग्दर्शननिष्ठावाप्तिसाधनानि तावदाह संन्यस्येत्यादिना ।</p></div><div class="lang-en"><div class="trans-label">English</div><p>He expounds in seven verses the matter stated in summary. There, since the effort made for liberation ends in steadfastness in right vision, by this verse he states steadfastness in right vision, the direct means to liberation, and, as its chief cause, the state of being established in yoga, another name for supreme dispassion. By Bhagavān&#x27;s word, “when one is attached neither to sense-objects nor to actions, then, renouncing all resolve, one is called established in yoga,” steadfastness in right vision preceded by supreme dispassion is alone the cause of lifting the Self fallen into the ocean of saṃsāra: this is the sense. In the manner of “I cross the ocean of saṃsāra, with waves of the five afflictions and the rest, rich in delusion, beset by the fish of wife, children, friends, wealth and kin, with the net of passion born of youth&#x27;s gain and one&#x27;s own anger, and go to Hari” and “O Lakṣmī-Nṛsiṃha, give me your hand&#x27;s support, I who am distressed, whose body is seized and grasped by the terrible crocodile of time in the ocean of saṃsāra, tormented by waves of heaps of attachment,” saṃsāra, of the nature of ignorance and its play, is figured as an ocean because it is hard to cross without right knowledge.</p><p>For one who thinks the not-Self body to be the Self cannot know that when it is born or dies, or when the prāṇa is afflicted by hunger and thirst, or the inner organ is happy or sorrowful, its attributes are not in oneself. Thus, because ignorance, egoity, attachment, aversion and clinging are continuous, the five afflictions are figured as waves; delusion itself is the whirlpool, cognition of that in what is not that is the eddy, and so on — this is clear. Through beginningless ignorance, in the manner of “I am ignorant, a doer, a man,” abiding with “I” in the gross, subtle and causal bodies, which are not-Self, through not attaining one&#x27;s own nature, is itself the sinking in the ocean of saṃsāra of the Self, whose nature is unattached existence-consciousness-bliss. Even there, since saṃsāra is not experienced in deep sleep, saṃsāra must be said to be rooted in the limiting adjunct that is the undiscriminating mind. For it is heard: “Mind alone is the cause of bondage and liberation for men; attached to objects it is for bondage, free of objects it is remembered as for liberation.” Hence the mind&#x27;s, devoid of discrimination, attachment to body and the rest is the Self&#x27;s sinking in the ocean of saṃsāra. Hence when the mind becomes refined by the scriptural impressions of hearing, reflection and the rest, it becomes free of delusion through attainment of knowledge of the Self&#x27;s true nature; so one should lift the undiscriminating mind by the mind possessed of discrimination born of śāstra, remove it from the not-Self. And when, the adjunct&#x27;s connection with the not-Self being absent, the Self — which, though in reality unattached, appears as attached, like a red crystal, when that (mind), outward-turned by nature, is attached to external body and the rest — is inward-turned and abides in the Self alone, the Self becomes as if lifted up: this is the sense. The construction is: “having attained the state of being established in yoga, by steadfastness in right vision one should lift by oneself the Self sunk in the ocean of saṃsāra.” Making clear the state of being established in yoga, he states first, by “having renounced” and the rest, hearing, reflection and meditation after saṃnyāsa as means to attaining steadfastness in right vision.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>संक्षेपाने सांगितलेला अर्थ सात श्लोकांनी विवृत करतो. तेथे मुक्तीसाठी केला जाणारा प्रयत्न सम्यग्दर्शननिष्ठेत संपत असल्यामुळे, मोक्षाचे साक्षात् साधन असलेली सम्यग्दर्शननिष्ठा व तिचा मुख्य हेतू, परवैराग्याचा अपरपर्याय असलेले योगारूढत्व, या श्लोकाने सांगतो. “यदा हि नेन्द्रियार्थेषु न कर्मस्वनुषज्जते । सर्वसङ्कल्पसंन्यासी योगारूढस्तदोच्यते” या भगवद्वचनानुसार परवैराग्यपूर्वक सम्यग्दर्शननिष्ठाच संसारसागरात पडलेल्या आत्म्याच्या उद्धरणाला हेतू आहे असा भाव आहे. “क्लेशादिपञ्चकतरङ्गयुतं भ्रमाढ्यं दारात्मजाप्तधनबन्धुझषाभियुक्तम् । यौवनलाभनिजरोषमनङ्गजालं संसारसागरमतीत्य हरिं व्रजामि”, “संसारसागरविदालकरालकाल नक्रग्रहग्रसननिग्रहविग्रहस्य । व्यग्रस्य रागनिचयोर्मिनिपीडितस्य लक्ष्मीनृसिंह मम देहि करावलम्बम्” इत्यादी रीतीने अविद्या व तिचा विलासरूप संसार सम्यग्ज्ञानाशिवाय दुस्तर असल्यामुळे त्याचे वारिधी म्हणून रूपण केले आहे.</p><p>अनात्मा असलेल्या देहाला आत्मा मानणाऱ्याला, तो जन्मताना किंवा मरताना, प्राण क्षुत्पिपासायुक्त असताना, किंवा अन्तःकरण सुखी वा दुःखी असताना, त्याचे धर्म स्वतःत नाहीत हे जाणणे शक्य नाही. याप्रमाणे अविद्या, अस्मिता, राग, द्वेष व अभिनिवेश सतत असल्यामुळे क्लेशादिपञ्चकाचे तरंग म्हणून रूपण, भ्रमच आवर्त, अतस्मिन् तद्बुद्धीच भोवरा इत्यादी स्पष्ट आहे. अनादि अविद्यावशात् “अज्ञः कर्ता मनुष्योऽहम्” इत्यादी रीतीने स्थूल, सूक्ष्म व कारण शरीरांत, जे अनात्मा आहेत, “अहम्” म्हणून स्वरूपप्राप्तीशिवाय स्थिती हीच असङ्गसच्चिदानन्दरूप आत्म्याचे संसारवारिधीत मग्नत्व आहे. तेथेही सुषुप्तीत संसाराचा अनुभव नसल्यामुळे संसार अविवेकी मनोरूप उपाधिमूलकच म्हणावा लागतो. श्रुती आहे: “मन एव मनुष्याणां कारणं बन्धमोक्षयोः । बन्धाय विषयासक्तं मुक्त्यै निर्विषयं स्मृतम्”. म्हणून विवेचनशून्य मनाचे शरीरादींत संसक्तत्व हेच आत्म्याचे संसारवारिधिमग्नत्व आहे. म्हणून श्रवणमननादी शास्त्रीय संस्कारांनी संस्कृत मन जेव्हा होते तेव्हा आत्मयाथात्म्यज्ञानप्राप्तीने ते भ्रमशून्य होते; म्हणून अविवेकी मनाला शास्त्रजन्य विवेक असलेल्या मनाने उद्धरावे, अनात्म्यांपासून दूर करावे. आणि पराङ्मुखत्वस्वभावामुळे ते बाह्य शरीरादींत सक्त असताना वस्तुतः असङ्ग असूनही लोहितस्फटिकाप्रमाणे संसक्त असल्यासारखा भासणारा आत्मा, उपाधीचा अनात्मसंबंध नसताना प्रत्यङ्मुख होऊन आत्ममात्रसंस्थ झाला की आत्मा उद्धृत झाल्यासारखा होतो असा भाव आहे. अन्वय असा: “संसारवारिधौ मग्नमात्मानं योगारूढत्वमासाद्य सम्यग्दर्शननिष्ठया आत्मना उद्धरेत्”. योगारूढत्व विशद करतच संन्यासोत्तरकालिक श्रवण, मनन, निदिध्यासन ही सम्यग्दर्शननिष्ठाप्राप्तीची साधने प्रथम “संन्यस्य” इत्यादीने सांगतो.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda&#x27;s note: &#x27;yogārūḍha state&#x27; — described in Gītā VI.4: when one is attached neither to sense-objects nor to actions, and has given up all desires, then he is said to be yogārūḍha or to have ascended the yoga-path. Vyākhyā recovery: Intro/gloss division as printed after the verse; closing sentence is transition to v.10, kept here.; Quoted stanzas: OCR विदारकराककार read विदालकरालकाल (w2); यौवनलाभनिजरोषमनङ्गजालं uncertain in both witnesses, kept as read.</div>
+
+<div class="pagenav"><a href="verse-8.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 8</div></a><a class="next" href="verse-10.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 10</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 309 — Ādi Śaṅkarācārya: “समूलकृत्तोऽपि महानहं पुनर्व्युल्लेखितः स्याद्यदि चेतसा क्षणम् ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 309 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 309</span>
+</div>
+<h1>Verse 309</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Upajāti (mixed Vaṃśastha/Indravajrā; 12, 12, 11, 12)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">समूलकृत्तोऽपि महानहं पुनर्व्युल्लेखितः स्याद्यदि चेतसा क्षणम् ।<br>संजीव्य विक्षेपशतं करोति नभस्वता प्रावृषि वारिदो यथा ॥</div>
+  <div class="verse-iast">samūlakṛtto&#x27;pi mahānahaṃ punarvyullekhitaḥ syādyadi cetasā kṣaṇam /<br>saṃjīvya vikṣepaśataṃ karoti nabhasvatā prāvṛṣi vārido yathā //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">समूलकृत्तः अपि महान् अहम् पुनः व्युल्लेखितः स्यात् यदि चेतसा क्षणम् ।<br>संजीव्य विक्षेपशतम् करोति नभस्वता प्रावृषि वारिदः यथा ॥</div><div class="vig-iast">samūlakṛttaḥ api mahān aham punaḥ vyullekhitaḥ syāt yadi cetasā kṣaṇam /<br>saṃjīvya vikṣepaśatam karoti nabhasvatā prāvṛṣi vāridaḥ yathā //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">महान् अहम् समूलकृत्तः अपि यदि चेतसा क्षणं पुनः व्युल्लेखितः स्यात्, संजीव्य विक्षेपशतं करोति, यथा प्रावृषि नभस्वता वारिदः ॥</div><div class="vig-iast">mahān aham samūlakṛttaḥ api yadi cetasā kṣaṇaṃ punaḥ vyullekhitaḥ syāt, saṃjīvya vikṣepaśataṃ karoti, yathā prāvṛṣi nabhasvatā vāridaḥ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Even though completely rooted out, this terrible egoism, if revolved in the mind even for a moment, returns to life and creates hundreds of troubles, like a cloud ushered in by the wind during the rainy season.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>समूळ छेदलेला असूनही हा महान अहंकार मनात क्षणभरही पुन्हा घोळवला गेला तर संजीव होऊन शेकडो विक्षेप निर्माण करतो, जसा वर्षाऋतूत वाऱ्याने आणलेला मेघ.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समूलकृत्त</span>
+    <span class="word-iast">samūlakṛtta</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: समूलकृत्तः</div>
+  <p class="word-meaning lang-en">cut/rooted out with its root, completely rooted out</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समूळ छेदलेला</p>
+  <div class="word-usage">
+    <div class="deva">समूलकृत्तोऽप्यहं पुनरुत्थिष्ठति ।</div>
+    <div class="usage-iast">samūlakṛtto&#x27;py ahaṃ punar uttiṣṭhati.</div>
+    <div class="usage-meaning lang-en">Even rooted out, egoism rises again.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समूळ छेदलेला अहंकारही पुन्हा उठतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: अपि</div>
+  <p class="word-meaning lang-en">even, though</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही; असूनही</p>
+  <div class="word-usage">
+    <div class="deva">कृत्तोऽपि पुनर्जीवति ।</div>
+    <div class="usage-iast">kṛtto&#x27;pi punar jīvati.</div>
+    <div class="usage-meaning lang-en">Though cut, it lives again.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>छेदलेला असूनही पुन्हा जगतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महत्त्</span>
+    <span class="word-iast">mahat</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: महान्</div>
+  <p class="word-meaning lang-en">great, terrible</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महान; भयंकर</p>
+  <div class="word-usage">
+    <div class="deva">महानहं त्याज्यः ।</div>
+    <div class="usage-iast">mahān ahaṃ tyājyaḥ.</div>
+    <div class="usage-meaning lang-en">Terrible egoism is to be given up.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भयंकर अहंकार सोडायचा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun used as noun (ego) · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: अहम्</div>
+  <p class="word-meaning lang-en">egoism, the &#x27;I&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अहंकार</p>
+  <div class="word-usage">
+    <div class="deva">अहं विक्षेपं करोति ।</div>
+    <div class="usage-iast">ahaṃ vikṣepaṃ karoti.</div>
+    <div class="usage-meaning lang-en">Egoism creates trouble.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अहंकार विक्षेप निर्माण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुनः</span>
+    <span class="word-iast">punaḥ</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  <div class="word-form">In this verse: पुनः</div>
+  <p class="word-meaning lang-en">again</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुन्हा</p>
+  <div class="word-usage">
+    <div class="deva">पुनर्मनसा मा स्मर ।</div>
+    <div class="usage-iast">punar manasā mā smara.</div>
+    <div class="usage-meaning lang-en">Do not recall it in mind again.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनात पुन्हा आठवू नको.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्युल्लेखित</span>
+    <span class="word-iast">vyullekhita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of vi-ud-√likh · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: व्युल्लेखितः</div>
+  <p class="word-meaning lang-en">revolved/dwelt upon (in the mind)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घोळवलेला; मनात आणलेला</p>
+  <div class="word-usage">
+    <div class="deva">चेतसा व्युल्लेखितोऽहं जीवति ।</div>
+    <div class="usage-iast">cetasā vyullekhito&#x27;haṃ jīvati.</div>
+    <div class="usage-meaning lang-en">Dwelt upon by the mind, egoism revives.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनात घोळवलेला अहंकार संजीव होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्</span>
+    <span class="word-iast">as</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular optative</span></div>
+  <div class="word-form">In this verse: स्यात्</div>
+  <p class="word-meaning lang-en">should be, if it were</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असेल तर; झाला तर</p>
+  <div class="word-usage">
+    <div class="deva">व्युल्लेखितः स्याद्यदि दुःखम् ।</div>
+    <div class="usage-iast">vyullekhitaḥ syād yadi duḥkham.</div>
+    <div class="usage-meaning lang-en">If it is dwelt upon, suffering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घोळवला गेला तर दुःख.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यदि</span>
+    <span class="word-iast">yadi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable conditional particle</span></div>
+  <div class="word-form">In this verse: यदि</div>
+  <p class="word-meaning lang-en">if</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जर</p>
+  <div class="word-usage">
+    <div class="deva">यदि क्षणं स्मरेद्दुःखम् ।</div>
+    <div class="usage-iast">yadi kṣaṇaṃ smared duḥkham.</div>
+    <div class="usage-meaning lang-en">If remembered a moment, suffering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्षणभर आठवले तर दुःख.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चेतस्</span>
+    <span class="word-iast">cetas</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · instrumental singular</span></div>
+  <div class="word-form">In this verse: चेतसा</div>
+  <p class="word-meaning lang-en">by/in the mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनात; मनाने</p>
+  <div class="word-usage">
+    <div class="deva">चेतसा मा व्युल्लिख ।</div>
+    <div class="usage-iast">cetasā mā vyullikha.</div>
+    <div class="usage-meaning lang-en">Do not dwell on it in the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनात घोळवू नको.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्षणम्</span>
+    <span class="word-iast">kṣaṇam</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine/neuter · accusative singular (adverbial)</span></div>
+  <div class="word-form">In this verse: क्षणम्</div>
+  <p class="word-meaning lang-en">for a moment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्षणभर</p>
+  <div class="word-usage">
+    <div class="deva">क्षणमपि मा स्मर ।</div>
+    <div class="usage-iast">kṣaṇam api mā smara.</div>
+    <div class="usage-meaning lang-en">Do not recall even for a moment.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्षणभरही आठवू नको.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संजीव्य</span>
+    <span class="word-iast">saṃjīvya</span>
+  </div>
+  <div><span class="word-grammar">absolutive of sam-√jīv</span></div>
+  <div class="word-form">In this verse: संजीव्य</div>
+  <p class="word-meaning lang-en">having returned to life, reviving</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संजीव होऊन</p>
+  <div class="word-usage">
+    <div class="deva">संजीव्याहं विक्षिपति ।</div>
+    <div class="usage-iast">saṃjīvya ahaṃ vikṣipati.</div>
+    <div class="usage-meaning lang-en">Reviving, egoism throws into turmoil.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संजीव होऊन अहंकार विक्षेप करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विक्षेपशत</span>
+    <span class="word-iast">vikṣepaśata</span>
+  </div>
+  <div><span class="word-grammar">compound noun · neuter · accusative singular</span></div>
+  <div class="word-form">In this verse: विक्षेपशतम्</div>
+  <p class="word-meaning lang-en">hundreds of troubles/distractions</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शेकडो विक्षेप</p>
+  <div class="word-usage">
+    <div class="deva">विक्षेपशतं करोत्यहम् ।</div>
+    <div class="usage-iast">vikṣepaśataṃ karoty aham.</div>
+    <div class="usage-meaning lang-en">Egoism creates hundreds of troubles.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अहंकार शेकडो विक्षेप करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृ</span>
+    <span class="word-iast">kṛ</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present</span></div>
+  <div class="word-form">In this verse: करोति</div>
+  <p class="word-meaning lang-en">does, creates</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करतो; निर्माण करतो</p>
+  <div class="word-usage">
+    <div class="deva">अहं विक्षेपं करोति ।</div>
+    <div class="usage-iast">ahaṃ vikṣepaṃ karoti.</div>
+    <div class="usage-meaning lang-en">Egoism creates distraction.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अहंकार विक्षेप करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नभस्वत्</span>
+    <span class="word-iast">nabhasvat</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · instrumental singular</span></div>
+  <div class="word-form">In this verse: नभस्वता</div>
+  <p class="word-meaning lang-en">by the wind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाऱ्याने</p>
+  <div class="word-usage">
+    <div class="deva">नभस्वता वारिद आगच्छति ।</div>
+    <div class="usage-iast">nabhasvatā vārida āgacchati.</div>
+    <div class="usage-meaning lang-en">The cloud comes by the wind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाऱ्याने मेघ येतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रावृष्</span>
+    <span class="word-iast">prāvṛṣ</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · locative singular</span></div>
+  <div class="word-form">In this verse: प्रावृषि</div>
+  <p class="word-meaning lang-en">in the rainy season</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर्षाऋतूत</p>
+  <div class="word-usage">
+    <div class="deva">प्रावृषि मेघा वर्धन्ते ।</div>
+    <div class="usage-iast">prāvṛṣi meghā vardhante.</div>
+    <div class="usage-meaning lang-en">In the rains clouds grow.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर्षाऋतूत मेघ वाढतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वारिद</span>
+    <span class="word-iast">vārida</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: वारिदः</div>
+  <p class="word-meaning lang-en">cloud (water-giver)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मेघ</p>
+  <div class="word-usage">
+    <div class="deva">वारिदो विक्षेपं करोति ।</div>
+    <div class="usage-iast">vārido vikṣepaṃ karoti.</div>
+    <div class="usage-meaning lang-en">The cloud creates turmoil.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मेघ विक्षेप करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यथा</span>
+    <span class="word-iast">yathā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable relative adverb</span></div>
+  <div class="word-form">In this verse: यथा</div>
+  <p class="word-meaning lang-en">as, like</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा</p>
+  <div class="word-usage">
+    <div class="deva">यथा वारिदस्तथाहम् ।</div>
+    <div class="usage-iast">yathā vāridas tathāham.</div>
+    <div class="usage-meaning lang-en">As the cloud, so egoism.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा मेघ तसा अहंकार.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Vigilance after victory: egoism needs only a moment&#x27;s mental rehearsal (vyullekhita, dwelt upon) to revive. The cloud simile is exact — in the rains a single gust rebuilds the whole sky of trouble from almost nothing.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विजयानंतरची सावधानता: अहंकाराला संजीव होण्यास मनात क्षणभर घोळवणे (व्युल्लेखित) पुरेसे आहे. मेघाची उपमा अचूक आहे — वर्षाऋतूत एक झुळूक जवळजवळ शून्यातून संपूर्ण आकाशभर त्रास पुन्हा उभा करते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>पुनःपुनरुपदिष्टस्योपदेशे कारणमाह । समूलकृत्तोऽपीति ।</p><p>महान् अनादिकालात् शाखोपशाखतया वृद्धः अहं अहंकारः, समूलकृत्तोऽपि विवेकविज्ञानेन स्वमूलभूतेन अज्ञानेन सह छिन्नोऽपि पुनश्चेतसा यदि क्षणं व्युल्लेखितः प्रबुद्धेन पुरुषेण भीकरस्वप्न इव स्मृतः स्यात्, संजीव्य पुनरुत्पद्य विक्षेपशतं करोति । तत्र दृष्टान्तः शरदादौ नष्टोऽपि नामावशेषतां नीतोऽपि वारिदो मेघः, प्रावृषि वर्षर्तौ नभस्वता वायुना नीतः संभृतसलिलो यथा वर्षति तथा ॥३१०॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>He states the reason for teaching again and again what has been taught, beginning &#x27;though cut off with its root&#x27;.</p><p>The great &#x27;aham&#x27;, ahaṃkāra, grown from beginningless time in branches and sub-branches, though cut off with its root, though severed by discriminative vijñāna together with ignorance, which is its root, if again by the mind for a moment it is revived, remembered by the awakened man like a fearsome dream, coming back to life, arising again, it makes a hundred distractions. There the example: a cloud, though perished in autumn and the like, though reduced to a mere name, in the rainy season, in the season of rains, brought by the wind, its water gathered, rains as it does: so too here.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पुनःपुनः उपदिष्ट केलेल्याच्या उपदेशाचे कारण सांगतात. &#x27;समूलकृत्तोऽपि&#x27; इति —</p><p>महान्, अनादिकालापासून शाखोपशाखांनी वृद्ध, &#x27;अहम्&#x27;, अहंकार, समूलकृत्त असला तरी, विवेकविज्ञानाने स्वमूलभूत अज्ञानासह छिन्न असला तरी, पुन्हा चेतसाने क्षणभर व्युल्लेखित झाला, प्रबुद्ध पुरुषाकडून भीकर स्वप्नाप्रमाणे स्मृत झाला तर, संजीवून, पुन्हा उत्पन्न होऊन, विक्षेपशत करतो. तेथे दृष्टान्त: शरदादींत नष्ट असला तरी, नामावशेषतेला नेला असला तरी, वारिद, मेघ, प्रावृषीत, वर्षर्तूत, नभस्वताकडून, वायूकडून नेला, संभृतसलिल, जसा वर्षतो तसा.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Devanagari/IAST relineated to two lines; pāda counts 12, 12, 11, 12. Vyākhyā recovery: OCR bhikarasvapna read for bhayankara-like form; sense secure.</div>
+
+<div class="pagenav"><a href="verse-308.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 308</div></a><a class="next" href="verse-310.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 310</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

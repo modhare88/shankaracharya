@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 170 — Ādi Śaṅkarācārya: “स्वप्नेऽर्थशून्ये सृजति स्वशक्त्या” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 170 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 170</span>
+</div>
+<h1>Verse 170</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">श्रीगुरुः</span> &middot; the Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; the disciple</div><div class="metre">Chandas &middot; <span class="deva">Mixed Upajāti/Indravaṃśā (pāda counts 11, 11, 11, 12)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">स्वप्नेऽर्थशून्ये सृजति स्वशक्त्या<br>भोक्त्रादिविश्वं मन एव सर्वम् ।<br>तथैव जाग्रत्यपि नो विशेष-<br>स्तत्सर्वमेतन्मनसो विजृम्भणम् ॥</div>
+  <div class="verse-iast">svapne&#x27;rthaśūnye sṛjati svaśaktyā<br>bhoktrādiviśvaṃ mana eva sarvam |<br>tathaiva jāgraty api no viśeṣas<br>tat sarvam etan manaso vijṛmbhaṇam ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">स्वप्ने अर्थशून्ये सृजति स्वशक्त्या ।<br>भोक्त्रादिविश्वम् मनः एव सर्वम् ।<br>तथा एव जाग्रति अपि नो विशेषः ।<br>तत् सर्वम् एतत् मनसः विजृम्भणम् ॥</div><div class="vig-iast">svapne arthaśūnye sṛjati svaśaktyā |<br>bhoktrādiviśvam manaḥ eva sarvam |<br>tathā eva jāgrati api no viśeṣaḥ |<br>tat sarvam etat manasaḥ vijṛmbhaṇam ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">अर्थशून्ये स्वप्ने मनः एव स्वशक्त्या सर्वम् भोक्त्रादिविश्वम् सृजति । तथा एव जाग्रति अपि विशेषः नो (अस्ति) । तत् एतत् सर्वम् मनसः विजृम्भणम् (अस्ति) ॥</div><div class="vig-iast">arthaśūnye svapne manaḥ eva svaśaktyā sarvam bhoktrādiviśvam sṛjati | tathā eva jāgrati api viśeṣaḥ no (asti) | tat etat sarvam manasaḥ vijṛmbhaṇam (asti) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>In dreams, when there is no actual contact with the external world, the mind alone creates the whole universe consisting of the experiencer etc. Similarly, in the waking state also, there is no difference. Therefore all this (phenomenal universe) is the projection of the mind.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विषयशून्य स्वप्नात मनच स्वतःच्या शक्तीने भोक्ता इत्यादींसह संपूर्ण विश्व निर्माण करते; तसेच जागृतीतही फरक नाही. म्हणून हे सर्व मनाचे विजृंभण (प्रक्षेपण) आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वप्न</span>
+    <span class="word-iast">svapna</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · locative singular</span></div>
+  <div class="word-form">In this verse: स्वप्ने</div>
+  <p class="word-meaning lang-en">in dream</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्नात</p>
+  <div class="word-usage">
+    <div class="deva">स्वप्ने मनः विश्वं सृजति ।</div>
+    <div class="usage-iast">svapne manaḥ viśvaṃ sṛjati.</div>
+    <div class="usage-meaning lang-en">In dream the mind creates a world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्नात मन विश्व निर्माण करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्थशून्य</span>
+    <span class="word-iast">arthaśūnya</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine · locative singular</span></div>
+  <div class="word-form">In this verse: अर्थशून्ये</div>
+  <p class="word-meaning lang-en">void of (external) objects</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषयशून्य</p>
+  <div class="word-usage">
+    <div class="deva">अर्थशून्ये स्वप्ने अपि जगत् भाति ।</div>
+    <div class="usage-iast">arthaśūnye svapne api jagat bhāti.</div>
+    <div class="usage-meaning lang-en">Even in objectless dream a world appears.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषयशून्य स्वप्नातही जग भासते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सृज्</span>
+    <span class="word-iast">sṛj</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present</span></div>
+  <div class="word-form">In this verse: सृजति</div>
+  <p class="word-meaning lang-en">creates, projects</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्माण करते</p>
+  <div class="word-usage">
+    <div class="deva">मनः विश्वं सृजति ।</div>
+    <div class="usage-iast">manaḥ viśvaṃ sṛjati.</div>
+    <div class="usage-meaning lang-en">The mind creates the universe.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन विश्व निर्माण करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वशक्ति</span>
+    <span class="word-iast">svaśakti</span>
+  </div>
+  <div><span class="word-grammar">compound noun · feminine · instrumental singular</span></div>
+  <div class="word-form">In this verse: स्वशक्त्या</div>
+  <p class="word-meaning lang-en">by its own power</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःच्या शक्तीने</p>
+  <div class="word-usage">
+    <div class="deva">स्वशक्त्या मनः सृजति ।</div>
+    <div class="usage-iast">svaśaktyā manaḥ sṛjati.</div>
+    <div class="usage-meaning lang-en">The mind creates by its own power.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन स्वतःच्या शक्तीने निर्माण करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भोक्त्रादिविश्व</span>
+    <span class="word-iast">bhoktrādiviśva</span>
+  </div>
+  <div><span class="word-grammar">compound noun · neuter · accusative singular</span></div>
+  <div class="word-form">In this verse: भोक्त्रादिविश्वम्</div>
+  <p class="word-meaning lang-en">the universe of experiencer etc.</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोक्ता इत्यादींचे विश्व</p>
+  <div class="word-usage">
+    <div class="deva">भोक्त्रादिविश्वं मनः सृजति ।</div>
+    <div class="usage-iast">bhoktrādiviśvaṃ manaḥ sṛjati.</div>
+    <div class="usage-meaning lang-en">The mind creates the experiencer-etc. universe.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन भोक्तादी विश्व निर्माण करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनस्</span>
+    <span class="word-iast">manas</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: मनः</div>
+  <p class="word-meaning lang-en">the mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+  <div class="word-usage">
+    <div class="deva">मनः एव स्रष्टा ।</div>
+    <div class="usage-iast">manaḥ eva sraṣṭā.</div>
+    <div class="usage-meaning lang-en">The mind alone is the creator.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनच स्रष्टा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable emphatic particle</span></div>
+  <div class="word-form">In this verse: एव</div>
+  <p class="word-meaning lang-en">alone, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च; केवळ</p>
+  <div class="word-usage">
+    <div class="deva">मनः एव सर्वं सृजति ।</div>
+    <div class="usage-iast">manaḥ eva sarvaṃ sṛjati.</div>
+    <div class="usage-meaning lang-en">The mind alone creates all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनच सर्व निर्माण करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · accusative singular</span></div>
+  <div class="word-form">In this verse: सर्वम्</div>
+  <p class="word-meaning lang-en">the whole, all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण; सर्व</p>
+  <div class="word-usage">
+    <div class="deva">सर्वं विश्वं मनःकल्पितम् ।</div>
+    <div class="usage-iast">sarvaṃ viśvaṃ manaḥkalpitam.</div>
+    <div class="usage-meaning lang-en">The whole universe is mind-imagined.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण विश्व मनःकल्पित आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तथा</span>
+    <span class="word-iast">tathā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this verse: तथा</div>
+  <p class="word-meaning lang-en">similarly, so</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तसेच</p>
+  <div class="word-usage">
+    <div class="deva">तथा जाग्रति अपि ।</div>
+    <div class="usage-iast">tathā jāgrati api.</div>
+    <div class="usage-meaning lang-en">Similarly in waking too.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तसेच जागृतीतही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जाग्रत्</span>
+    <span class="word-iast">jāgrat</span>
+  </div>
+  <div><span class="word-grammar">present participle · locative singular (jāgrati, in the waking state)</span></div>
+  <div class="word-form">In this verse: जाग्रति</div>
+  <p class="word-meaning lang-en">in the waking state</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जागृतीत</p>
+  <div class="word-usage">
+    <div class="deva">जाग्रति अपि मनः सृजति ।</div>
+    <div class="usage-iast">jāgrati api manaḥ sṛjati.</div>
+    <div class="usage-meaning lang-en">In waking too the mind creates.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जागृतीतही मन निर्माण करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: अपि</div>
+  <p class="word-meaning lang-en">also, even</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही; सुद्धा</p>
+  <div class="word-usage">
+    <div class="deva">जाग्रति अपि न विशेषः ।</div>
+    <div class="usage-iast">jāgrati api na viśeṣaḥ.</div>
+    <div class="usage-meaning lang-en">In waking also there is no difference.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जागृतीतही फरक नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नो</span>
+    <span class="word-iast">no</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (na + u)</span></div>
+  <div class="word-form">In this verse: नो</div>
+  <p class="word-meaning lang-en">not at all, no</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाहीच; मुळीच नाही</p>
+  <div class="word-usage">
+    <div class="deva">विशेषः नो अस्ति ।</div>
+    <div class="usage-iast">viśeṣaḥ no asti.</div>
+    <div class="usage-meaning lang-en">There is no difference at all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फरक नाहीच.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विशेष</span>
+    <span class="word-iast">viśeṣa</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: विशेषः</div>
+  <p class="word-meaning lang-en">difference, distinction</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फरक; विशेष</p>
+  <div class="word-usage">
+    <div class="deva">स्वप्नजाग्रतोः न विशेषः ।</div>
+    <div class="usage-iast">svapnajāgratoḥ na viśeṣaḥ.</div>
+    <div class="usage-meaning lang-en">There is no difference between dream and waking.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्न-जागृतीत फरक नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्</span>
+    <span class="word-iast">tad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: तत्</div>
+  <p class="word-meaning lang-en">that, therefore that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते; म्हणून ते</p>
+  <div class="word-usage">
+    <div class="deva">तत् सर्वं मनसः विजृम्भणम् ।</div>
+    <div class="usage-iast">tat sarvaṃ manasaḥ vijṛmbhaṇam.</div>
+    <div class="usage-meaning lang-en">That all is the mind&#x27;s projection.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते सर्व मनाचे प्रक्षेपण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतद्</span>
+    <span class="word-iast">etad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: एतत्</div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">एतत् जगत् मनःकल्पितम् ।</div>
+    <div class="usage-iast">etat jagat manaḥkalpitam.</div>
+    <div class="usage-meaning lang-en">This world is mind-imagined.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे जग मनःकल्पित आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनस्</span>
+    <span class="word-iast">manas</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · genitive singular</span></div>
+  <div class="word-form">In this verse: मनसः</div>
+  <p class="word-meaning lang-en">of the mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनाचे</p>
+  <div class="word-usage">
+    <div class="deva">मनसः विजृम्भणं जगत् ।</div>
+    <div class="usage-iast">manasaḥ vijṛmbhaṇaṃ jagat.</div>
+    <div class="usage-meaning lang-en">The world is the mind&#x27;s projection.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग मनाचे विजृंभण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विजृम्भण</span>
+    <span class="word-iast">vijṛmbhaṇa</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: विजृम्भणम्</div>
+  <p class="word-meaning lang-en">projection, manifestation, expansion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विजृंभण; प्रक्षेपण</p>
+  <div class="word-usage">
+    <div class="deva">जगत् मनसो विजृम्भणम् ।</div>
+    <div class="usage-iast">jagat manaso vijṛmbhaṇam.</div>
+    <div class="usage-meaning lang-en">The world is the mind&#x27;s projection.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग मनाचे विजृंभण आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Dream is the controlled experiment: with no external objects at all, the mind still produces experiencer, experienced and experience entire. Waking differs in stability, not in kind — all this is the mind&#x27;s vijṛmbhaṇa, its self-expansion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्वप्न हा नियंत्रित प्रयोग आहे: बाह्य विषय मुळीच नसतानाही मन भोक्ता, भोग्य व भोग संपूर्ण निर्माण करते. जागृती स्थिरतेत वेगळी आहे, प्रकारात नाही — हे सर्व मनाचे विजृंभण, त्याचा आत्मविस्तार आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>तदेव विस्तरेणोपपादयति । स्वप्न इत्यादिना ।</p><p>प्रथमेनान्वयमाह, अर्थशून्ये शरीरान्तर्वर्तिनाडीषु मनःसञ्चारदशायां स्वप्नावस्थेति श्रुत्या बोधितत्वात् केशतोऽपि सूक्ष्मासु तासु नाडीषु गिरिनदीसमुद्रादीनां तदा प्रतीयमानानां असम्भाविततया चक्षुरादीनां तदा उपरतव्यापारत्वात् तद्वारा मनसः बहिर्निर्गमनाभावात् शरीराद्बहिर्वर्तमानानां प्रतीत्यभावाच्च केवलं मनोवासनावशात् तदा अर्था बाह्या इव प्रतीयन्ते न तु वस्तुसन्तः इति अर्थशून्ये इत्युक्तम् । तथाविधे स्वप्ने स्वशक्त्या वासनाभिः केवलं स्वस्मिन् आत्मप्रतिफलनसामर्थ्येन च सर्वं भोक्त्रादि विश्वं जगत् मन एव सृजति निर्मिमीते, यद्यपि जीवः भोक्ता वर्तत इति भोक्त्रादीति कथमिति शङ्का भवितुमर्हति । तथापि भोग्याभावे भोक्तृत्वाभावात् भोग्यसृष्टिहेतोः मनस एव निरूपकदानेन भोक्तृसृष्टृत्वं मन्तव्यम् । तथैव स्वप्नवदेव जाग्रत्यपि जाग्रदवस्थायामपि मन एव सर्वं सृजति नो विशेषः । तत् तस्मात् सर्वमेतत् जगत् मनसो विजृम्भणं विलासः ।</p></div><div class="lang-en"><div class="trans-label">English</div><p>He establishes that very point in detail, beginning &#x27;in dream&#x27;.</p><p>By the first he states positive concomitance. &#x27;In the absence of objects&#x27;: since the śruti teaches that the dream state is the condition of the mind&#x27;s movement in the channels within the body, and since mountains, rivers, oceans and the like then perceived are impossible in those channels subtler even than a hair, and since the eye and the rest then have ceased activity, so that through them the mind does not go out, and there is no perception of things existing outside the body, at that time objects appear as if external solely through the force of mental impressions, but are not really existent; hence &#x27;in the absence of objects&#x27; is said. In such a dream, &#x27;by its own power&#x27;, by impressions and solely by the capacity of reflection of the Self in itself, the mind alone &#x27;creates&#x27;, fashions, &#x27;all the world beginning with the enjoyer&#x27;, the universe. Though a doubt may arise: since the jīva exists as enjoyer, how &#x27;beginning with the enjoyer&#x27;? Still, since in absence of the enjoyed there is no enjoyership, creation of the enjoyer too is to be understood of the mind alone, the cause of creation of the enjoyed, by giving the determinant. &#x27;Likewise&#x27;, as in dream alone, &#x27;in waking too&#x27;, in the waking state too, the mind alone creates all; &#x27;no difference&#x27;. &#x27;That&#x27;, therefore, &#x27;all this&#x27; world is &#x27;the expansion of the mind&#x27;, its play.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तेच विस्ताराने उपपादन करतात, &#x27;स्वप्ने&#x27; इत्यादीने.</p><p>पहिल्याने अन्वय सांगतात. &#x27;अर्थशून्ये&#x27;: शरीरांतर्गत नाड्यांमध्ये मनःसंचाराची दशा म्हणजे स्वप्नावस्था असे श्रुतीने बोधित असल्यामुळे, आणि केशापेक्षाही सूक्ष्म त्या नाड्यांमध्ये तेव्हा प्रतीत होणारे गिरि, नदी, समुद्र इत्यादी असंभावित असल्यामुळे, चक्षुरादींचा व्यापार तेव्हा उपरत असल्यामुळे त्यांद्वारा मनाचे बहिर्निर्गमन नसल्यामुळे व शरीराबाहेर असलेल्यांची प्रतीती नसल्यामुळे, तेव्हा अर्थ केवळ मनोवासनावशाने बाह्यांसारखे प्रतीत होतात, वस्तुसत् नाहीत; म्हणून &#x27;अर्थशून्ये&#x27; म्हटले आहे. अशा स्वप्नात &#x27;स्वशक्त्या&#x27;, वासनांनी व केवळ स्वतःत आत्मप्रतिफलनसामर्थ्याने, मनच &#x27;सर्वं भोक्त्रादि विश्वम्&#x27;, जगत्, &#x27;सृजति&#x27;, निर्माण करते. जीव भोक्ता म्हणून असताना &#x27;भोक्त्रादि&#x27; कसे, अशी शंका होऊ शकते. तरी भोग्याभावात भोक्तृत्वाचा अभाव असल्यामुळे, भोग्यसृष्टीचा हेतू मनच असल्याने निरूपकदानाने भोक्तृसृष्टृत्वही मानावे. &#x27;तथैव&#x27;, स्वप्नाप्रमाणेच, &#x27;जाग्रत्यपि&#x27;, जाग्रदवस्थेतही, मनच सर्व सृजते; &#x27;नो विशेषः&#x27;. &#x27;तत्&#x27;, म्हणून, &#x27;सर्वमेतत्&#x27; जगत् &#x27;मनसो विजृम्भणम्&#x27;, विलास आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">svapne&#x27;rthaśūnye = svapne arthaśūnye (mūla-base reading); the ambuda OCR स्वप्नेऽयं शून्ये is corrupt. no = na + u, &#x27;no difference at all&#x27;. Vyākhyā recovery: OCR अथदून्ये read अर्थशून्ये; अतत्मप्रतिफलन read आत्मप्रतिफलन; निरूपकदानेन kept as read (flagged).</div>
+
+<div class="pagenav"><a href="verse-169.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 169</div></a><a class="next" href="verse-171.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 171</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

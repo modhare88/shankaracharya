@@ -1,0 +1,2491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vivekacūḍāmaṇi — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="../../index.html#prakarana">Prakaraṇa Granthas — Introductory Treatises</a><span>&rsaquo;</span>
+  <span class="here">Vivekacūḍāmaṇi</span>
+</div>
+<h1>Vivekacūḍāmaṇi</h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">विवेकचूडामणिः</div>
+<p class="meta">Crest-Jewel of Discrimination — attributed to Śaṅkara &middot; 580 verses</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Vivekacūḍāmaṇi — &#x27;crest-jewel of discrimination&#x27; — is the most beloved prakaraṇa of Advaita Vedānta: a dialogue in which a disciple&#x27;s anguished questions (verses 48–49) draw from the guru the entire path, from the rarity of human birth and the fourfold qualifications (sādhana-catuṣṭaya), through the analysis of the not-Self — body, senses, mind, the five sheaths — to the great saying tat tvam asi, samādhi, and the disciple&#x27;s own realisation and the marks of the jīvanmukta.</p><p>Attribution: the work is traditionally ascribed to Ādi Śaṅkara and is placed here among his prakaraṇa-granthas on that traditional ascription; modern scholarship mostly questions or rejects Śaṅkara&#x27;s authorship, and the pages therefore say &#x27;attributed to Śaṅkara&#x27;. No critical edition exists; this library follows the Madhavananda/Advaita Ashrama numbering of 580 verses.</p><p>Commentary: Candrasekhara Bhāratī of Śṛṅgeri wrote a Sanskrit Vyākhyā on the work, printed in the Śṛṅgeri edition (581-verse numbering) and translated into English by P. Sankaranarayanan (Bharatiya Vidya Bhavan, 1973). In Madhavananda numbering the Vyākhyā covers verses 2–514, with a few verses inside that range carrying no printed gloss (declared on their pages; verse 253 is absent from the Śṛṅgeri edition altogether, and the gloss on verses 361–365 could not be recovered because printed pages 198–199 are missing from the available scan); verse 1 is the maṅgala and carries the commentator&#x27;s own maṅgala verses. No traditional commentary exists for verses 515–580 — those pages declare the gap plainly rather than fill it. Sacchidānanda Śivābhinava Nṛsiṃha Bhāratī&#x27;s Vivekodaya on the first seven verses could not be recovered from any digital source and is declared absent. The Sanskrit commentary here was re-transcribed from the Śṛṅgeri edition&#x27;s scans; its English and Marathi are fresh translations.</p><p>Numbering note: the Śṛṅgeri edition counts 581 verses against Madhavananda&#x27;s 580. The difference is not a single extra verse: the Śṛṅgeri text splits some Madhavananda verses in two (e.g. 23, and the 32–33 group), regroups others across verse boundaries, prints a few extra lines (e.g. yataḥ śruterabhiprāyaḥ paramārthikagocaraḥ after Madhavananda 463b), and lacks Madhavananda 253 altogether — so its numbers run one or two ahead of Madhavananda&#x27;s in different stretches, ending one ahead (their 515 = Madhavananda 514, their 581 = 580). Commentary segments are mapped by verse incipit, and each page&#x27;s textual note records variants where they matter.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकचूडामणि — &#x27;विवेकाचा चूडामणि&#x27; — हा अद्वैत वेदान्ताचा सर्वाधिक प्रिय प्रकरणग्रंथ आहे : शिष्याच्या व्याकुळ प्रश्नांतून (श्लोक 48–49) गुरू संपूर्ण मार्ग उलगडतात — नरजन्माची दुर्लभता आणि साधनचतुष्टय, देह-इंद्रिये-मन-पञ्चकोश असा अनात्म्याचा विचार, तत्त्वमसि हे महावाक्य, समाधी, आणि शिष्याची स्वतःची अनुभूती व जीवन्मुक्ताची लक्षणे.</p><p>कर्तृत्व : हा ग्रंथ परंपरेने आदि शङ्कराचार्यांना आरोपित आहे आणि त्याच परंपरागत आरोपणावरून येथे त्यांच्या प्रकरणग्रंथांत ठेवला आहे; आधुनिक विद्वत्ता शङ्कराचार्यांचे कर्तृत्व बहुधा प्रश्नांकित करते किंवा नाकारते, म्हणून पानांवर &#x27;शङ्कराचार्यांना आरोपित&#x27; असे म्हटले आहे. चिकित्सक आवृत्ती उपलब्ध नाही; येथे माधवानंद/अद्वैत आश्रम यांची 580 श्लोकांची क्रमांकन-पद्धती अनुसरली आहे.</p><p>टीका : शृङ्गेरीचे चन्द्रशेखरभारती यांनी या ग्रंथावर संस्कृत व्याख्या लिहिली; ती शृङ्गेरी आवृत्तीत (581 श्लोकांची क्रमांकन-पद्धती) छापली असून पी. शङ्करनारायणन् यांनी तिचा इंग्रजी अनुवाद केला (भारतीय विद्या भवन, 1973). माधवानंद क्रमांकनानुसार व्याख्या श्लोक 2–514 वर आहे; त्या मर्यादेतील काही श्लोकांवर छापील टीका नाही (त्यांच्या पानांवर जाहीर केले आहे; श्लोक 253 शृङ्गेरी आवृत्तीत मुळातच नाही, आणि उपलब्ध स्कॅनमध्ये छापील पाने 198–199 नसल्याने श्लोक 361–365 वरील टीका मिळवता आली नाही); श्लोक 1 हा मङ्गल असून तेथे टीकाकारांचे स्वतःचे मङ्गलश्लोक दिले आहेत. श्लोक 515–580 वर कोणतीही पारंपरिक टीका अस्तित्वात नाही — ती पाने ती उणीव स्पष्टपणे जाहीर करतात, ती भरून काढत नाहीत. पहिल्या सात श्लोकांवरील सच्चिदानन्द शिवाभिनव नृसिंहभारतींचा विवेकोदय कोणत्याही डिजिटल स्रोतातून मिळवता आला नाही आणि तो अनुपलब्ध म्हणून जाहीर केला आहे. येथील संस्कृत टीका शृङ्गेरी आवृत्तीच्या स्कॅनवरून पुनर्लिखित केली असून तिचे इंग्रजी व मराठी अनुवाद नव्याने केले आहेत.</p><p>क्रमांकन-टिपण : शृङ्गेरी आवृत्तीत 581 श्लोक आहेत, माधवानंदांकडे 580. हा फरक एका अतिरिक्त श्लोकाचा नाही : शृङ्गेरी पाठ काही माधवानंद-श्लोकांचे दोन भाग करतो (उदा. 23, आणि 32–33 गट), काही श्लोकसीमांवरून पुन्हा गटबद्ध करतो, काही अतिरिक्त ओळी छापतो (उदा. माधवानंद 463ब नंतर यतः श्रुतेरभिप्रायः पारमार्थिकगोचरः), आणि माधवानंद 253 त्यात मुळातच नाही — त्यामुळे तिचे क्रमांक वेगवेगळ्या भागांत एक किंवा दोन पुढे असून शेवटी एक पुढे आहेत (त्यांचा 515 = माधवानंद 514, त्यांचा 581 = 580). टीकाखंड श्लोकाच्या आरंभशब्दांवरून जोडले असून महत्त्वाच्या पाठभेदांची नोंद प्रत्येक पानावरील पाठटिपणीत आहे.</p></div>
+<div class="recnote"><b>Textual note.</b> 580 verses in Madhavananda/Advaita Ashrama numbering (GRETIL agrees). The Śṛṅgeri edition of Candrasekhara Bhāratī&#x27;s Vyākhyā counts 581, by a series of splits, regroupings and extra lines (and lacking Madhavananda 253), its numbers running one or two ahead in different stretches and one ahead at the end. The Vyākhyā covers Madhavananda verses 2–514 (a few verses inside that range have no printed gloss, declared on their pages); no traditional commentary exists for 515–580. Attribution to Śaṅkara is traditional; modern scholarship mostly rejects it.</div>
+<p class="meta"><span class="bl-en lang-en">Several English verse renderings follow Swami Madhavananda’s translation (Advaita Ashrama).</span><span class="bl-mr lang-mr">अनेक श्लोकांची इंग्रजी भाषांतरे स्वामी माधवानंद (अद्वैत आश्रम) यांच्या भाषांतरावर आधारित आहेत.</span></p>
+<ul class="themes"><li>Rarity of human birth and the fourfold qualifications (verses 1–47)</li><li>The disciple&#x27;s questions and the guru&#x27;s answer: bondage and liberation (48–71)</li><li>Not-Self analysis: gross, subtle and causal bodies (72–148)</li><li>Pañcakośa-viveka — the five sheaths (149–212)</li><li>Tat-padārtha and tvam-padārtha; tat tvam asi (213–280)</li><li>Samādhi, nididhyāsana and the destruction of vāsanās (281–426)</li><li>Jīvanmukti and the disciple&#x27;s realisation (427–580)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-min="1" data-max="580"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="580" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">Verse 1</span>
+  <span><span class="deva verse-first">सर्ववेदान्तसिद्धान्तगोचरं तमगोचरम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">Verse 2</span>
+  <span><span class="deva verse-first">जन्तूनां नरजन्म दुर्लभमतः पुंस्त्वं ततो विप्रता</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">Verse 3</span>
+  <span><span class="deva verse-first">दुर्लभं त्रयमेवैतद्दैवानुग्रहहेतुकम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">Verse 4</span>
+  <span><span class="deva verse-first">लब्ध्वा कथञ्चिन्नरजन्म दुर्लभं</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">Verse 5</span>
+  <span><span class="deva verse-first">इतः को न्वस्ति मूढात्मा यस्तु स्वार्थे प्रमाद्यति ।</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">Verse 6</span>
+  <span><span class="deva verse-first">वदन्तु शास्त्राणि यजन्तु देवान्</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">Verse 7</span>
+  <span><span class="deva verse-first">अमृतत्वस्य नाशास्ति वित्तेनेत्येव हि श्रुतिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">Verse 8</span>
+  <span><span class="deva verse-first">अतो विमुक्त्यै प्रयतेत विद्वान्</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">Verse 9</span>
+  <span><span class="deva verse-first">उद्धरेदात्मनात्मानं मग्नं संसारवारिधौ ।</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">Verse 10</span>
+  <span><span class="deva verse-first">संन्यस्य सर्वकर्माणि भवबन्धविमुक्तये ।</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">Verse 11</span>
+  <span><span class="deva verse-first">चित्तस्य शुद्धये कर्म न तु वस्तूपलब्धये ।</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">Verse 12</span>
+  <span><span class="deva verse-first">सम्यग्विचारतः सिद्धा रज्जुतत्त्वावधारणा ।</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">Verse 13</span>
+  <span><span class="deva verse-first">अर्थस्य निश्चयो दृष्टो विचारेण हितोक्तितः ।</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">Verse 14</span>
+  <span><span class="deva verse-first">अधिकारिणमाशास्ते फलसिद्धिर्विशेषतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">Verse 15</span>
+  <span><span class="deva verse-first">अतो विचारः कर्तव्यो जिज्ञासोरात्मवस्तुनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">Verse 16</span>
+  <span><span class="deva verse-first">मेधावी पुरुषो विद्वानूहापोहविचक्षणः ।</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">Verse 17</span>
+  <span><span class="deva verse-first">विवेकिनो विरक्तस्य शमादिगुणशालिनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">Verse 18</span>
+  <span><span class="deva verse-first">साधनान्यत्र चत्वारि कथितानि मनीषिभिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">Verse 19</span>
+  <span><span class="deva verse-first">आदौ नित्यानित्यवस्तुविवेकः परिगण्यते ।</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">Verse 20</span>
+  <span><span class="deva verse-first">ब्रह्म सत्यं जगन्मिथ्येत्येवंरूपो विनिश्चयः ।</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">Verse 21</span>
+  <span><span class="deva verse-first">तद्वैराग्यं जिहासा या दर्शनश्रवणादिभिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">Verse 22</span>
+  <span><span class="deva verse-first">विरज्य विषयव्राताद्दोषदृष्ट्या मुहुर्मुहुः ।</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">Verse 23</span>
+  <span><span class="deva verse-first">विषयेभ्यः परावर्त्य स्थापनं स्वस्वगोलके ।</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">Verse 24</span>
+  <span><span class="deva verse-first">सहनं सर्वदुःखानामप्रतीकारपूर्वकम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">Verse 25</span>
+  <span><span class="deva verse-first">शास्त्रस्य गुरुवाक्यस्य सत्यबुद्ध्यवधारणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">Verse 26</span>
+  <span><span class="deva verse-first">सर्वदा स्थापनं बुद्धेः शुद्धे ब्रह्मणि सर्वदा ।</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">Verse 27</span>
+  <span><span class="deva verse-first">अहंकारादिदेहान्तान् बन्धानज्ञानकल्पितान् ।</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">Verse 28</span>
+  <span><span class="deva verse-first">मन्दमध्यमरूपापि वैराग्येण शमादिना ।</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">Verse 29</span>
+  <span><span class="deva verse-first">वैराग्यं च मुमुक्षुत्वं तीव्रं यस्य तु विद्यते ।</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">Verse 30</span>
+  <span><span class="deva verse-first">एतयोर्मन्दता यत्र विरक्तत्वमुमुक्षयोः ।</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">Verse 31</span>
+  <span><span class="deva verse-first">मोक्षकारणसामग्र्यां भक्तिरेव गरीयसी ।</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">Verse 32</span>
+  <span><span class="deva verse-first">स्वात्मतत्त्वानुसन्धानं भक्तिरित्यपरे जगुः ।</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">Verse 33</span>
+  <span><span class="deva verse-first">श्रोत्रियोऽवृजिनोऽकामहतो यो ब्रह्मवित्तमः ।</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">Verse 34</span>
+  <span><span class="deva verse-first">तमाराध्य गुरुं भक्त्या प्रह्वप्रश्रयसेवनैः ।</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">Verse 35</span>
+  <span><span class="deva verse-first">स्वामिन् नमस्ते नतलोकबन्धो</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">Verse 36</span>
+  <span><span class="deva verse-first">दुर्वारसंसारदवाग्नितप्तं</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">Verse 37</span>
+  <span><span class="deva verse-first">शान्ता महान्तो निवसन्ति सन्तो</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">Verse 38</span>
+  <span><span class="deva verse-first">अयं स्वभावः स्वत एव यत्पर-</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">Verse 39</span>
+  <span><span class="deva verse-first">ब्रह्मानन्दरसानुभूतिकलितैः पूतैः सुशीतैर्युतैः</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">Verse 40</span>
+  <span><span class="deva verse-first">कथं तरेयं भवसिन्धुमेतं</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">Verse 41</span>
+  <span><span class="deva verse-first">तथा वदन्तं शरणागतं स्वं</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">Verse 42</span>
+  <span><span class="deva verse-first">विद्वान् स तस्मा उपसत्तिमीयुषे</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">Verse 43</span>
+  <span><span class="deva verse-first">मा भैष्ट विद्वंस्तव नास्त्यपायः</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">Verse 44</span>
+  <span><span class="deva verse-first">अस्त्युपायो महान्कश्चित्संसारभयनाशनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">Verse 45</span>
+  <span><span class="deva verse-first">वेदान्तार्थविचारेण जायते ज्ञानमुत्तमम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">Verse 46</span>
+  <span><span class="deva verse-first">श्रद्धाभक्तिध्यानयोगान्मुमुक्षो-</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">Verse 47</span>
+  <span><span class="deva verse-first">अज्ञानयोगात्परमात्मनस्तव</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">Verse 48</span>
+  <span><span class="deva verse-first">कृपया श्रूयतां स्वामिन्प्रश्नोऽयं क्रियते मया ।</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">Verse 49</span>
+  <span><span class="deva verse-first">को नाम बन्धः कथमेष आगतः</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">Verse 50</span>
+  <span><span class="deva verse-first">धन्योऽसि कृतकृत्योऽसि पावितं ते कुलं त्वया ।</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">Verse 51</span>
+  <span><span class="deva verse-first">ऋणमोचनकर्तारः पितुः सन्ति सुतादयः ।</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">Verse 52</span>
+  <span><span class="deva verse-first">मस्तकन्यस्तभारादेर्दुःखमन्यैर्निवार्यते ।</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">Verse 53</span>
+  <span><span class="deva verse-first">पथ्यमौषधसेवा च क्रियते येन रोगिणा ।</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">Verse 54</span>
+  <span><span class="deva verse-first">वस्तुस्वरूपं स्फुटबोधचक्षुषा</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">Verse 55</span>
+  <span><span class="deva verse-first">अविद्याकामकर्मादिपाशबन्धं विमोचितुम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num">Verse 56</span>
+  <span><span class="deva verse-first">न योगेन न सांख्येन कर्मणा नो न विद्यया ।</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num">Verse 57</span>
+  <span><span class="deva verse-first">वीणाया रूपसौन्दर्यं तन्त्रीवादनसौष्ठवम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num">Verse 58</span>
+  <span><span class="deva verse-first">वाग्वैखरी शब्दझरी शास्त्रव्याख्यानकौशलम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num">Verse 59</span>
+  <span><span class="deva verse-first">अविज्ञाते परे तत्त्वे शास्त्राधीतिस्तु निष्फला ।</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num">Verse 60</span>
+  <span><span class="deva verse-first">शब्दजालं महारण्यं चित्तभ्रमणकारणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num">Verse 61</span>
+  <span><span class="deva verse-first">अज्ञानसर्पदष्टस्य ब्रह्मज्ञानौषधं विना ।</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num">Verse 62</span>
+  <span><span class="deva verse-first">न गच्छति विना पानं व्याधिरौषधशब्दतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num">Verse 63</span>
+  <span><span class="deva verse-first">अकृत्वा दृश्यविलयमज्ञात्वा तत्त्वमात्मनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num">Verse 64</span>
+  <span><span class="deva verse-first">अकृत्वा शत्रुसंहारमगत्वाखिलभूश्रियम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num">Verse 65</span>
+  <span><span class="deva verse-first">आप्तोक्तिं खननं तथोपरिशिलाद्युत्कर्षणं स्वीकृतिं</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num">Verse 66</span>
+  <span><span class="deva verse-first">तस्मात्सर्वप्रयत्नेन भवबन्धविमुक्तये ।</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num">Verse 67</span>
+  <span><span class="deva verse-first">यस्त्वयाद्य कृतः प्रश्नो वरीयाञ्छास्त्रविन्मतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num">Verse 68</span>
+  <span><span class="deva verse-first">शृणुष्वावहितो विद्वन्यन्मया समुदीर्यते ।</span></span>
+</a>
+<a class="verse-link" href="verse-69.html">
+  <span class="verse-num">Verse 69</span>
+  <span><span class="deva verse-first">मोक्षस्य हेतुः प्रथमो निगद्यते</span></span>
+</a>
+<a class="verse-link" href="verse-70.html">
+  <span class="verse-num">Verse 70</span>
+  <span><span class="deva verse-first">ततः श्रुतिस्तन्मननं सतत्त्वध्यानं चिरं नित्यनिरन्तरं मुनेः ।</span></span>
+</a>
+<a class="verse-link" href="verse-71.html">
+  <span class="verse-num">Verse 71</span>
+  <span><span class="deva verse-first">यद्बोद्धव्यं तवेदानीमात्मानात्मविवेचनम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-72.html">
+  <span class="verse-num">Verse 72</span>
+  <span><span class="deva verse-first">मज्जास्थिमेदःपलरक्तचर्मत्वगाह्वयैर्धातुभिरेभिरन्वितम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-73.html">
+  <span class="verse-num">Verse 73</span>
+  <span><span class="deva verse-first">अहंममेतिप्रथितं शरीरं मोहास्पदं स्थूलमितीर्यते बुधैः ।</span></span>
+</a>
+<a class="verse-link" href="verse-74.html">
+  <span class="verse-num">Verse 74</span>
+  <span><span class="deva verse-first">परस्परांशैर्मिलितानि भूत्वा स्थूलानि च स्थूलशरीरहेतवः ।</span></span>
+</a>
+<a class="verse-link" href="verse-75.html">
+  <span class="verse-num">Verse 75</span>
+  <span><span class="deva verse-first">य एषु मूढा विषयेषु बद्धा रागोरुपाशेन सुदुर्दमेन ।</span></span>
+</a>
+<a class="verse-link" href="verse-76.html">
+  <span class="verse-num">Verse 76</span>
+  <span><span class="deva verse-first">शब्दादिभिः पञ्चभिरेव पञ्च पञ्चत्वमापुः स्वगुणेन बद्धाः ।</span></span>
+</a>
+<a class="verse-link" href="verse-77.html">
+  <span class="verse-num">Verse 77</span>
+  <span><span class="deva verse-first">दोषेण तीव्रो विषयः कृष्णसर्पविषादपि ।</span></span>
+</a>
+<a class="verse-link" href="verse-78.html">
+  <span class="verse-num">Verse 78</span>
+  <span><span class="deva verse-first">विषयाशामहापाशाद्यो विमुक्तः सुदुस्त्यजात् ।</span></span>
+</a>
+<a class="verse-link" href="verse-79.html">
+  <span class="verse-num">Verse 79</span>
+  <span><span class="deva verse-first">आपातवैराग्यवतो मुमुक्षून् भवाब्धिपारं प्रतियातुमुद्यतान् ।</span></span>
+</a>
+<a class="verse-link" href="verse-80.html">
+  <span class="verse-num">Verse 80</span>
+  <span><span class="deva verse-first">विषयाख्यग्रहो येन सुविरक्त्यसिना हतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-81.html">
+  <span class="verse-num">Verse 81</span>
+  <span><span class="deva verse-first">विषमविषयमार्गैर्गच्छतोऽनच्छबुद्धेः</span></span>
+</a>
+<a class="verse-link" href="verse-82.html">
+  <span class="verse-num">Verse 82</span>
+  <span><span class="deva verse-first">मोक्षस्य काङ्क्षा यदि वै तवास्ति</span></span>
+</a>
+<a class="verse-link" href="verse-83.html">
+  <span class="verse-num">Verse 83</span>
+  <span><span class="deva verse-first">अनुक्षणं यत्परिहृत्य कृत्य-</span></span>
+</a>
+<a class="verse-link" href="verse-84.html">
+  <span class="verse-num">Verse 84</span>
+  <span><span class="deva verse-first">शरीरपोषणार्थी सन् य आत्मानं दिदृक्षति ।</span></span>
+</a>
+<a class="verse-link" href="verse-85.html">
+  <span class="verse-num">Verse 85</span>
+  <span><span class="deva verse-first">मोह एव महामृत्युर्मुमुक्षोर्वपुरादिषु ।</span></span>
+</a>
+<a class="verse-link" href="verse-86.html">
+  <span class="verse-num">Verse 86</span>
+  <span><span class="deva verse-first">मोहं जहि महामृत्युं देहदारसुतादिषु ।</span></span>
+</a>
+<a class="verse-link" href="verse-87.html">
+  <span class="verse-num">Verse 87</span>
+  <span><span class="deva verse-first">त्वङ्मांसरुधिरस्नायुमेदोमज्जास्थिसंकुलम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-88.html">
+  <span class="verse-num">Verse 88</span>
+  <span><span class="deva verse-first">पञ्चीकृतेभ्यो भूतेभ्यः स्थूलेभ्यः पूर्वकर्मणा ।</span></span>
+</a>
+<a class="verse-link" href="verse-89.html">
+  <span class="verse-num">Verse 89</span>
+  <span><span class="deva verse-first">बाह्येन्द्रियैः स्थूलपदार्थसेवां</span></span>
+</a>
+<a class="verse-link" href="verse-90.html">
+  <span class="verse-num">Verse 90</span>
+  <span><span class="deva verse-first">सर्वोऽपि बाह्यसंसारः पुरुषस्य यदाश्रयः ।</span></span>
+</a>
+<a class="verse-link" href="verse-91.html">
+  <span class="verse-num">Verse 91</span>
+  <span><span class="deva verse-first">स्थूलस्य सम्भवजरामरणानि धर्माः</span></span>
+</a>
+<a class="verse-link" href="verse-92.html">
+  <span class="verse-num">Verse 92</span>
+  <span><span class="deva verse-first">बुद्धीन्द्रियाणि श्रवणं त्वगक्षि</span></span>
+</a>
+<a class="verse-link" href="verse-93.html">
+  <span class="verse-num">Verse 93</span>
+  <span><span class="deva verse-first">निगद्यतेऽन्तःकरणं मनोधी-</span></span>
+</a>
+<a class="verse-link" href="verse-94.html">
+  <span class="verse-num">Verse 94</span>
+  <span><span class="deva verse-first">अत्राभिमानादहमित्यहंकृतिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-95.html">
+  <span class="verse-num">Verse 95</span>
+  <span><span class="deva verse-first">प्राणापानव्यानोदानसमाना भवत्यसौ प्राणः ।</span></span>
+</a>
+<a class="verse-link" href="verse-96.html">
+  <span class="verse-num">Verse 96</span>
+  <span><span class="deva verse-first">वागादि पञ्च श्रवणादि पञ्च</span></span>
+</a>
+<a class="verse-link" href="verse-97.html">
+  <span class="verse-num">Verse 97</span>
+  <span><span class="deva verse-first">इदं शरीरं शृणु सूक्ष्मसंज्ञितं</span></span>
+</a>
+<a class="verse-link" href="verse-98.html">
+  <span class="verse-num">Verse 98</span>
+  <span><span class="deva verse-first">स्वप्नो भवत्यस्य विभक्त्यवस्था</span></span>
+</a>
+<a class="verse-link" href="verse-99.html">
+  <span class="verse-num">Verse 99</span>
+  <span><span class="deva verse-first">कर्त्रादिभावं प्रतिपद्य राजते</span></span>
+</a>
+<a class="verse-link" href="verse-100.html">
+  <span class="verse-num">Verse 100</span>
+  <span><span class="deva verse-first">सर्वव्यापृतिकरणं लिङ्गमिदं स्याच्चिदात्मनः पुंसः ।</span></span>
+</a>
+<a class="verse-link" href="verse-101.html">
+  <span class="verse-num">Verse 101</span>
+  <span><span class="deva verse-first">अन्धत्वमन्दत्वपटुत्वधर्माः</span></span>
+</a>
+<a class="verse-link" href="verse-102.html">
+  <span class="verse-num">Verse 102</span>
+  <span><span class="deva verse-first">उच्छ्वासनिःश्वासविजृम्भणक्षुत्-</span></span>
+</a>
+<a class="verse-link" href="verse-103.html">
+  <span class="verse-num">Verse 103</span>
+  <span><span class="deva verse-first">अन्तःकरणमेतेषु चक्षुरादिषु वर्ष्मणि ।</span></span>
+</a>
+<a class="verse-link" href="verse-104.html">
+  <span class="verse-num">Verse 104</span>
+  <span><span class="deva verse-first">अहंकारः स विज्ञेयः कर्ता भोक्ताभिमान्ययम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-105.html">
+  <span class="verse-num">Verse 105</span>
+  <span><span class="deva verse-first">विषयाणामानुकूल्ये सुखी दुःखी विपर्यये ।</span></span>
+</a>
+<a class="verse-link" href="verse-106.html">
+  <span class="verse-num">Verse 106</span>
+  <span><span class="deva verse-first">आत्मार्थत्वेन हि प्रेयान्विषयो न स्वतः प्रियः ।</span></span>
+</a>
+<a class="verse-link" href="verse-107.html">
+  <span class="verse-num">Verse 107</span>
+  <span><span class="deva verse-first">यत्सुषुप्तौ निर्विषय आत्मानन्दोऽनुभूयते ।</span></span>
+</a>
+<a class="verse-link" href="verse-108.html">
+  <span class="verse-num">Verse 108</span>
+  <span><span class="deva verse-first">अव्यक्तनाम्नी परमेशशक्तिः</span></span>
+</a>
+<a class="verse-link" href="verse-109.html">
+  <span class="verse-num">Verse 109</span>
+  <span><span class="deva verse-first">सन्नाप्यसन्नाप्युभयात्मिका नो</span></span>
+</a>
+<a class="verse-link" href="verse-110.html">
+  <span class="verse-num">Verse 110</span>
+  <span><span class="deva verse-first">शुद्धाद्वयब्रह्मविबोधनाश्या</span></span>
+</a>
+<a class="verse-link" href="verse-111.html">
+  <span class="verse-num">Verse 111</span>
+  <span><span class="deva verse-first">विक्षेपशक्ती रजसः क्रियात्मिका</span></span>
+</a>
+<a class="verse-link" href="verse-112.html">
+  <span class="verse-num">Verse 112</span>
+  <span><span class="deva verse-first">कामः क्रोधो लोभदम्भाद्यसूया-</span></span>
+</a>
+<a class="verse-link" href="verse-113.html">
+  <span class="verse-num">Verse 113</span>
+  <span><span class="deva verse-first">एषावृतिर्नाम तमोगुणस्य</span></span>
+</a>
+<a class="verse-link" href="verse-114.html">
+  <span class="verse-num">Verse 114</span>
+  <span><span class="deva verse-first">प्रज्ञावानपि पण्डितोऽपि चतुरोऽप्यत्यन्तसूक्ष्मात्मदृग्-</span></span>
+</a>
+<a class="verse-link" href="verse-115.html">
+  <span class="verse-num">Verse 115</span>
+  <span><span class="deva verse-first">अभावना वा विपरीतभावना-</span></span>
+</a>
+<a class="verse-link" href="verse-116.html">
+  <span class="verse-num">Verse 116</span>
+  <span><span class="deva verse-first">अज्ञानमालस्यजडत्वनिद्रा-</span></span>
+</a>
+<a class="verse-link" href="verse-117.html">
+  <span class="verse-num">Verse 117</span>
+  <span><span class="deva verse-first">सत्त्वं विशुद्धं जलवत्तथापि</span></span>
+</a>
+<a class="verse-link" href="verse-118.html">
+  <span class="verse-num">Verse 118</span>
+  <span><span class="deva verse-first">मिश्रस्य सत्त्वस्य भवन्ति धर्मा-</span></span>
+</a>
+<a class="verse-link" href="verse-119.html">
+  <span class="verse-num">Verse 119</span>
+  <span><span class="deva verse-first">विशुद्धसत्त्वस्य गुणाः प्रसादः</span></span>
+</a>
+<a class="verse-link" href="verse-120.html">
+  <span class="verse-num">Verse 120</span>
+  <span><span class="deva verse-first">अव्यक्तमेतत्त्रिगुणैर्निरुक्तं</span></span>
+</a>
+<a class="verse-link" href="verse-121.html">
+  <span class="verse-num">Verse 121</span>
+  <span><span class="deva verse-first">सर्वप्रकारप्रमितिप्रशान्तिः</span></span>
+</a>
+<a class="verse-link" href="verse-122.html">
+  <span class="verse-num">Verse 122</span>
+  <span><span class="deva verse-first">देहेन्द्रियप्राणमनोऽहमादयः</span></span>
+</a>
+<a class="verse-link" href="verse-123.html">
+  <span class="verse-num">Verse 123</span>
+  <span><span class="deva verse-first">माया मायाकार्यं सर्वं महदादिदेहपर्यन्तम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-124.html">
+  <span class="verse-num">Verse 124</span>
+  <span><span class="deva verse-first">अथ ते संप्रवक्ष्यामि स्वरूपं परम् आत्मनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-125.html">
+  <span class="verse-num">Verse 125</span>
+  <span><span class="deva verse-first">अस्ति कश्चित्स्वयं नित्यम्</span></span>
+</a>
+<a class="verse-link" href="verse-126.html">
+  <span class="verse-num">Verse 126</span>
+  <span><span class="deva verse-first">यो विजानाति सकलं जाग्रत्स्वप्नसुषुप्तिषु ।</span></span>
+</a>
+<a class="verse-link" href="verse-127.html">
+  <span class="verse-num">Verse 127</span>
+  <span><span class="deva verse-first">यः पश्यति स्वयं सर्वं यं न पश्यति कश्चन ।</span></span>
+</a>
+<a class="verse-link" href="verse-128.html">
+  <span class="verse-num">Verse 128</span>
+  <span><span class="deva verse-first">येन विश्वमिदं व्याप्तं यं न व्याप्नोति किंचन ।</span></span>
+</a>
+<a class="verse-link" href="verse-129.html">
+  <span class="verse-num">Verse 129</span>
+  <span><span class="deva verse-first">यस्य सन्निधिमात्रेण देहेन्द्रियमनोधियः ।</span></span>
+</a>
+<a class="verse-link" href="verse-130.html">
+  <span class="verse-num">Verse 130</span>
+  <span><span class="deva verse-first">अहङ्कारादिदेहान्ता विषयाश्च सुखादयः ।</span></span>
+</a>
+<a class="verse-link" href="verse-131.html">
+  <span class="verse-num">Verse 131</span>
+  <span><span class="deva verse-first">एषोऽन्तरात्मा पुरुषः पुराणो</span></span>
+</a>
+<a class="verse-link" href="verse-132.html">
+  <span class="verse-num">Verse 132</span>
+  <span><span class="deva verse-first">अत्रैव सत्त्वात्मनि धीगुहायाम्</span></span>
+</a>
+<a class="verse-link" href="verse-133.html">
+  <span class="verse-num">Verse 133</span>
+  <span><span class="deva verse-first">ज्ञाता मनोऽहंकृतिविक्रियाणां</span></span>
+</a>
+<a class="verse-link" href="verse-134.html">
+  <span class="verse-num">Verse 134</span>
+  <span><span class="deva verse-first">न जायते नो म्रियते न वर्धते</span></span>
+</a>
+<a class="verse-link" href="verse-135.html">
+  <span class="verse-num">Verse 135</span>
+  <span><span class="deva verse-first">प्रकृतिविकृतिभिन्नः शुद्धबोधस्वभावः</span></span>
+</a>
+<a class="verse-link" href="verse-136.html">
+  <span class="verse-num">Verse 136</span>
+  <span><span class="deva verse-first">नियमितमनसामुं त्वं स्वमात्मानमात्मन्य्</span></span>
+</a>
+<a class="verse-link" href="verse-137.html">
+  <span class="verse-num">Verse 137</span>
+  <span><span class="deva verse-first">अत्रानात्मन्यहमिति मतिर्बन्ध एषोऽस्य पुंसः</span></span>
+</a>
+<a class="verse-link" href="verse-138.html">
+  <span class="verse-num">Verse 138</span>
+  <span><span class="deva verse-first">अतस्मिंस्तद्बुद्धिः प्रभवति विमूढस्य तमसा</span></span>
+</a>
+<a class="verse-link" href="verse-139.html">
+  <span class="verse-num">Verse 139</span>
+  <span><span class="deva verse-first">अखण्डनित्याद्वयबोधशक्त्या</span></span>
+</a>
+<a class="verse-link" href="verse-140.html">
+  <span class="verse-num">Verse 140</span>
+  <span><span class="deva verse-first">तिरोभूते स्वात्मन्यमलतरतेजोवति पुमान्</span></span>
+</a>
+<a class="verse-link" href="verse-141.html">
+  <span class="verse-num">Verse 141</span>
+  <span><span class="deva verse-first">महामोहग्राहग्रसनगलितात्मावगमनो</span></span>
+</a>
+<a class="verse-link" href="verse-142.html">
+  <span class="verse-num">Verse 142</span>
+  <span><span class="deva verse-first">भानुप्रभासंजनिताभ्रपङ्क्तिः</span></span>
+</a>
+<a class="verse-link" href="verse-143.html">
+  <span class="verse-num">Verse 143</span>
+  <span><span class="deva verse-first">कवलितदिननाथे दुर्दिने सान्द्रमेघैः</span></span>
+</a>
+<a class="verse-link" href="verse-144.html">
+  <span class="verse-num">Verse 144</span>
+  <span><span class="deva verse-first">एताभ्यामेव शक्तिभ्यां बन्धः पुंसः समागतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-145.html">
+  <span class="verse-num">Verse 145</span>
+  <span><span class="deva verse-first">बीजं संसृतिभूमिजस्य तु तमो देहात्मधीरङ्कुरो</span></span>
+</a>
+<a class="verse-link" href="verse-146.html">
+  <span class="verse-num">Verse 146</span>
+  <span><span class="deva verse-first">अज्ञानमूलोऽयमनात्मबन्धो</span></span>
+</a>
+<a class="verse-link" href="verse-147.html">
+  <span class="verse-num">Verse 147</span>
+  <span><span class="deva verse-first">नास्त्रैर्न शस्त्रैरनिलेन वह्निना</span></span>
+</a>
+<a class="verse-link" href="verse-148.html">
+  <span class="verse-num">Verse 148</span>
+  <span><span class="deva verse-first">श्रुतिप्रमाणैकमतेः स्वधर्म-</span></span>
+</a>
+<a class="verse-link" href="verse-149.html">
+  <span class="verse-num">Verse 149</span>
+  <span><span class="deva verse-first">कोशैरन्नमयाद्यैः पञ्चभिरात्मा न संवृतो भाति ।</span></span>
+</a>
+<a class="verse-link" href="verse-150.html">
+  <span class="verse-num">Verse 150</span>
+  <span><span class="deva verse-first">तच्छैवालापनये सम्यक् सलिलं प्रतीयते शुद्धम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-151.html">
+  <span class="verse-num">Verse 151</span>
+  <span><span class="deva verse-first">पञ्चानामपि कोशानामपवादे विभात्ययं शुद्धः ।</span></span>
+</a>
+<a class="verse-link" href="verse-152.html">
+  <span class="verse-num">Verse 152</span>
+  <span><span class="deva verse-first">आत्मानात्मविवेकः कर्तव्यो बन्धमुक्तये विदुषा ।</span></span>
+</a>
+<a class="verse-link" href="verse-153.html">
+  <span class="verse-num">Verse 153</span>
+  <span><span class="deva verse-first">मुञ्जादिषीकामिव दृश्यवर्गा-</span></span>
+</a>
+<a class="verse-link" href="verse-154.html">
+  <span class="verse-num">Verse 154</span>
+  <span><span class="deva verse-first">देहोऽयमन्नभवनोऽन्नमयस्तु कोश-</span></span>
+</a>
+<a class="verse-link" href="verse-155.html">
+  <span class="verse-num">Verse 155</span>
+  <span><span class="deva verse-first">पूर्वं जनेरधिमृतेरपि नायमस्ति</span></span>
+</a>
+<a class="verse-link" href="verse-156.html">
+  <span class="verse-num">Verse 156</span>
+  <span><span class="deva verse-first">पाणिपादादिमान्देहो नात्मा व्यङ्गेऽपि जीवनात् ।</span></span>
+</a>
+<a class="verse-link" href="verse-157.html">
+  <span class="verse-num">Verse 157</span>
+  <span><span class="deva verse-first">देहतद्धर्मतत्कर्मतदवस्थादिसाक्षिणः ।</span></span>
+</a>
+<a class="verse-link" href="verse-158.html">
+  <span class="verse-num">Verse 158</span>
+  <span><span class="deva verse-first">शल्यराशिर्मांसलिप्तो मलपूर्णोऽतिकश्मलः ।</span></span>
+</a>
+<a class="verse-link" href="verse-159.html">
+  <span class="verse-num">Verse 159</span>
+  <span><span class="deva verse-first">त्वङ्मांसमेदोऽस्थिपुरीषराशा-</span></span>
+</a>
+<a class="verse-link" href="verse-160.html">
+  <span class="verse-num">Verse 160</span>
+  <span><span class="deva verse-first">देहोऽहमित्येव जडस्य बुद्धि-</span></span>
+</a>
+<a class="verse-link" href="verse-161.html">
+  <span class="verse-num">Verse 161</span>
+  <span><span class="deva verse-first">अत्रात्मबुद्धिं त्यज मूढबुद्धे</span></span>
+</a>
+<a class="verse-link" href="verse-162.html">
+  <span class="verse-num">Verse 162</span>
+  <span><span class="deva verse-first">देहेन्द्रियादावसति भ्रमोदितां</span></span>
+</a>
+<a class="verse-link" href="verse-163.html">
+  <span class="verse-num">Verse 163</span>
+  <span><span class="deva verse-first">छायाशरीरे प्रतिबिम्बगात्रे</span></span>
+</a>
+<a class="verse-link" href="verse-164.html">
+  <span class="verse-num">Verse 164</span>
+  <span><span class="deva verse-first">देहात्मधीरेव नृणामसद्धियां</span></span>
+</a>
+<a class="verse-link" href="verse-165.html">
+  <span class="verse-num">Verse 165</span>
+  <span><span class="deva verse-first">कर्मेन्द्रियैः पञ्चभिरञ्चितोऽयं</span></span>
+</a>
+<a class="verse-link" href="verse-166.html">
+  <span class="verse-num">Verse 166</span>
+  <span><span class="deva verse-first">नैवात्मापि प्राणमयो वायुविकारो</span></span>
+</a>
+<a class="verse-link" href="verse-167.html">
+  <span class="verse-num">Verse 167</span>
+  <span><span class="deva verse-first">ज्ञानेन्द्रियाणि च मनश्च मनोमयः स्यात्</span></span>
+</a>
+<a class="verse-link" href="verse-168.html">
+  <span class="verse-num">Verse 168</span>
+  <span><span class="deva verse-first">पञ्चेन्द्रियैः पञ्चभिरेव होतृभिः</span></span>
+</a>
+<a class="verse-link" href="verse-169.html">
+  <span class="verse-num">Verse 169</span>
+  <span><span class="deva verse-first">न ह्यस्त्यविद्या मनसोऽतिरिक्ता</span></span>
+</a>
+<a class="verse-link" href="verse-170.html">
+  <span class="verse-num">Verse 170</span>
+  <span><span class="deva verse-first">स्वप्नेऽर्थशून्ये सृजति स्वशक्त्या</span></span>
+</a>
+<a class="verse-link" href="verse-171.html">
+  <span class="verse-num">Verse 171</span>
+  <span><span class="deva verse-first">सुषुप्तिकाले मनसि प्रलीने</span></span>
+</a>
+<a class="verse-link" href="verse-172.html">
+  <span class="verse-num">Verse 172</span>
+  <span><span class="deva verse-first">वायुनानीयते मेघः पुनस्तेनैव नीयते ।</span></span>
+</a>
+<a class="verse-link" href="verse-173.html">
+  <span class="verse-num">Verse 173</span>
+  <span><span class="deva verse-first">देहादिसर्वविषये परिकल्प्य रागं</span></span>
+</a>
+<a class="verse-link" href="verse-174.html">
+  <span class="verse-num">Verse 174</span>
+  <span><span class="deva verse-first">तस्मान्मनः कारणमस्य जन्तो-</span></span>
+</a>
+<a class="verse-link" href="verse-175.html">
+  <span class="verse-num">Verse 175</span>
+  <span><span class="deva verse-first">विवेकवैराग्यगुणातिरेका-</span></span>
+</a>
+<a class="verse-link" href="verse-176.html">
+  <span class="verse-num">Verse 176</span>
+  <span><span class="deva verse-first">मनो नाम महाव्याघ्रो विषयारण्यभूमिषु ।</span></span>
+</a>
+<a class="verse-link" href="verse-177.html">
+  <span class="verse-num">Verse 177</span>
+  <span><span class="deva verse-first">मनः प्रसूते विषयानशेषान्</span></span>
+</a>
+<a class="verse-link" href="verse-178.html">
+  <span class="verse-num">Verse 178</span>
+  <span><span class="deva verse-first">असङ्गचिद्रूपममुं विमोह्य</span></span>
+</a>
+<a class="verse-link" href="verse-179.html">
+  <span class="verse-num">Verse 179</span>
+  <span><span class="deva verse-first">अध्यासदोषात्पुरुषस्य संसृति-</span></span>
+</a>
+<a class="verse-link" href="verse-180.html">
+  <span class="verse-num">Verse 180</span>
+  <span><span class="deva verse-first">अतः प्राहुर्मनोऽविद्यां पण्डितास्तत्त्वदर्शिनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-181.html">
+  <span class="verse-num">Verse 181</span>
+  <span><span class="deva verse-first">तन्मनःशोधनं कार्यं प्रयत्नेन मुमुक्षुणा ।</span></span>
+</a>
+<a class="verse-link" href="verse-182.html">
+  <span class="verse-num">Verse 182</span>
+  <span><span class="deva verse-first">मोक्षैकसक्त्या विषयेषु रागं</span></span>
+</a>
+<a class="verse-link" href="verse-183.html">
+  <span class="verse-num">Verse 183</span>
+  <span><span class="deva verse-first">मनोमयो नापि भवेत्परात्मा</span></span>
+</a>
+<a class="verse-link" href="verse-184.html">
+  <span class="verse-num">Verse 184</span>
+  <span><span class="deva verse-first">बुद्धिर्बुद्धीन्द्रियैः सार्धं सवृत्तिः कर्तृलक्षणः ।</span></span>
+</a>
+<a class="verse-link" href="verse-185.html">
+  <span class="verse-num">Verse 185</span>
+  <span><span class="deva verse-first">अनुव्रजच्चित्प्रतिबिम्बशक्ति-</span></span>
+</a>
+<a class="verse-link" href="verse-186.html">
+  <span class="verse-num">Verse 186</span>
+  <span><span class="deva verse-first">अनादिकालोऽयमहंस्वभावो</span></span>
+</a>
+<a class="verse-link" href="verse-187.html">
+  <span class="verse-num">Verse 187</span>
+  <span><span class="deva verse-first">भुङ्क्ते विचित्रास्वपि योनिषु व्रज-</span></span>
+</a>
+<a class="verse-link" href="verse-188.html">
+  <span class="verse-num">Verse 188</span>
+  <span><span class="deva verse-first">देहादिनिष्ठाश्रमधर्मकर्म-</span></span>
+</a>
+<a class="verse-link" href="verse-189.html">
+  <span class="verse-num">Verse 189</span>
+  <span><span class="deva verse-first">योऽयं विज्ञानमयः प्राणेषु हृदि स्फुरत्ययं ज्योतिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-190.html">
+  <span class="verse-num">Verse 190</span>
+  <span><span class="deva verse-first">स्वयं परिच्छेदमुपेत्य बुद्धे-</span></span>
+</a>
+<a class="verse-link" href="verse-191.html">
+  <span class="verse-num">Verse 191</span>
+  <span><span class="deva verse-first">उपाधिसंबन्धवशात्परात्मा</span></span>
+</a>
+<a class="verse-link" href="verse-192.html">
+  <span class="verse-num">Verse 192</span>
+  <span><span class="deva verse-first">भ्रमेणाप्यन्यथा वास्तु जीवभावः परात्मनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-193.html">
+  <span class="verse-num">Verse 193</span>
+  <span><span class="deva verse-first">अतोऽस्य जीवभावोऽपि नित्या भवति संसृतिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-194.html">
+  <span class="verse-num">Verse 194</span>
+  <span><span class="deva verse-first">श्रीगुरुरुवाच</span></span>
+</a>
+<a class="verse-link" href="verse-195.html">
+  <span class="verse-num">Verse 195</span>
+  <span><span class="deva verse-first">भ्रान्तिं विना त्वसङ्गस्य निष्क्रियस्य निराकृतेः ।</span></span>
+</a>
+<a class="verse-link" href="verse-196.html">
+  <span class="verse-num">Verse 196</span>
+  <span><span class="deva verse-first">स्वस्य द्रष्टुर्निर्गुणस्याक्रियस्य</span></span>
+</a>
+<a class="verse-link" href="verse-197.html">
+  <span class="verse-num">Verse 197</span>
+  <span><span class="deva verse-first">यावद्भ्रान्तिस्तावदेवास्य सत्ता</span></span>
+</a>
+<a class="verse-link" href="verse-198.html">
+  <span class="verse-num">Verse 198</span>
+  <span><span class="deva verse-first">अनादित्वमविद्यायाः कार्यस्यापि तथेष्यते ।</span></span>
+</a>
+<a class="verse-link" href="verse-199.html">
+  <span class="verse-num">Verse 199</span>
+  <span><span class="deva verse-first">प्रबोधे स्वप्नवत्सर्वं सहमूलं विनश्यति ।</span></span>
+</a>
+<a class="verse-link" href="verse-200.html">
+  <span class="verse-num">Verse 200</span>
+  <span><span class="deva verse-first">अनादेरपि विध्वंसः प्रागभावस्य वीक्षितः ।</span></span>
+</a>
+<a class="verse-link" href="verse-201.html">
+  <span class="verse-num">Verse 201</span>
+  <span><span class="deva verse-first">जीवत्वं न ततोऽन्यस्तु स्वरूपेण विलक्षणः ।</span></span>
+</a>
+<a class="verse-link" href="verse-202.html">
+  <span class="verse-num">Verse 202</span>
+  <span><span class="deva verse-first">विनिवृत्तिर्भवेत्तस्य सम्यग्ज्ञानेन नान्यथा ।</span></span>
+</a>
+<a class="verse-link" href="verse-203.html">
+  <span class="verse-num">Verse 203</span>
+  <span><span class="deva verse-first">तदात्मानात्मनोः सम्यग्विवेकेनैव सिध्यति ।</span></span>
+</a>
+<a class="verse-link" href="verse-204.html">
+  <span class="verse-num">Verse 204</span>
+  <span><span class="deva verse-first">जलं पङ्कवदत्यन्तं पङ्कापाये जलं स्फुटम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-205.html">
+  <span class="verse-num">Verse 205</span>
+  <span><span class="deva verse-first">असन्निवृत्तौ तु सदात्मना स्फुटं</span></span>
+</a>
+<a class="verse-link" href="verse-206.html">
+  <span class="verse-num">Verse 206</span>
+  <span><span class="deva verse-first">अतो नायं परात्मा स्याद्विज्ञानमयशब्दभाक् ।</span></span>
+</a>
+<a class="verse-link" href="verse-207.html">
+  <span class="verse-num">Verse 207</span>
+  <span><span class="deva verse-first">आनन्दप्रतिबिम्बचुम्बिततनुर्वृत्तिस्तमोजृम्भिता</span></span>
+</a>
+<a class="verse-link" href="verse-208.html">
+  <span class="verse-num">Verse 208</span>
+  <span><span class="deva verse-first">आनन्दमयकोशस्य सुषुप्तौ स्फूर्तिरुत्कटा ।</span></span>
+</a>
+<a class="verse-link" href="verse-209.html">
+  <span class="verse-num">Verse 209</span>
+  <span><span class="deva verse-first">नैवायमानन्दमयः परात्मा</span></span>
+</a>
+<a class="verse-link" href="verse-210.html">
+  <span class="verse-num">Verse 210</span>
+  <span><span class="deva verse-first">पञ्चानामपि कोशानां निषेधे युक्तितः श्रुतेः ।</span></span>
+</a>
+<a class="verse-link" href="verse-211.html">
+  <span class="verse-num">Verse 211</span>
+  <span><span class="deva verse-first">योऽयमात्मा स्वयंज्योतिः पञ्चकोशविलक्षणः ।</span></span>
+</a>
+<a class="verse-link" href="verse-212.html">
+  <span class="verse-num">Verse 212</span>
+  <span><span class="deva verse-first">मिथ्यात्वेन निषिद्धेषु कोशेष्वेतेषु पञ्चसु ।</span></span>
+</a>
+<a class="verse-link" href="verse-213.html">
+  <span class="verse-num">Verse 213</span>
+  <span><span class="deva verse-first">सत्यमुक्तं त्वया विद्वन्निपुणोऽसि विचारणे ।</span></span>
+</a>
+<a class="verse-link" href="verse-214.html">
+  <span class="verse-num">Verse 214</span>
+  <span><span class="deva verse-first">सर्वे येनानुभूयन्ते यः स्वयं नानुभूयते ।</span></span>
+</a>
+<a class="verse-link" href="verse-215.html">
+  <span class="verse-num">Verse 215</span>
+  <span><span class="deva verse-first">तत्साक्षिकं भवेत्तत्तद्यद्यद्येनानुभूयते ।</span></span>
+</a>
+<a class="verse-link" href="verse-216.html">
+  <span class="verse-num">Verse 216</span>
+  <span><span class="deva verse-first">असौ स्वसाक्षिको भावो यतः स्वेनानुभूयते ।</span></span>
+</a>
+<a class="verse-link" href="verse-217.html">
+  <span class="verse-num">Verse 217</span>
+  <span><span class="deva verse-first">जाग्रत्स्वप्नसुषुप्तिषु स्फुटतरं योऽसौ समुज्जृम्भते</span></span>
+</a>
+<a class="verse-link" href="verse-218.html">
+  <span class="verse-num">Verse 218</span>
+  <span><span class="deva verse-first">घटोदके बिम्बितमर्कबिम्बम्</span></span>
+</a>
+<a class="verse-link" href="verse-219.html">
+  <span class="verse-num">Verse 219</span>
+  <span><span class="deva verse-first">घटं जलं तद्गतमर्कबिम्बं</span></span>
+</a>
+<a class="verse-link" href="verse-220.html">
+  <span class="verse-num">Verse 220</span>
+  <span><span class="deva verse-first">देहं धियं चित्प्रतिबिम्बमेवं</span></span>
+</a>
+<a class="verse-link" href="verse-221.html">
+  <span class="verse-num">Verse 221</span>
+  <span><span class="deva verse-first">नित्यं विभुं सर्वगतं सुसूक्ष्मम्</span></span>
+</a>
+<a class="verse-link" href="verse-222.html">
+  <span class="verse-num">Verse 222</span>
+  <span><span class="deva verse-first">विशोक आनन्दघनो विपश्चित्</span></span>
+</a>
+<a class="verse-link" href="verse-223.html">
+  <span class="verse-num">Verse 223</span>
+  <span><span class="deva verse-first">ब्रह्माभिन्नत्वविज्ञानं भवमोक्षस्य कारणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-224.html">
+  <span class="verse-num">Verse 224</span>
+  <span><span class="deva verse-first">ब्रह्मभूतस्तु संसृत्यै विद्वान्नावर्तते पुनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-225.html">
+  <span class="verse-num">Verse 225</span>
+  <span><span class="deva verse-first">सत्यं ज्ञानमनन्तं ब्रह्म विशुद्धं परं स्वतःसिद्धम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-226.html">
+  <span class="verse-num">Verse 226</span>
+  <span><span class="deva verse-first">सदिदं परमाद्वैतं स्वस्मादन्यस्य वस्तुनोऽभावात् ।</span></span>
+</a>
+<a class="verse-link" href="verse-227.html">
+  <span class="verse-num">Verse 227</span>
+  <span><span class="deva verse-first">यदिदं सकलं विश्वं नानारूपं प्रतीतमज्ञानात् ।</span></span>
+</a>
+<a class="verse-link" href="verse-228.html">
+  <span class="verse-num">Verse 228</span>
+  <span><span class="deva verse-first">मृत्कार्यभूतोऽपि मृदो न भिन्नः</span></span>
+</a>
+<a class="verse-link" href="verse-229.html">
+  <span class="verse-num">Verse 229</span>
+  <span><span class="deva verse-first">केनापि मृद्भिन्नतया स्वरूपं</span></span>
+</a>
+<a class="verse-link" href="verse-230.html">
+  <span class="verse-num">Verse 230</span>
+  <span><span class="deva verse-first">सद्ब्रह्मकार्यं सकलं सदेवं</span></span>
+</a>
+<a class="verse-link" href="verse-231.html">
+  <span class="verse-num">Verse 231</span>
+  <span><span class="deva verse-first">ब्रह्मैवेदं विश्वमित्येव वाणी</span></span>
+</a>
+<a class="verse-link" href="verse-232.html">
+  <span class="verse-num">Verse 232</span>
+  <span><span class="deva verse-first">सत्यं यदि स्याज्जगदेतदात्मनो</span></span>
+</a>
+<a class="verse-link" href="verse-233.html">
+  <span class="verse-num">Verse 233</span>
+  <span><span class="deva verse-first">ईश्वरो वस्तुतत्त्वज्ञो न चाहं तेष्ववस्थितः ।</span></span>
+</a>
+<a class="verse-link" href="verse-234.html">
+  <span class="verse-num">Verse 234</span>
+  <span><span class="deva verse-first">यदि सत्यं भवेद्विश्वं सुषुप्तावुपलभ्यताम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-235.html">
+  <span class="verse-num">Verse 235</span>
+  <span><span class="deva verse-first">अतः पृथङ्नास्ति जगत्परात्मनः</span></span>
+</a>
+<a class="verse-link" href="verse-236.html">
+  <span class="verse-num">Verse 236</span>
+  <span><span class="deva verse-first">भ्रान्तस्य यद्यद्भ्रमतः प्रतीतं</span></span>
+</a>
+<a class="verse-link" href="verse-237.html">
+  <span class="verse-num">Verse 237</span>
+  <span><span class="deva verse-first">अतः परं ब्रह्म सदद्वितीयं</span></span>
+</a>
+<a class="verse-link" href="verse-238.html">
+  <span class="verse-num">Verse 238</span>
+  <span><span class="deva verse-first">निरस्तमायाकृतसर्वभेदं</span></span>
+</a>
+<a class="verse-link" href="verse-239.html">
+  <span class="verse-num">Verse 239</span>
+  <span><span class="deva verse-first">ज्ञातृज्ञेयज्ञानशून्यमनन्तं निर्विकल्पकम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-240.html">
+  <span class="verse-num">Verse 240</span>
+  <span><span class="deva verse-first">अहेयमनुपादेयं मनोवाचामगोचरम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-241.html">
+  <span class="verse-num">Verse 241</span>
+  <span><span class="deva verse-first">तत्त्वंपदाभ्यामभिधीयमानयोः</span></span>
+</a>
+<a class="verse-link" href="verse-242.html">
+  <span class="verse-num">Verse 242</span>
+  <span><span class="deva verse-first">ऐक्यं तयोर्लक्षितयोर्न वाच्ययोः</span></span>
+</a>
+<a class="verse-link" href="verse-243.html">
+  <span class="verse-num">Verse 243</span>
+  <span><span class="deva verse-first">तयोर् विरोधोऽयमुपाधिकल्पितो</span></span>
+</a>
+<a class="verse-link" href="verse-244.html">
+  <span class="verse-num">Verse 244</span>
+  <span><span class="deva verse-first">एतावुपाधी परजीवयोस्तयोः</span></span>
+</a>
+<a class="verse-link" href="verse-245.html">
+  <span class="verse-num">Verse 245</span>
+  <span><span class="deva verse-first">अथात आदेश इति श्रुतिः स्वयं</span></span>
+</a>
+<a class="verse-link" href="verse-246.html">
+  <span class="verse-num">Verse 246</span>
+  <span><span class="deva verse-first">नेदं नेदं कल्पितत्वान् न सत्यं</span></span>
+</a>
+<a class="verse-link" href="verse-247.html">
+  <span class="verse-num">Verse 247</span>
+  <span><span class="deva verse-first">ततस्तु तौ लक्षणया सुलक्ष्यौ</span></span>
+</a>
+<a class="verse-link" href="verse-248.html">
+  <span class="verse-num">Verse 248</span>
+  <span><span class="deva verse-first">स देवदत्तोऽयमितीह चैकता</span></span>
+</a>
+<a class="verse-link" href="verse-249.html">
+  <span class="verse-num">Verse 249</span>
+  <span><span class="deva verse-first">संलक्ष्य चिन्मात्रतया सदात्मनोर्</span></span>
+</a>
+<a class="verse-link" href="verse-250.html">
+  <span class="verse-num">Verse 250</span>
+  <span><span class="deva verse-first">अस्थूलमित्येतदसन्निरस्य</span></span>
+</a>
+<a class="verse-link" href="verse-251.html">
+  <span class="verse-num">Verse 251</span>
+  <span><span class="deva verse-first">मृत्कार्यं सकलं घटादि सततं मृन्मात्रमेवाहितं</span></span>
+</a>
+<a class="verse-link" href="verse-252.html">
+  <span class="verse-num">Verse 252</span>
+  <span><span class="deva verse-first">निद्राकल्पितदेशकालविषयज्ञात्रादि सर्वं यथा</span></span>
+</a>
+<a class="verse-link" href="verse-253.html">
+  <span class="verse-num">Verse 253</span>
+  <span><span class="deva verse-first">यत्र भ्रान्त्या कल्पितं तद्विवेके</span></span>
+</a>
+<a class="verse-link" href="verse-254.html">
+  <span class="verse-num">Verse 254</span>
+  <span><span class="deva verse-first">जातिनीतिकुलगोत्रदूरगं</span></span>
+</a>
+<a class="verse-link" href="verse-255.html">
+  <span class="verse-num">Verse 255</span>
+  <span><span class="deva verse-first">यत् परं सकलवागगोचरं</span></span>
+</a>
+<a class="verse-link" href="verse-256.html">
+  <span class="verse-num">Verse 256</span>
+  <span><span class="deva verse-first">षड्भिरूर्मिभिरयोगि योगिहृद्-</span></span>
+</a>
+<a class="verse-link" href="verse-257.html">
+  <span class="verse-num">Verse 257</span>
+  <span><span class="deva verse-first">भ्रान्तिकल्पितजगत्कलाश्रयं</span></span>
+</a>
+<a class="verse-link" href="verse-258.html">
+  <span class="verse-num">Verse 258</span>
+  <span><span class="deva verse-first">जन्मवृद्धिपरिणत्यपक्षय-</span></span>
+</a>
+<a class="verse-link" href="verse-259.html">
+  <span class="verse-num">Verse 259</span>
+  <span><span class="deva verse-first">अस्तभेदमनपास्तलक्षणं</span></span>
+</a>
+<a class="verse-link" href="verse-260.html">
+  <span class="verse-num">Verse 260</span>
+  <span><span class="deva verse-first">एकमेव सदनेककारणं</span></span>
+</a>
+<a class="verse-link" href="verse-261.html">
+  <span class="verse-num">Verse 261</span>
+  <span><span class="deva verse-first">निर्विकल्पकमनल्पमक्षरं</span></span>
+</a>
+<a class="verse-link" href="verse-262.html">
+  <span class="verse-num">Verse 262</span>
+  <span><span class="deva verse-first">यद्विभाति सदनेकधा भ्रमान्</span></span>
+</a>
+<a class="verse-link" href="verse-263.html">
+  <span class="verse-num">Verse 263</span>
+  <span><span class="deva verse-first">यच्चकास्त्यनपरं परात्परं</span></span>
+</a>
+<a class="verse-link" href="verse-264.html">
+  <span class="verse-num">Verse 264</span>
+  <span><span class="deva verse-first">उक्तमर्थमिममात्मनि स्वयं</span></span>
+</a>
+<a class="verse-link" href="verse-265.html">
+  <span class="verse-num">Verse 265</span>
+  <span><span class="deva verse-first">संबोधमात्रं परिशुद्धतत्त्वं</span></span>
+</a>
+<a class="verse-link" href="verse-266.html">
+  <span class="verse-num">Verse 266</span>
+  <span><span class="deva verse-first">बुद्धौ गुहायां सदसद्विलक्षणं</span></span>
+</a>
+<a class="verse-link" href="verse-267.html">
+  <span class="verse-num">Verse 267</span>
+  <span><span class="deva verse-first">ज्ञाते वस्तुन्यपि बलवती वासनानादिरेषा</span></span>
+</a>
+<a class="verse-link" href="verse-268.html">
+  <span class="verse-num">Verse 268</span>
+  <span><span class="deva verse-first">अहं ममेति यो भावो देहाक्षादावनात्मनि ।</span></span>
+</a>
+<a class="verse-link" href="verse-269.html">
+  <span class="verse-num">Verse 269</span>
+  <span><span class="deva verse-first">ज्ञात्वा स्वं प्रत्यगात्मानं बुद्धितद्वृत्तिसाक्षिणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-270.html">
+  <span class="verse-num">Verse 270</span>
+  <span><span class="deva verse-first">लोकानुवर्तनं त्यक्त्वा त्यक्त्वा देहानुवर्तनम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-271.html">
+  <span class="verse-num">Verse 271</span>
+  <span><span class="deva verse-first">लोकवासनया जन्तोः शास्त्रवासनयापि च ।</span></span>
+</a>
+<a class="verse-link" href="verse-272.html">
+  <span class="verse-num">Verse 272</span>
+  <span><span class="deva verse-first">संसारकारागृहमोक्षमिच्छो-</span></span>
+</a>
+<a class="verse-link" href="verse-273.html">
+  <span class="verse-num">Verse 273</span>
+  <span><span class="deva verse-first">जलादिसंसर्गवशात्प्रभूत-</span></span>
+</a>
+<a class="verse-link" href="verse-274.html">
+  <span class="verse-num">Verse 274</span>
+  <span><span class="deva verse-first">अन्तःश्रितानन्तदुरन्तवासना-</span></span>
+</a>
+<a class="verse-link" href="verse-275.html">
+  <span class="verse-num">Verse 275</span>
+  <span><span class="deva verse-first">अनात्मवासनाजालैस्तिरोभूतात्मवासना ।</span></span>
+</a>
+<a class="verse-link" href="verse-276.html">
+  <span class="verse-num">Verse 276</span>
+  <span><span class="deva verse-first">यथा यथा प्रत्यगवस्थितं मनः</span></span>
+</a>
+<a class="verse-link" href="verse-277.html">
+  <span class="verse-num">Verse 277</span>
+  <span><span class="deva verse-first">स्वात्मन्येव सदा स्थित्वा मनो नश्यति योगिनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-278.html">
+  <span class="verse-num">Verse 278</span>
+  <span><span class="deva verse-first">तमो द्वाभ्यां रजः सत्त्वात्सत्त्वं शुद्धेन नश्यति ।</span></span>
+</a>
+<a class="verse-link" href="verse-279.html">
+  <span class="verse-num">Verse 279</span>
+  <span><span class="deva verse-first">प्रारब्धं पुष्यति वपुरिति निश्चित्य निश्चलः ।</span></span>
+</a>
+<a class="verse-link" href="verse-280.html">
+  <span class="verse-num">Verse 280</span>
+  <span><span class="deva verse-first">नाहं जीवः परं ब्रह्मेत्यतद्व्यावृत्तिपूर्वकम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-281.html">
+  <span class="verse-num">Verse 281</span>
+  <span><span class="deva verse-first">श्रुत्या युक्त्या स्वानुभूत्या ज्ञात्वा सार्वात्म्यमात्मनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-282.html">
+  <span class="verse-num">Verse 282</span>
+  <span><span class="deva verse-first">अनादानविसर्गाभ्यामीषन्नास्ति क्रिया मुनेः ।</span></span>
+</a>
+<a class="verse-link" href="verse-283.html">
+  <span class="verse-num">Verse 283</span>
+  <span><span class="deva verse-first">तत्त्वमस्यादिवाक्योत्थब्रह्मात्मैकत्वबोधतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-284.html">
+  <span class="verse-num">Verse 284</span>
+  <span><span class="deva verse-first">अहंभावस्य देहेऽस्मिन्निःशेषविलयावधि ।</span></span>
+</a>
+<a class="verse-link" href="verse-285.html">
+  <span class="verse-num">Verse 285</span>
+  <span><span class="deva verse-first">प्रतीतिर्जीवजगतोः स्वप्नवद्भाति यावता ।</span></span>
+</a>
+<a class="verse-link" href="verse-286.html">
+  <span class="verse-num">Verse 286</span>
+  <span><span class="deva verse-first">निद्राया लोकवार्तायाः शब्दादेरपि विस्मृतेः ।</span></span>
+</a>
+<a class="verse-link" href="verse-287.html">
+  <span class="verse-num">Verse 287</span>
+  <span><span class="deva verse-first">मातापित्रोर्मलोद्भूतं मलमांसमयं वपुः ।</span></span>
+</a>
+<a class="verse-link" href="verse-288.html">
+  <span class="verse-num">Verse 288</span>
+  <span><span class="deva verse-first">घटाकाशं महाकाश इवात्मानं परात्मनि ।</span></span>
+</a>
+<a class="verse-link" href="verse-289.html">
+  <span class="verse-num">Verse 289</span>
+  <span><span class="deva verse-first">स्वप्रकाशमधिष्ठानं स्वयंभूय सदात्मना ।</span></span>
+</a>
+<a class="verse-link" href="verse-290.html">
+  <span class="verse-num">Verse 290</span>
+  <span><span class="deva verse-first">चिदात्मनि सदानन्दे देहारूढामहंधियम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-291.html">
+  <span class="verse-num">Verse 291</span>
+  <span><span class="deva verse-first">यत्रैष जगदाभासो दर्पणान्तःपुरं यथा ।</span></span>
+</a>
+<a class="verse-link" href="verse-292.html">
+  <span class="verse-num">Verse 292</span>
+  <span><span class="deva verse-first">यत्सत्यभूतं निजरूपमाद्यं</span></span>
+</a>
+<a class="verse-link" href="verse-293.html">
+  <span class="verse-num">Verse 293</span>
+  <span><span class="deva verse-first">सर्वात्मना दृश्यमिदं मृषैव</span></span>
+</a>
+<a class="verse-link" href="verse-294.html">
+  <span class="verse-num">Verse 294</span>
+  <span><span class="deva verse-first">अहंपदार्थस्त्वहमादिसाक्षी</span></span>
+</a>
+<a class="verse-link" href="verse-295.html">
+  <span class="verse-num">Verse 295</span>
+  <span><span class="deva verse-first">विकारिणां सर्वविकारवेत्ता</span></span>
+</a>
+<a class="verse-link" href="verse-296.html">
+  <span class="verse-num">Verse 296</span>
+  <span><span class="deva verse-first">अतोऽभिमानं त्यज मांसपिण्डे</span></span>
+</a>
+<a class="verse-link" href="verse-297.html">
+  <span class="verse-num">Verse 297</span>
+  <span><span class="deva verse-first">त्यजाभिमानं कुलगोत्रनाम-</span></span>
+</a>
+<a class="verse-link" href="verse-298.html">
+  <span class="verse-num">Verse 298</span>
+  <span><span class="deva verse-first">सन्त्यन्ये प्रतिबन्धाः पुंसः संसारहेतवो दृष्टाः ।</span></span>
+</a>
+<a class="verse-link" href="verse-299.html">
+  <span class="verse-num">Verse 299</span>
+  <span><span class="deva verse-first">यावत्स्यात्स्वस्य सम्बन्धोऽहंकारेण दुरात्मना ।</span></span>
+</a>
+<a class="verse-link" href="verse-300.html">
+  <span class="verse-num">Verse 300</span>
+  <span><span class="deva verse-first">अहंकारग्रहान्मुक्तः स्वरूपमुपपद्यते ।</span></span>
+</a>
+<a class="verse-link" href="verse-301.html">
+  <span class="verse-num">Verse 301</span>
+  <span><span class="deva verse-first">यो वा पुरे सोऽहमिति प्रतीतो</span></span>
+</a>
+<a class="verse-link" href="verse-302.html">
+  <span class="verse-num">Verse 302</span>
+  <span><span class="deva verse-first">ब्रह्मानन्दनिधिर्महाबलवताहंकारघोराहिना</span></span>
+</a>
+<a class="verse-link" href="verse-303.html">
+  <span class="verse-num">Verse 303</span>
+  <span><span class="deva verse-first">यावद्वा यत्किञ्चिद्विषदोषस्फूर्तिरस्ति चेद्देहे ।</span></span>
+</a>
+<a class="verse-link" href="verse-304.html">
+  <span class="verse-num">Verse 304</span>
+  <span><span class="deva verse-first">अहमोऽत्यन्तनिवृत्त्या तत्कृतनानाविकल्पसंहृत्या ।</span></span>
+</a>
+<a class="verse-link" href="verse-305.html">
+  <span class="verse-num">Verse 305</span>
+  <span><span class="deva verse-first">अहंकारे कर्तर्यहमिति मतिं मुञ्च सहसा</span></span>
+</a>
+<a class="verse-link" href="verse-306.html">
+  <span class="verse-num">Verse 306</span>
+  <span><span class="deva verse-first">सदैकरूपस्य चिदात्मनो विभोरानन्दमूर्तेरनवद्यकीर्तेः ।</span></span>
+</a>
+<a class="verse-link" href="verse-307.html">
+  <span class="verse-num">Verse 307</span>
+  <span><span class="deva verse-first">तस्मादहंकारमिमं स्वशत्रुं</span></span>
+</a>
+<a class="verse-link" href="verse-308.html">
+  <span class="verse-num">Verse 308</span>
+  <span><span class="deva verse-first">ततोऽहमादेर्विनिवर्त्य वृत्तिं</span></span>
+</a>
+<a class="verse-link" href="verse-309.html">
+  <span class="verse-num">Verse 309</span>
+  <span><span class="deva verse-first">समूलकृत्तोऽपि महानहं पुनर्व्युल्लेखितः स्याद्यदि चेतसा क्षणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-310.html">
+  <span class="verse-num">Verse 310</span>
+  <span><span class="deva verse-first">निगृह्य शत्रोरहमोऽवकाशः</span></span>
+</a>
+<a class="verse-link" href="verse-311.html">
+  <span class="verse-num">Verse 311</span>
+  <span><span class="deva verse-first">देहात्मना संस्थित एव कामी</span></span>
+</a>
+<a class="verse-link" href="verse-312.html">
+  <span class="verse-num">Verse 312</span>
+  <span><span class="deva verse-first">कार्यप्रवर्धनाद्बीजप्रवृद्धिः परिदृश्यते ।</span></span>
+</a>
+<a class="verse-link" href="verse-313.html">
+  <span class="verse-num">Verse 313</span>
+  <span><span class="deva verse-first">वासनावृद्धितः कार्यं कार्यवृद्ध्या च वासना ।</span></span>
+</a>
+<a class="verse-link" href="verse-314.html">
+  <span class="verse-num">Verse 314</span>
+  <span><span class="deva verse-first">संसारबन्धविच्छित्त्यै तद् द्वयं प्रदहेद्यतिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-315.html">
+  <span class="verse-num">Verse 315</span>
+  <span><span class="deva verse-first">ताभ्यां प्रवर्धमाना सा सूते संसृतिमात्मनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-316.html">
+  <span class="verse-num">Verse 316</span>
+  <span><span class="deva verse-first">सर्वत्र सर्वतः सर्वब्रह्ममात्रावलोकनैः ।</span></span>
+</a>
+<a class="verse-link" href="verse-317.html">
+  <span class="verse-num">Verse 317</span>
+  <span><span class="deva verse-first">क्रियानाशे भवेच्चिन्तानाशोऽस्माद्वासनाक्षयः ।</span></span>
+</a>
+<a class="verse-link" href="verse-318.html">
+  <span class="verse-num">Verse 318</span>
+  <span><span class="deva verse-first">सद्वासनास्फूर्तिविजृम्भणे सति</span></span>
+</a>
+<a class="verse-link" href="verse-319.html">
+  <span class="verse-num">Verse 319</span>
+  <span><span class="deva verse-first">तमस्तमःकार्यमनर्थजालं</span></span>
+</a>
+<a class="verse-link" href="verse-320.html">
+  <span class="verse-num">Verse 320</span>
+  <span><span class="deva verse-first">दृश्यं प्रतीतं प्रविलापयन्सन्</span></span>
+</a>
+<a class="verse-link" href="verse-321.html">
+  <span class="verse-num">Verse 321</span>
+  <span><span class="deva verse-first">प्रमादो ब्रह्मनिष्ठायां न कर्तव्यः कदाचन ।</span></span>
+</a>
+<a class="verse-link" href="verse-322.html">
+  <span class="verse-num">Verse 322</span>
+  <span><span class="deva verse-first">न प्रमादादनर्थोऽन्यो ज्ञानिनः स्वस्वरूपतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-323.html">
+  <span class="verse-num">Verse 323</span>
+  <span><span class="deva verse-first">विषयाभिमुखं दृष्ट्वा विद्वांसमपि विस्मृतिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-324.html">
+  <span class="verse-num">Verse 324</span>
+  <span><span class="deva verse-first">यथापकृष्टं शैवालं क्षणमात्रं न तिष्ठति ।</span></span>
+</a>
+<a class="verse-link" href="verse-325.html">
+  <span class="verse-num">Verse 325</span>
+  <span><span class="deva verse-first">लक्ष्यच्युतं चेद्यदि चित्तमीषद्</span></span>
+</a>
+<a class="verse-link" href="verse-326.html">
+  <span class="verse-num">Verse 326</span>
+  <span><span class="deva verse-first">विषयेष्वाविशच्चेतः संकल्पयति तद्गुणान् ।</span></span>
+</a>
+<a class="verse-link" href="verse-327.html">
+  <span class="verse-num">Verse 327</span>
+  <span><span class="deva verse-first">अतः प्रमादान्न परोऽस्ति मृत्यु-</span></span>
+</a>
+<a class="verse-link" href="verse-328.html">
+  <span class="verse-num">Verse 328</span>
+  <span><span class="deva verse-first">ततः स्वरूपविभ्रंशो विभ्रष्टस्तु पतत्यधः ।</span></span>
+</a>
+<a class="verse-link" href="verse-329.html">
+  <span class="verse-num">Verse 329</span>
+  <span><span class="deva verse-first">संकल्पं वर्जयेत्तस्मात्सर्वानर्थस्य कारणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-330.html">
+  <span class="verse-num">Verse 330</span>
+  <span><span class="deva verse-first">यदा कदा वापि विपश्चिदेष</span></span>
+</a>
+<a class="verse-link" href="verse-331.html">
+  <span class="verse-num">Verse 331</span>
+  <span><span class="deva verse-first">श्रुतिस्मृतिन्यायशतैर्निषिद्धे</span></span>
+</a>
+<a class="verse-link" href="verse-332.html">
+  <span class="verse-num">Verse 332</span>
+  <span><span class="deva verse-first">सत्याभिसंधानरतो विमुक्तो</span></span>
+</a>
+<a class="verse-link" href="verse-333.html">
+  <span class="verse-num">Verse 333</span>
+  <span><span class="deva verse-first">यतिरसदनुसन्धिं बन्धहेतुं विहाय</span></span>
+</a>
+<a class="verse-link" href="verse-334.html">
+  <span class="verse-num">Verse 334</span>
+  <span><span class="deva verse-first">बाह्यानुसन्धिः परिवर्धयेत्फलं</span></span>
+</a>
+<a class="verse-link" href="verse-335.html">
+  <span class="verse-num">Verse 335</span>
+  <span><span class="deva verse-first">बाह्ये निरुद्धे मनसः प्रसन्नता</span></span>
+</a>
+<a class="verse-link" href="verse-336.html">
+  <span class="verse-num">Verse 336</span>
+  <span><span class="deva verse-first">कः पण्डितः सन्सदसद्विवेकी</span></span>
+</a>
+<a class="verse-link" href="verse-337.html">
+  <span class="verse-num">Verse 337</span>
+  <span><span class="deva verse-first">देहादिसंसक्तिमतो न मुक्ति-</span></span>
+</a>
+<a class="verse-link" href="verse-338.html">
+  <span class="verse-num">Verse 338</span>
+  <span><span class="deva verse-first">अन्तर्बहिः स्वं स्थिरजङ्गमेषु</span></span>
+</a>
+<a class="verse-link" href="verse-339.html">
+  <span class="verse-num">Verse 339</span>
+  <span><span class="deva verse-first">सर्वात्मना बन्धविमुक्तिहेतुः</span></span>
+</a>
+<a class="verse-link" href="verse-340.html">
+  <span class="verse-num">Verse 340</span>
+  <span><span class="deva verse-first">दृश्यस्याग्रहणं कथं नु घटते देहात्मना तिष्ठतो</span></span>
+</a>
+<a class="verse-link" href="verse-341.html">
+  <span class="verse-num">Verse 341</span>
+  <span><span class="deva verse-first">सर्वात्मसिद्धये भिक्षोः कृतश्रवणकर्मणः ।</span></span>
+</a>
+<a class="verse-link" href="verse-342.html">
+  <span class="verse-num">Verse 342</span>
+  <span><span class="deva verse-first">आरूढशक्तेरहमो विनाशः</span></span>
+</a>
+<a class="verse-link" href="verse-343.html">
+  <span class="verse-num">Verse 343</span>
+  <span><span class="deva verse-first">अहंबुद्ध्यैव मोहिन्या योजयित्वाऽऽवृतेर्बलात् ।</span></span>
+</a>
+<a class="verse-link" href="verse-344.html">
+  <span class="verse-num">Verse 344</span>
+  <span><span class="deva verse-first">विक्षेपशक्तिविजयो विषमो विधातुं</span></span>
+</a>
+<a class="verse-link" href="verse-345.html">
+  <span class="verse-num">Verse 345</span>
+  <span><span class="deva verse-first">सम्यग्विवेकः स्फुटबोधजन्यो</span></span>
+</a>
+<a class="verse-link" href="verse-346.html">
+  <span class="verse-num">Verse 346</span>
+  <span><span class="deva verse-first">परावरैकत्वविवेकवह्नि-</span></span>
+</a>
+<a class="verse-link" href="verse-347.html">
+  <span class="verse-num">Verse 347</span>
+  <span><span class="deva verse-first">आवरणस्य निवृत्तिर्भवति हि सम्यक्पदार्थदर्शनतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-348.html">
+  <span class="verse-num">Verse 348</span>
+  <span><span class="deva verse-first">एतत्त्रितयं दृष्टं सम्यग्रज्जुस्वरूपविज्ञानात् ।</span></span>
+</a>
+<a class="verse-link" href="verse-349.html">
+  <span class="verse-num">Verse 349</span>
+  <span><span class="deva verse-first">अयोऽग्नियोगादिव सत्समन्वयान्</span></span>
+</a>
+<a class="verse-link" href="verse-350.html">
+  <span class="verse-num">Verse 350</span>
+  <span><span class="deva verse-first">ततो विकाराः प्रकृतेरहंमुखा</span></span>
+</a>
+<a class="verse-link" href="verse-351.html">
+  <span class="verse-num">Verse 351</span>
+  <span><span class="deva verse-first">नित्याद्वयाखण्डचिदेकरूपो</span></span>
+</a>
+<a class="verse-link" href="verse-352.html">
+  <span class="verse-num">Verse 352</span>
+  <span><span class="deva verse-first">इत्थं विपश्चित्सदसद्विभज्य</span></span>
+</a>
+<a class="verse-link" href="verse-353.html">
+  <span class="verse-num">Verse 353</span>
+  <span><span class="deva verse-first">अज्ञानहृदयग्रन्थेर्निःशेषविलयस्तदा ।</span></span>
+</a>
+<a class="verse-link" href="verse-354.html">
+  <span class="verse-num">Verse 354</span>
+  <span><span class="deva verse-first">त्वमहमिदमितीयं कल्पना बुद्धिदोषात्</span></span>
+</a>
+<a class="verse-link" href="verse-355.html">
+  <span class="verse-num">Verse 355</span>
+  <span><span class="deva verse-first">शान्तो दान्तः परमुपरतः क्षान्तियुक्तः समाधिं</span></span>
+</a>
+<a class="verse-link" href="verse-356.html">
+  <span class="verse-num">Verse 356</span>
+  <span><span class="deva verse-first">समाहिता ये प्रविलाप्य बाह्यं</span></span>
+</a>
+<a class="verse-link" href="verse-357.html">
+  <span class="verse-num">Verse 357</span>
+  <span><span class="deva verse-first">उपाधिभेदात्स्वयमेव भिद्यते</span></span>
+</a>
+<a class="verse-link" href="verse-358.html">
+  <span class="verse-num">Verse 358</span>
+  <span><span class="deva verse-first">सति सक्तो नरो याति सद्भावं ह्येकनिष्ठया ।</span></span>
+</a>
+<a class="verse-link" href="verse-359.html">
+  <span class="verse-num">Verse 359</span>
+  <span><span class="deva verse-first">क्रियान्तरासक्तिमपास्य कीटको</span></span>
+</a>
+<a class="verse-link" href="verse-360.html">
+  <span class="verse-num">Verse 360</span>
+  <span><span class="deva verse-first">अतीव सूक्ष्मं परमात्मतत्त्वं</span></span>
+</a>
+<a class="verse-link" href="verse-361.html">
+  <span class="verse-num">Verse 361</span>
+  <span><span class="deva verse-first">यथा सुवर्णं पुटपाकशोधितं</span></span>
+</a>
+<a class="verse-link" href="verse-362.html">
+  <span class="verse-num">Verse 362</span>
+  <span><span class="deva verse-first">निरन्तराभ्यासवशात्तदित्थं</span></span>
+</a>
+<a class="verse-link" href="verse-363.html">
+  <span class="verse-num">Verse 363</span>
+  <span><span class="deva verse-first">समाधिनानेन समस्तवासना-</span></span>
+</a>
+<a class="verse-link" href="verse-364.html">
+  <span class="verse-num">Verse 364</span>
+  <span><span class="deva verse-first">श्रुतेः शतगुणं विद्यान्मननं मननादपि ।</span></span>
+</a>
+<a class="verse-link" href="verse-365.html">
+  <span class="verse-num">Verse 365</span>
+  <span><span class="deva verse-first">निर्विकल्पकसमाधिना स्फुटं</span></span>
+</a>
+<a class="verse-link" href="verse-366.html">
+  <span class="verse-num">Verse 366</span>
+  <span><span class="deva verse-first">अतः समाधत्स्व यतेन्द्रियः सन्</span></span>
+</a>
+<a class="verse-link" href="verse-367.html">
+  <span class="verse-num">Verse 367</span>
+  <span><span class="deva verse-first">योगस्य प्रथमद्वारं वाङ्निरोधो ऽपरिग्रहः ।</span></span>
+</a>
+<a class="verse-link" href="verse-368.html">
+  <span class="verse-num">Verse 368</span>
+  <span><span class="deva verse-first">एकान्तस्थितिरिन्द्रियोपरमणे हेतुर्दमश्चेतसः</span></span>
+</a>
+<a class="verse-link" href="verse-369.html">
+  <span class="verse-num">Verse 369</span>
+  <span><span class="deva verse-first">वाचं नियच्छात्मनि तं नियच्छ</span></span>
+</a>
+<a class="verse-link" href="verse-370.html">
+  <span class="verse-num">Verse 370</span>
+  <span><span class="deva verse-first">देहप्राणेन्द्रियमनोबुद्ध्यादिभिरुपाधिभिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-371.html">
+  <span class="verse-num">Verse 371</span>
+  <span><span class="deva verse-first">तन्निवृत्त्या मुनेः सम्यक् सर्वोपरमणं सुखम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-372.html">
+  <span class="verse-num">Verse 372</span>
+  <span><span class="deva verse-first">अन्तस्त्यागो बहिस्त्यागो विरक्तस्यैव युज्यते ।</span></span>
+</a>
+<a class="verse-link" href="verse-373.html">
+  <span class="verse-num">Verse 373</span>
+  <span><span class="deva verse-first">बहिस्तु विषयैः सङ्गं तथान्तरहमादिभिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-374.html">
+  <span class="verse-num">Verse 374</span>
+  <span><span class="deva verse-first">वैराग्यबोधौ पुरुषस्य पक्षिवत्</span></span>
+</a>
+<a class="verse-link" href="verse-375.html">
+  <span class="verse-num">Verse 375</span>
+  <span><span class="deva verse-first">अत्यन्तवैराग्यवतः समाधिः</span></span>
+</a>
+<a class="verse-link" href="verse-376.html">
+  <span class="verse-num">Verse 376</span>
+  <span><span class="deva verse-first">वैराग्यान्न परं सुखस्य जनकं पश्यामि वश्यात्मनः</span></span>
+</a>
+<a class="verse-link" href="verse-377.html">
+  <span class="verse-num">Verse 377</span>
+  <span><span class="deva verse-first">आशां छिन्द्धि विषोपमेषु विषयेष्वेषैव मृत्योः कृतिः</span></span>
+</a>
+<a class="verse-link" href="verse-378.html">
+  <span class="verse-num">Verse 378</span>
+  <span><span class="deva verse-first">लक्ष्ये ब्रह्मणि मानसं दृढतरं संस्थाप्य बाह्येन्द्रियं</span></span>
+</a>
+<a class="verse-link" href="verse-379.html">
+  <span class="verse-num">Verse 379</span>
+  <span><span class="deva verse-first">अनात्मचिन्तनं त्यक्त्वा कश्मलं दुःखकारणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-380.html">
+  <span class="verse-num">Verse 380</span>
+  <span><span class="deva verse-first">एष स्वयंज्योतिरशेषसाक्षी</span></span>
+</a>
+<a class="verse-link" href="verse-381.html">
+  <span class="verse-num">Verse 381</span>
+  <span><span class="deva verse-first">एतमच्छिन्नया वृत्त्या प्रत्ययान्तरशून्यया ।</span></span>
+</a>
+<a class="verse-link" href="verse-382.html">
+  <span class="verse-num">Verse 382</span>
+  <span><span class="deva verse-first">अत्रात्मत्वं दृढीकुर्वन्नहमादिषु संत्यजन् ।</span></span>
+</a>
+<a class="verse-link" href="verse-383.html">
+  <span class="verse-num">Verse 383</span>
+  <span><span class="deva verse-first">विशुद्धमन्तःकरणं स्वरूपे</span></span>
+</a>
+<a class="verse-link" href="verse-384.html">
+  <span class="verse-num">Verse 384</span>
+  <span><span class="deva verse-first">देहेन्द्रियप्राणमनोऽहमादिभिः</span></span>
+</a>
+<a class="verse-link" href="verse-385.html">
+  <span class="verse-num">Verse 385</span>
+  <span><span class="deva verse-first">घटकलशकुसूलसूचिमुख्यै-</span></span>
+</a>
+<a class="verse-link" href="verse-386.html">
+  <span class="verse-num">Verse 386</span>
+  <span><span class="deva verse-first">ब्रह्मादिस्तम्बपर्यन्ता मृषामात्रा उपाधयः ।</span></span>
+</a>
+<a class="verse-link" href="verse-387.html">
+  <span class="verse-num">Verse 387</span>
+  <span><span class="deva verse-first">यत्र भ्रान्त्या कल्पितं तद्विवेके</span></span>
+</a>
+<a class="verse-link" href="verse-388.html">
+  <span class="verse-num">Verse 388</span>
+  <span><span class="deva verse-first">स्वयं ब्रह्मा स्वयं विष्णुः स्वयमिन्द्रः स्वयं शिवः ।</span></span>
+</a>
+<a class="verse-link" href="verse-389.html">
+  <span class="verse-num">Verse 389</span>
+  <span><span class="deva verse-first">अन्तः स्वयं चापि बहिः स्वयं च</span></span>
+</a>
+<a class="verse-link" href="verse-390.html">
+  <span class="verse-num">Verse 390</span>
+  <span><span class="deva verse-first">तरङ्गफेनभ्रमबुद्बुदादि</span></span>
+</a>
+<a class="verse-link" href="verse-391.html">
+  <span class="verse-num">Verse 391</span>
+  <span><span class="deva verse-first">सदेवेदं सर्वं जगदवगतं वाङ्मनसयोः</span></span>
+</a>
+<a class="verse-link" href="verse-392.html">
+  <span class="verse-num">Verse 392</span>
+  <span><span class="deva verse-first">क्रियासमभिहारेण यत्र नान्यदिति श्रुतिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-393.html">
+  <span class="verse-num">Verse 393</span>
+  <span><span class="deva verse-first">आकाशवन्निर्मलनिर्विकल्पं</span></span>
+</a>
+<a class="verse-link" href="verse-394.html">
+  <span class="verse-num">Verse 394</span>
+  <span><span class="deva verse-first">वक्तव्यं किमु विद्यतेऽत्र बहुधा ब्रह्मैव जीवः स्वयं</span></span>
+</a>
+<a class="verse-link" href="verse-395.html">
+  <span class="verse-num">Verse 395</span>
+  <span><span class="deva verse-first">जहि मलमयकोशेऽहंधियोत्थापिताशां</span></span>
+</a>
+<a class="verse-link" href="verse-396.html">
+  <span class="verse-num">Verse 396</span>
+  <span><span class="deva verse-first">शवाकारं यावद्भजति मनुजस्तावदशुचिः</span></span>
+</a>
+<a class="verse-link" href="verse-397.html">
+  <span class="verse-num">Verse 397</span>
+  <span><span class="deva verse-first">स्वात्मन्यारोपिताशेषाभासवस्तुनिरासतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-398.html">
+  <span class="verse-num">Verse 398</span>
+  <span><span class="deva verse-first">समाहितायां सति चित्तवृत्तौ</span></span>
+</a>
+<a class="verse-link" href="verse-399.html">
+  <span class="verse-num">Verse 399</span>
+  <span><span class="deva verse-first">असत्कल्पो विकल्पोऽयं विश्वमित्येकवस्तुनि ।</span></span>
+</a>
+<a class="verse-link" href="verse-400.html">
+  <span class="verse-num">Verse 400</span>
+  <span><span class="deva verse-first">द्रष्टृदर्शनदृश्यादिभावशून्यैकवस्तुनि ।</span></span>
+</a>
+<a class="verse-link" href="verse-401.html">
+  <span class="verse-num">Verse 401</span>
+  <span><span class="deva verse-first">कल्पार्णव इवात्यन्तपरिपूर्णैकवस्तुनि ।</span></span>
+</a>
+<a class="verse-link" href="verse-402.html">
+  <span class="verse-num">Verse 402</span>
+  <span><span class="deva verse-first">तेजसीव तमो यत्र प्रलीनं भ्रान्तिकारणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-403.html">
+  <span class="verse-num">Verse 403</span>
+  <span><span class="deva verse-first">एकात्मके परे तत्त्वे भेदवार्ता कथं वसेत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-404.html">
+  <span class="verse-num">Verse 404</span>
+  <span><span class="deva verse-first">न ह्यस्ति विश्वं परतत्त्वबोधात्</span></span>
+</a>
+<a class="verse-link" href="verse-405.html">
+  <span class="verse-num">Verse 405</span>
+  <span><span class="deva verse-first">मायामात्रमिदं द्वैतमद्वैतं परमार्थतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-406.html">
+  <span class="verse-num">Verse 406</span>
+  <span><span class="deva verse-first">अनन्यत्वमधिष्ठानादारोप्यस्य निरीक्षितम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-407.html">
+  <span class="verse-num">Verse 407</span>
+  <span><span class="deva verse-first">चित्तमूलो विकल्पोऽयं चित्ताभावे न कश्चन ।</span></span>
+</a>
+<a class="verse-link" href="verse-408.html">
+  <span class="verse-num">Verse 408</span>
+  <span><span class="deva verse-first">किमपि सततबोधं केवलानन्दरूपं</span></span>
+</a>
+<a class="verse-link" href="verse-409.html">
+  <span class="verse-num">Verse 409</span>
+  <span><span class="deva verse-first">प्रकृतिविकृतिशून्यं भावनातीतभावं</span></span>
+</a>
+<a class="verse-link" href="verse-410.html">
+  <span class="verse-num">Verse 410</span>
+  <span><span class="deva verse-first">अजरममरमस्ताभाववस्तुस्वरूपं</span></span>
+</a>
+<a class="verse-link" href="verse-411.html">
+  <span class="verse-num">Verse 411</span>
+  <span><span class="deva verse-first">समाहितान्तःकरणः स्वरूपे</span></span>
+</a>
+<a class="verse-link" href="verse-412.html">
+  <span class="verse-num">Verse 412</span>
+  <span><span class="deva verse-first">सर्वोपाधिविनिर्मुक्तं सच्चिदानन्दमद्वयम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-413.html">
+  <span class="verse-num">Verse 413</span>
+  <span><span class="deva verse-first">छायेव पुंसः परिदृश्यमानम्</span></span>
+</a>
+<a class="verse-link" href="verse-414.html">
+  <span class="verse-num">Verse 414</span>
+  <span><span class="deva verse-first">सततविमलबोधानन्दरूपं समेत्य</span></span>
+</a>
+<a class="verse-link" href="verse-415.html">
+  <span class="verse-num">Verse 415</span>
+  <span><span class="deva verse-first">समूलमेतत्परिदाह्य वह्नौ</span></span>
+</a>
+<a class="verse-link" href="verse-416.html">
+  <span class="verse-num">Verse 416</span>
+  <span><span class="deva verse-first">प्रारब्धसूत्रग्रथितं शरीरं</span></span>
+</a>
+<a class="verse-link" href="verse-417.html">
+  <span class="verse-num">Verse 417</span>
+  <span><span class="deva verse-first">अखण्डानन्दमात्मानं विज्ञाय स्वस्वरूपतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-418.html">
+  <span class="verse-num">Verse 418</span>
+  <span><span class="deva verse-first">संसिद्धस्य फलं त्वेतज्जीवन्मुक्तस्य योगिनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-419.html">
+  <span class="verse-num">Verse 419</span>
+  <span><span class="deva verse-first">वैराग्यस्य फलं बोधो बोधस्योपरतिः फलम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-420.html">
+  <span class="verse-num">Verse 420</span>
+  <span><span class="deva verse-first">यद्युत्तरोत्तराभावः पूर्वपूर्वं तु निष्फलम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-421.html">
+  <span class="verse-num">Verse 421</span>
+  <span><span class="deva verse-first">दृष्टदुःखेष्वनुद्वेगो विद्यायाः प्रस्तुतं फलम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-422.html">
+  <span class="verse-num">Verse 422</span>
+  <span><span class="deva verse-first">विद्याफलं स्यादसतो निवृत्तिः</span></span>
+</a>
+<a class="verse-link" href="verse-423.html">
+  <span class="verse-num">Verse 423</span>
+  <span><span class="deva verse-first">अज्ञानहृदयग्रन्थेर्विनाशो यद्यशेषतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-424.html">
+  <span class="verse-num">Verse 424</span>
+  <span><span class="deva verse-first">वासनानुदयो भोग्ये वैराग्यस्य तदावधिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-425.html">
+  <span class="verse-num">Verse 425</span>
+  <span><span class="deva verse-first">ब्रह्माकारतया सदा स्थिततया निर्मुक्तबाह्यार्थधी-</span></span>
+</a>
+<a class="verse-link" href="verse-426.html">
+  <span class="verse-num">Verse 426</span>
+  <span><span class="deva verse-first">स्थितप्रज्ञो यतिरयं यः सदानन्दमश्नुते ।</span></span>
+</a>
+<a class="verse-link" href="verse-427.html">
+  <span class="verse-num">Verse 427</span>
+  <span><span class="deva verse-first">ब्रह्मात्मनोः शोधितयोरेकभावावगाहिनी ।</span></span>
+</a>
+<a class="verse-link" href="verse-428.html">
+  <span class="verse-num">Verse 428</span>
+  <span><span class="deva verse-first">यस्य स्थिता भवेत्प्रज्ञा यस्यानन्दो निरन्तरः ।</span></span>
+</a>
+<a class="verse-link" href="verse-429.html">
+  <span class="verse-num">Verse 429</span>
+  <span><span class="deva verse-first">लीनधीरपि जागर्ति जाग्रद्धर्मविवर्जितः ।</span></span>
+</a>
+<a class="verse-link" href="verse-430.html">
+  <span class="verse-num">Verse 430</span>
+  <span><span class="deva verse-first">शान्तसंसारकलनः कलावानपि निष्कलः ।</span></span>
+</a>
+<a class="verse-link" href="verse-431.html">
+  <span class="verse-num">Verse 431</span>
+  <span><span class="deva verse-first">वर्तमानेऽपि देहेऽस्मिञ्छायावदनुवर्तिनि ।</span></span>
+</a>
+<a class="verse-link" href="verse-432.html">
+  <span class="verse-num">Verse 432</span>
+  <span><span class="deva verse-first">अतीताननुसन्धानं भविष्यदविचारणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-433.html">
+  <span class="verse-num">Verse 433</span>
+  <span><span class="deva verse-first">गुणदोषविशिष्टेऽस्मिन्स्वभावेन विलक्षणे ।</span></span>
+</a>
+<a class="verse-link" href="verse-434.html">
+  <span class="verse-num">Verse 434</span>
+  <span><span class="deva verse-first">इष्टानिष्टार्थसम्प्राप्तौ समदर्शितयात्मनि ।</span></span>
+</a>
+<a class="verse-link" href="verse-435.html">
+  <span class="verse-num">Verse 435</span>
+  <span><span class="deva verse-first">ब्रह्मानन्दरसास्वादासक्तचित्ततया यतेः ।</span></span>
+</a>
+<a class="verse-link" href="verse-436.html">
+  <span class="verse-num">Verse 436</span>
+  <span><span class="deva verse-first">देहेन्द्रियादौ कर्तव्ये ममाहंभाववर्जितः ।</span></span>
+</a>
+<a class="verse-link" href="verse-437.html">
+  <span class="verse-num">Verse 437</span>
+  <span><span class="deva verse-first">विज्ञात आत्मनो यस्य ब्रह्मभावः श्रुतेर्बलात् ।</span></span>
+</a>
+<a class="verse-link" href="verse-438.html">
+  <span class="verse-num">Verse 438</span>
+  <span><span class="deva verse-first">देहेन्द्रियेष्वहंभाव इदंभावस्तदन्यके ।</span></span>
+</a>
+<a class="verse-link" href="verse-439.html">
+  <span class="verse-num">Verse 439</span>
+  <span><span class="deva verse-first">न प्रत्यग्ब्रह्मणोर्भेदं कदापि ब्रह्मसर्गयोः ।</span></span>
+</a>
+<a class="verse-link" href="verse-440.html">
+  <span class="verse-num">Verse 440</span>
+  <span><span class="deva verse-first">साधुभिः पूज्यमानेऽस्मिन्पीड्यमानेऽपि दुर्जनैः ।</span></span>
+</a>
+<a class="verse-link" href="verse-441.html">
+  <span class="verse-num">Verse 441</span>
+  <span><span class="deva verse-first">यत्र प्रविष्टा विषयाः परेरिता</span></span>
+</a>
+<a class="verse-link" href="verse-442.html">
+  <span class="verse-num">Verse 442</span>
+  <span><span class="deva verse-first">विज्ञातब्रह्मतत्त्वस्य यथापूर्वं न संसृतिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-443.html">
+  <span class="verse-num">Verse 443</span>
+  <span><span class="deva verse-first">प्राचीनवासनावेगादसौ संसरतीति चेत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-444.html">
+  <span class="verse-num">Verse 444</span>
+  <span><span class="deva verse-first">अत्यन्तकामुकस्यापि वृत्तिः कुण्ठति मातरि ।</span></span>
+</a>
+<a class="verse-link" href="verse-445.html">
+  <span class="verse-num">Verse 445</span>
+  <span><span class="deva verse-first">निदिध्यासनशीलस्य बाह्यप्रत्यय ईक्ष्यते ।</span></span>
+</a>
+<a class="verse-link" href="verse-446.html">
+  <span class="verse-num">Verse 446</span>
+  <span><span class="deva verse-first">सुखाद्यनुभवो यावत्तावत्प्रारब्धमिष्यते ।</span></span>
+</a>
+<a class="verse-link" href="verse-447.html">
+  <span class="verse-num">Verse 447</span>
+  <span><span class="deva verse-first">अहं ब्रह्मेति विज्ञानात्कल्पकोटिशतार्जितम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-448.html">
+  <span class="verse-num">Verse 448</span>
+  <span><span class="deva verse-first">यत्कृतं स्वप्नवेलायां पुण्यं वा पापमुल्बणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-449.html">
+  <span class="verse-num">Verse 449</span>
+  <span><span class="deva verse-first">स्वमसङ्गमुदासीनं परिज्ञाय नभो यथा ।</span></span>
+</a>
+<a class="verse-link" href="verse-450.html">
+  <span class="verse-num">Verse 450</span>
+  <span><span class="deva verse-first">न नभो घटयोगेन सुरागन्धेन लिप्यते ।</span></span>
+</a>
+<a class="verse-link" href="verse-451.html">
+  <span class="verse-num">Verse 451</span>
+  <span><span class="deva verse-first">ज्ञानोदयात्पुरारब्धं कर्म ज्ञानान्न नश्यति ।</span></span>
+</a>
+<a class="verse-link" href="verse-452.html">
+  <span class="verse-num">Verse 452</span>
+  <span><span class="deva verse-first">व्याघ्रबुद्ध्या विनिर्मुक्तो बाणः पश्चात्तु गोमतौ ।</span></span>
+</a>
+<a class="verse-link" href="verse-453.html">
+  <span class="verse-num">Verse 453</span>
+  <span><span class="deva verse-first">प्रारब्धं बलवत्तरं खलु विदां भोगेन तस्य क्षयः</span></span>
+</a>
+<a class="verse-link" href="verse-454.html">
+  <span class="verse-num">Verse 454</span>
+  <span><span class="deva verse-first">उपाधितादात्म्यविहीनकेवल-</span></span>
+</a>
+<a class="verse-link" href="verse-455.html">
+  <span class="verse-num">Verse 455</span>
+  <span><span class="deva verse-first">न हि प्रबुद्धः प्रतिभासदेहे</span></span>
+</a>
+<a class="verse-link" href="verse-456.html">
+  <span class="verse-num">Verse 456</span>
+  <span><span class="deva verse-first">न तस्य मिथ्यार्थसमर्थनेच्छा</span></span>
+</a>
+<a class="verse-link" href="verse-457.html">
+  <span class="verse-num">Verse 457</span>
+  <span><span class="deva verse-first">तद्वत्परे ब्रह्मणि वर्तमानः</span></span>
+</a>
+<a class="verse-link" href="verse-458.html">
+  <span class="verse-num">Verse 458</span>
+  <span><span class="deva verse-first">कर्मणा निर्मितो देहः प्रारब्धं तस्य कल्प्यताम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-459.html">
+  <span class="verse-num">Verse 459</span>
+  <span><span class="deva verse-first">अजो नित्यः शाश्वत इति ब्रूते श्रुतिरमोघवाक् ।</span></span>
+</a>
+<a class="verse-link" href="verse-460.html">
+  <span class="verse-num">Verse 460</span>
+  <span><span class="deva verse-first">प्रारब्धं सिध्यति तदा यदा देहात्मना स्थितिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-461.html">
+  <span class="verse-num">Verse 461</span>
+  <span><span class="deva verse-first">शरीरस्यापि प्रारब्धकल्पना भ्रान्तिर् एव हि ।</span></span>
+</a>
+<a class="verse-link" href="verse-462.html">
+  <span class="verse-num">Verse 462</span>
+  <span><span class="deva verse-first">ज्ञानेनाज्ञानकार्यस्य समूलस्य लयो यदि ।</span></span>
+</a>
+<a class="verse-link" href="verse-463.html">
+  <span class="verse-num">Verse 463</span>
+  <span><span class="deva verse-first">समाधातुं बाह्यदृष्ट्या प्रारब्धं वदति श्रुतिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-464.html">
+  <span class="verse-num">Verse 464</span>
+  <span><span class="deva verse-first">परिपूर्णमनाद्यन्तमप्रमेयमविक्रियम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-465.html">
+  <span class="verse-num">Verse 465</span>
+  <span><span class="deva verse-first">सद्घनं चिद्घनं नित्यमानन्दघनमक्रियम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-466.html">
+  <span class="verse-num">Verse 466</span>
+  <span><span class="deva verse-first">प्रत्यगेकरसं पूर्णमनन्तं सर्वतोमुखम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-467.html">
+  <span class="verse-num">Verse 467</span>
+  <span><span class="deva verse-first">अहेयमनुपादेयमनादेयमनाश्रयम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-468.html">
+  <span class="verse-num">Verse 468</span>
+  <span><span class="deva verse-first">निर्गुणं निष्कलं सूक्ष्मं निर्विकल्पं निरञ्जनम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-469.html">
+  <span class="verse-num">Verse 469</span>
+  <span><span class="deva verse-first">अनिरूप्य स्वरूपं यन् मनोवाचाम् अगोचरम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-470.html">
+  <span class="verse-num">Verse 470</span>
+  <span><span class="deva verse-first">सत्समृद्धं स्वतःसिद्धं शुद्धं बुद्धम् अनीदृशम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-471.html">
+  <span class="verse-num">Verse 471</span>
+  <span><span class="deva verse-first">निरस्तरागा विनिरस्तभोगाः</span></span>
+</a>
+<a class="verse-link" href="verse-472.html">
+  <span class="verse-num">Verse 472</span>
+  <span><span class="deva verse-first">भवान् अपीदं परतत्त्वम् आत्मनः</span></span>
+</a>
+<a class="verse-link" href="verse-473.html">
+  <span class="verse-num">Verse 473</span>
+  <span><span class="deva verse-first">समाधिना साधुविनिश्चलात्मना</span></span>
+</a>
+<a class="verse-link" href="verse-474.html">
+  <span class="verse-num">Verse 474</span>
+  <span><span class="deva verse-first">स्वस्याविद्याबन्धसंबन्धमोक्षात्</span></span>
+</a>
+<a class="verse-link" href="verse-475.html">
+  <span class="verse-num">Verse 475</span>
+  <span><span class="deva verse-first">बन्धो मोक्षश् च तृप्तिश् च चिन्तारोग्यक्षुदादयः ।</span></span>
+</a>
+<a class="verse-link" href="verse-476.html">
+  <span class="verse-num">Verse 476</span>
+  <span><span class="deva verse-first">तटस्थिता बोधयन्ति गुरवः श्रुतयो यथा ।</span></span>
+</a>
+<a class="verse-link" href="verse-477.html">
+  <span class="verse-num">Verse 477</span>
+  <span><span class="deva verse-first">स्वानुभूत्या स्वयं ज्ञात्वा स्वम् आत्मानम् अखण्डितम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-478.html">
+  <span class="verse-num">Verse 478</span>
+  <span><span class="deva verse-first">वेदान्तसिद्धान्तनिरुक्तिर् एषा</span></span>
+</a>
+<a class="verse-link" href="verse-479.html">
+  <span class="verse-num">Verse 479</span>
+  <span><span class="deva verse-first">इति गुरुवचनाच् छ्रुतिप्रमाणात्</span></span>
+</a>
+<a class="verse-link" href="verse-480.html">
+  <span class="verse-num">Verse 480</span>
+  <span><span class="deva verse-first">किंचित् कालं समाधाय परे ब्रह्मणि मानसम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-481.html">
+  <span class="verse-num">Verse 481</span>
+  <span><span class="deva verse-first">बुद्धिर्विनष्टा गलिता प्रवृत्तिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-482.html">
+  <span class="verse-num">Verse 482</span>
+  <span><span class="deva verse-first">वाचा वक्तुमशक्यमेव मनसा मन्तुं न वा शक्यते ।</span></span>
+</a>
+<a class="verse-link" href="verse-483.html">
+  <span class="verse-num">Verse 483</span>
+  <span><span class="deva verse-first">क्व गतं केन वा नीतं कुत्र लीनमिदं जगत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-484.html">
+  <span class="verse-num">Verse 484</span>
+  <span><span class="deva verse-first">किं हेयं किमुपादेयं किमन्यत्किं विलक्षणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-485.html">
+  <span class="verse-num">Verse 485</span>
+  <span><span class="deva verse-first">न किंचिदत्र पश्यामि न शृणोमि न वेद्म्यहम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-486.html">
+  <span class="verse-num">Verse 486</span>
+  <span><span class="deva verse-first">नमो नमस्ते गुरवे महात्मने ।</span></span>
+</a>
+<a class="verse-link" href="verse-487.html">
+  <span class="verse-num">Verse 487</span>
+  <span><span class="deva verse-first">यत्कटाक्षशशिसान्द्रचन्द्रिका-</span></span>
+</a>
+<a class="verse-link" href="verse-488.html">
+  <span class="verse-num">Verse 488</span>
+  <span><span class="deva verse-first">धन्योऽहं कृतकृत्योऽहं विमुक्तोऽहं भवग्रहात् ।</span></span>
+</a>
+<a class="verse-link" href="verse-489.html">
+  <span class="verse-num">Verse 489</span>
+  <span><span class="deva verse-first">असङ्गोऽहमनङ्गोऽहमलिङ्गोऽहमभङ्गुरः ।</span></span>
+</a>
+<a class="verse-link" href="verse-490.html">
+  <span class="verse-num">Verse 490</span>
+  <span><span class="deva verse-first">अकर्ताहमभोक्ताहमविकारोऽहमक्रियः ।</span></span>
+</a>
+<a class="verse-link" href="verse-491.html">
+  <span class="verse-num">Verse 491</span>
+  <span><span class="deva verse-first">द्रष्टुः श्रोतुर्वक्तुः कर्तुर्भोक्तुर्विभिन्न एवाहम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-492.html">
+  <span class="verse-num">Verse 492</span>
+  <span><span class="deva verse-first">नाहमिदं नाहमदोऽप्युभयोरवभासकं परं शुद्धम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-493.html">
+  <span class="verse-num">Verse 493</span>
+  <span><span class="deva verse-first">निरुपममनादितत्त्वं त्वमहमिदमद इति कल्पनादूरम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-494.html">
+  <span class="verse-num">Verse 494</span>
+  <span><span class="deva verse-first">नारायणोऽहं नरकान्तकोऽहं ।</span></span>
+</a>
+<a class="verse-link" href="verse-495.html">
+  <span class="verse-num">Verse 495</span>
+  <span><span class="deva verse-first">सर्वेषु भूतेष्वहमेव संस्थितो ।</span></span>
+</a>
+<a class="verse-link" href="verse-496.html">
+  <span class="verse-num">Verse 496</span>
+  <span><span class="deva verse-first">मय्यखण्डसुखाम्भोधौ बहुधा विश्ववीचयः ।</span></span>
+</a>
+<a class="verse-link" href="verse-497.html">
+  <span class="verse-num">Verse 497</span>
+  <span><span class="deva verse-first">स्थूलादिभावा मयि कल्पिता भ्रमाद् ।</span></span>
+</a>
+<a class="verse-link" href="verse-498.html">
+  <span class="verse-num">Verse 498</span>
+  <span><span class="deva verse-first">आरोपितं नाश्रयदूषकं भवेत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-499.html">
+  <span class="verse-num">Verse 499</span>
+  <span><span class="deva verse-first">आकाशवल्लेपविदूरगोऽहम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-500.html">
+  <span class="verse-num">Verse 500</span>
+  <span><span class="deva verse-first">न मे देहेन संबन्धो मेघेनेव विहायसः ।</span></span>
+</a>
+<a class="verse-link" href="verse-501.html">
+  <span class="verse-num">Verse 501</span>
+  <span><span class="deva verse-first">उपाधिरायाति स एव गच्छति</span></span>
+</a>
+<a class="verse-link" href="verse-502.html">
+  <span class="verse-num">Verse 502</span>
+  <span><span class="deva verse-first">न मे प्रवृत्तिर्न च मे निवृत्तिः</span></span>
+</a>
+<a class="verse-link" href="verse-503.html">
+  <span class="verse-num">Verse 503</span>
+  <span><span class="deva verse-first">पुण्यानि पापानि निरिन्द्रियस्य</span></span>
+</a>
+<a class="verse-link" href="verse-504.html">
+  <span class="verse-num">Verse 504</span>
+  <span><span class="deva verse-first">छायया स्पृष्टमुष्णं वा शीतं वा सुष्ठु दुष्ठु वा ।</span></span>
+</a>
+<a class="verse-link" href="verse-505.html">
+  <span class="verse-num">Verse 505</span>
+  <span><span class="deva verse-first">न साक्षिणं साक्ष्यधर्माः संस्पृशन्ति विलक्षणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-506.html">
+  <span class="verse-num">Verse 506</span>
+  <span><span class="deva verse-first">रवेर्यथा कर्मणि साक्षिभावो</span></span>
+</a>
+<a class="verse-link" href="verse-507.html">
+  <span class="verse-num">Verse 507</span>
+  <span><span class="deva verse-first">कर्तापि वा कारयितापि नाहं</span></span>
+</a>
+<a class="verse-link" href="verse-508.html">
+  <span class="verse-num">Verse 508</span>
+  <span><span class="deva verse-first">चलत्युपाधौ प्रतिबिम्बलौल्य-</span></span>
+</a>
+<a class="verse-link" href="verse-509.html">
+  <span class="verse-num">Verse 509</span>
+  <span><span class="deva verse-first">जले वापि स्थले वापि लुठत्वेष जडात्मकः ।</span></span>
+</a>
+<a class="verse-link" href="verse-510.html">
+  <span class="verse-num">Verse 510</span>
+  <span><span class="deva verse-first">कर्तृत्वभोक्तृत्वखलत्वमत्तता-</span></span>
+</a>
+<a class="verse-link" href="verse-511.html">
+  <span class="verse-num">Verse 511</span>
+  <span><span class="deva verse-first">सन्तु विकाराः प्रकृतेर्दशधा शतधा सहस्रधा वापि ।</span></span>
+</a>
+<a class="verse-link" href="verse-512.html">
+  <span class="verse-num">Verse 512</span>
+  <span><span class="deva verse-first">अव्यक्तादिस्थूलपर्यन्तमेत-</span></span>
+</a>
+<a class="verse-link" href="verse-513.html">
+  <span class="verse-num">Verse 513</span>
+  <span><span class="deva verse-first">सर्वाधारं सर्ववस्तुप्रकाशं</span></span>
+</a>
+<a class="verse-link" href="verse-514.html">
+  <span class="verse-num">Verse 514</span>
+  <span><span class="deva verse-first">यत्प्रत्यस्ताशेषमायाविशेषं</span></span>
+</a>
+<a class="verse-link" href="verse-515.html">
+  <span class="verse-num">Verse 515</span>
+  <span><span class="deva verse-first">निष्क्रियोऽस्म्यविकारोऽस्मि</span></span>
+</a>
+<a class="verse-link" href="verse-516.html">
+  <span class="verse-num">Verse 516</span>
+  <span><span class="deva verse-first">सर्वात्मकोऽहं सर्वोऽहं सर्वातीतोऽहमद्वयः ।</span></span>
+</a>
+<a class="verse-link" href="verse-517.html">
+  <span class="verse-num">Verse 517</span>
+  <span><span class="deva verse-first">स्वाराज्यसाम्राज्यविभूतिरेषा</span></span>
+</a>
+<a class="verse-link" href="verse-518.html">
+  <span class="verse-num">Verse 518</span>
+  <span><span class="deva verse-first">महास्वप्ने मायाकृतजनिजरामृत्युगहने</span></span>
+</a>
+<a class="verse-link" href="verse-519.html">
+  <span class="verse-num">Verse 519</span>
+  <span><span class="deva verse-first">नमस्तस्मै सदैकस्मै कस्मैचिन्महसे नमः ।</span></span>
+</a>
+<a class="verse-link" href="verse-520.html">
+  <span class="verse-num">Verse 520</span>
+  <span><span class="deva verse-first">इति नतमवलोक्य शिष्यवर्यं</span></span>
+</a>
+<a class="verse-link" href="verse-521.html">
+  <span class="verse-num">Verse 521</span>
+  <span><span class="deva verse-first">ब्रह्मप्रत्ययसन्ततिर्जगदतो ब्रह्मैव तत्सर्वतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-522.html">
+  <span class="verse-num">Verse 522</span>
+  <span><span class="deva verse-first">कस्तां परानन्दरसानुभूतिमुत्सृज्य शून्येषु रमेत विद्वान् ।</span></span>
+</a>
+<a class="verse-link" href="verse-523.html">
+  <span class="verse-num">Verse 523</span>
+  <span><span class="deva verse-first">असत्पदार्थानुभवेन किंचिन् न ह्यस्ति तृप्तिर्न च दुःखहानिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-524.html">
+  <span class="verse-num">Verse 524</span>
+  <span><span class="deva verse-first">स्वमेव सर्वथा पश्यन् मन्यमानः स्वमद्वयम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-525.html">
+  <span class="verse-num">Verse 525</span>
+  <span><span class="deva verse-first">अखण्डबोधात्मनि निर्विकल्पे विकल्पनं व्योम्नि पुरप्रकल्पनम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-526.html">
+  <span class="verse-num">Verse 526</span>
+  <span><span class="deva verse-first">तूष्णीमवस्था परमोपशान्तिर्बुद्धेरसत्कल्पविकल्पहेतोः ।</span></span>
+</a>
+<a class="verse-link" href="verse-527.html">
+  <span class="verse-num">Verse 527</span>
+  <span><span class="deva verse-first">नास्ति निर्वासनान्मौनात्परं सुखकृदुत्तमम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-528.html">
+  <span class="verse-num">Verse 528</span>
+  <span><span class="deva verse-first">गच्छंस्तिष्ठन्नुपविशञ्छयानो वान्यथापि वा ।</span></span>
+</a>
+<a class="verse-link" href="verse-529.html">
+  <span class="verse-num">Verse 529</span>
+  <span><span class="deva verse-first">न देशकालासनदिग्यमादिलक्ष्याद्यपेक्षाप्रतिबद्धवृत्तेः ।</span></span>
+</a>
+<a class="verse-link" href="verse-530.html">
+  <span class="verse-num">Verse 530</span>
+  <span><span class="deva verse-first">घटोऽयमिति विज्ञातुं नियमः कोऽन्ववेक्षते ।</span></span>
+</a>
+<a class="verse-link" href="verse-531.html">
+  <span class="verse-num">Verse 531</span>
+  <span><span class="deva verse-first">अयमात्मा नित्यसिद्धः प्रमाणे सति भासते ।</span></span>
+</a>
+<a class="verse-link" href="verse-532.html">
+  <span class="verse-num">Verse 532</span>
+  <span><span class="deva verse-first">देवदत्तोऽहमित्येतद् विज्ञानं निरपेक्षकम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-533.html">
+  <span class="verse-num">Verse 533</span>
+  <span><span class="deva verse-first">भानुनेव जगत्सर्वं भासते यस्य तेजसा ।</span></span>
+</a>
+<a class="verse-link" href="verse-534.html">
+  <span class="verse-num">Verse 534</span>
+  <span><span class="deva verse-first">वेदशास्त्रपुराणानि भूतानि सकलान्यपि ।</span></span>
+</a>
+<a class="verse-link" href="verse-535.html">
+  <span class="verse-num">Verse 535</span>
+  <span><span class="deva verse-first">एष स्वयंज्योतिरनन्तशक्तिरात्माप्रमेयः सकलानुभूतिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-536.html">
+  <span class="verse-num">Verse 536</span>
+  <span><span class="deva verse-first">न खिद्यते नो विषयैः प्रमोदते न सज्जते नापि विरज्यते च ।</span></span>
+</a>
+<a class="verse-link" href="verse-537.html">
+  <span class="verse-num">Verse 537</span>
+  <span><span class="deva verse-first">क्षुधां देहव्यथां त्यक्त्वा बालः क्रीडति वस्तुनि ।</span></span>
+</a>
+<a class="verse-link" href="verse-538.html">
+  <span class="verse-num">Verse 538</span>
+  <span><span class="deva verse-first">चिन्ताशून्यमदैन्यभैक्षमशनं पानं सरिद्वारिषु ।</span></span>
+</a>
+<a class="verse-link" href="verse-539.html">
+  <span class="verse-num">Verse 539</span>
+  <span><span class="deva verse-first">विमानमालम्ब्य शरीरमेतद् भुनक्त्यशेषान्विषयानुपस्थितान् ।</span></span>
+</a>
+<a class="verse-link" href="verse-540.html">
+  <span class="verse-num">Verse 540</span>
+  <span><span class="deva verse-first">दिगम्बरो वापि च साम्बरो वा त्वगम्बरो वापि चिदम्बरस्थः ।</span></span>
+</a>
+<a class="verse-link" href="verse-541.html">
+  <span class="verse-num">Verse 541</span>
+  <span><span class="deva verse-first">कामान्निष्कामरूपी सञ्चरत्येकचारो मुनिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-542.html">
+  <span class="verse-num">Verse 542</span>
+  <span><span class="deva verse-first">क्वचिन्मूढो विद्वान् क्वचिदपि महाराजविभवः</span></span>
+</a>
+<a class="verse-link" href="verse-543.html">
+  <span class="verse-num">Verse 543</span>
+  <span><span class="deva verse-first">निर्धनोऽपि सदा तुष्टोऽप्यसहायो महाबलः ।</span></span>
+</a>
+<a class="verse-link" href="verse-544.html">
+  <span class="verse-num">Verse 544</span>
+  <span><span class="deva verse-first">अपि कुर्वन्नकुर्वाणश्चाभोक्ता फलभोग्यपि ।</span></span>
+</a>
+<a class="verse-link" href="verse-545.html">
+  <span class="verse-num">Verse 545</span>
+  <span><span class="deva verse-first">अशरीरं सदा सन्तमिमं ब्रह्मविदं क्वचित् ।</span></span>
+</a>
+<a class="verse-link" href="verse-546.html">
+  <span class="verse-num">Verse 546</span>
+  <span><span class="deva verse-first">स्थूलादिसंबन्धवतोऽभिमानिनः</span></span>
+</a>
+<a class="verse-link" href="verse-547.html">
+  <span class="verse-num">Verse 547</span>
+  <span><span class="deva verse-first">तमसा ग्रस्तवद्भानादग्रस्तोऽपि रविर्जनैः ।</span></span>
+</a>
+<a class="verse-link" href="verse-548.html">
+  <span class="verse-num">Verse 548</span>
+  <span><span class="deva verse-first">तद्वद्देहादिबन्धेभ्यो विमुक्तं ब्रह्मवित्तमम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-549.html">
+  <span class="verse-num">Verse 549</span>
+  <span><span class="deva verse-first">अहिर्निर्ल्वयनीं वायं मुक्त्वा देहं तु तिष्ठति ।</span></span>
+</a>
+<a class="verse-link" href="verse-550.html">
+  <span class="verse-num">Verse 550</span>
+  <span><span class="deva verse-first">स्रोतसा नीयते दारु यथा निम्नोन्नतस्थलम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-551.html">
+  <span class="verse-num">Verse 551</span>
+  <span><span class="deva verse-first">प्रारब्धकर्मपरिकल्पितवासनाभिः</span></span>
+</a>
+<a class="verse-link" href="verse-552.html">
+  <span class="verse-num">Verse 552</span>
+  <span><span class="deva verse-first">नैवेन्द्रियाणि विषयेषु नियुङ्क्त एष</span></span>
+</a>
+<a class="verse-link" href="verse-553.html">
+  <span class="verse-num">Verse 553</span>
+  <span><span class="deva verse-first">लक्ष्यालक्ष्यगतिं त्यक्त्वा यस्तिष्ठेत्केवलात्मना ।</span></span>
+</a>
+<a class="verse-link" href="verse-554.html">
+  <span class="verse-num">Verse 554</span>
+  <span><span class="deva verse-first">जीवन्नेव सदा मुक्तः कृतार्थो ब्रह्मवित्तमः ।</span></span>
+</a>
+<a class="verse-link" href="verse-555.html">
+  <span class="verse-num">Verse 555</span>
+  <span><span class="deva verse-first">शैलूषो वेषसद्भावाभावयोश्च यथा पुमान् ।</span></span>
+</a>
+<a class="verse-link" href="verse-556.html">
+  <span class="verse-num">Verse 556</span>
+  <span><span class="deva verse-first">यत्र क्वापि विशीर्णं सत्पर्णमिव तरोर्वपुः पततात् ।</span></span>
+</a>
+<a class="verse-link" href="verse-557.html">
+  <span class="verse-num">Verse 557</span>
+  <span><span class="deva verse-first">सदात्मनि ब्रह्मणि तिष्ठतो मुनेः</span></span>
+</a>
+<a class="verse-link" href="verse-558.html">
+  <span class="verse-num">Verse 558</span>
+  <span><span class="deva verse-first">देहस्य मोक्षो नो मोक्षो न दण्डस्य कमण्डलोः ।</span></span>
+</a>
+<a class="verse-link" href="verse-559.html">
+  <span class="verse-num">Verse 559</span>
+  <span><span class="deva verse-first">कुल्यायामथ नद्यां वा शिवक्षेत्रेऽपि चत्वरे ।</span></span>
+</a>
+<a class="verse-link" href="verse-560.html">
+  <span class="verse-num">Verse 560</span>
+  <span><span class="deva verse-first">पत्रस्य पुष्पस्य फलस्य नाशवद्</span></span>
+</a>
+<a class="verse-link" href="verse-561.html">
+  <span class="verse-num">Verse 561</span>
+  <span><span class="deva verse-first">प्रज्ञानघन इत्यात्मलक्षणं सत्यसूचकम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-562.html">
+  <span class="verse-num">Verse 562</span>
+  <span><span class="deva verse-first">अविनाशी वा अरे ऽयमात्मेति श्रुतिरात्मनः ।</span></span>
+</a>
+<a class="verse-link" href="verse-563.html">
+  <span class="verse-num">Verse 563</span>
+  <span><span class="deva verse-first">पाषाणवृक्षतृणधान्यकडङ्कराद्या</span></span>
+</a>
+<a class="verse-link" href="verse-564.html">
+  <span class="verse-num">Verse 564</span>
+  <span><span class="deva verse-first">विलक्षणं यथा ध्वान्तं लीयते भानुतेजसि ।</span></span>
+</a>
+<a class="verse-link" href="verse-565.html">
+  <span class="verse-num">Verse 565</span>
+  <span><span class="deva verse-first">घटे नष्टे यथा व्योम व्योमैव भवति स्फुटम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-566.html">
+  <span class="verse-num">Verse 566</span>
+  <span><span class="deva verse-first">क्षीरं क्षीरे यथा क्षिप्तं तैलं तैले जलं जले ।</span></span>
+</a>
+<a class="verse-link" href="verse-567.html">
+  <span class="verse-num">Verse 567</span>
+  <span><span class="deva verse-first">एवं विदेहकैवल्यं सन्मात्रत्वमखण्डितम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-568.html">
+  <span class="verse-num">Verse 568</span>
+  <span><span class="deva verse-first">सदात्मैकत्वविज्ञानदग्धाविद्यादिवर्ष्मणः ।</span></span>
+</a>
+<a class="verse-link" href="verse-569.html">
+  <span class="verse-num">Verse 569</span>
+  <span><span class="deva verse-first">मायाकॢप्तौ बन्धमोक्षौ न स्तः स्वात्मनि वस्तुतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-570.html">
+  <span class="verse-num">Verse 570</span>
+  <span><span class="deva verse-first">आवृतेः सदसत्त्वाभ्यां वक्तव्ये बन्धमोक्षणे ।</span></span>
+</a>
+<a class="verse-link" href="verse-571.html">
+  <span class="verse-num">Verse 571</span>
+  <span><span class="deva verse-first">बन्धञ्च मोक्षञ्च मृषैव मूढा</span></span>
+</a>
+<a class="verse-link" href="verse-572.html">
+  <span class="verse-num">Verse 572</span>
+  <span><span class="deva verse-first">अस्तीति प्रत्ययो यश्च यश्च नास्तीति वस्तुनि ।</span></span>
+</a>
+<a class="verse-link" href="verse-573.html">
+  <span class="verse-num">Verse 573</span>
+  <span><span class="deva verse-first">अतस्तौ मायया कॢप्तौ बन्धमोक्षौ न चात्मनि ।</span></span>
+</a>
+<a class="verse-link" href="verse-574.html">
+  <span class="verse-num">Verse 574</span>
+  <span><span class="deva verse-first">न निरोधो न चोत्पत्तिर्न बद्धो न च साधकः ।</span></span>
+</a>
+<a class="verse-link" href="verse-575.html">
+  <span class="verse-num">Verse 575</span>
+  <span><span class="deva verse-first">सकलनिगमचूडास्वान्तसिद्धान्तरूपं</span></span>
+</a>
+<a class="verse-link" href="verse-576.html">
+  <span class="verse-num">Verse 576</span>
+  <span><span class="deva verse-first">इति श्रुत्वा गुरोर्वाक्यं प्रश्रयेण कृतानतिः ।</span></span>
+</a>
+<a class="verse-link" href="verse-577.html">
+  <span class="verse-num">Verse 577</span>
+  <span><span class="deva verse-first">गुरुरेव सदानन्दसिन्धौ निर्मग्नमानसः ।</span></span>
+</a>
+<a class="verse-link" href="verse-578.html">
+  <span class="verse-num">Verse 578</span>
+  <span><span class="deva verse-first">इत्याचार्यस्य शिष्यस्य संवादेनात्मलक्षणम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-579.html">
+  <span class="verse-num">Verse 579</span>
+  <span><span class="deva verse-first">हितमिदमुपदेशमाद्रियन्तां</span></span>
+</a>
+<a class="verse-link" href="verse-580.html">
+  <span class="verse-num">Verse 580</span>
+  <span><span class="deva verse-first">संसाराध्वनि तापभानुकिरणप्रोद्भूतदाहव्यथाखिन्नानां जलकांक्षया मरुभुवि भ्रान्त्या परिभ्राम्यताम् ।</span></span>
+</a>
+<div class="pagenav"><a href="../../prakarana-granthas/atmabodha/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous work</span><span class="bl-mr lang-mr">← मागील ग्रंथ</span></div><div>Ātmabodha</div></a><a class="next" href="../../bhashyas/aitareya-upanishad-bhashya/index.html"><div class="lbl"><span class="bl-en lang-en">Next work →</span><span class="bl-mr lang-mr">पुढील ग्रंथ →</span></div><div>Aitareya Upaniṣad Bhāṣya</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10),n=parseInt(f.getAttribute('data-min'),10)||1;
+if(!k||k<n||k>m){f.k.setCustomValidity(n+'–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

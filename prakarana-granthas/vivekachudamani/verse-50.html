@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 50 — Ādi Śaṅkarācārya: “धन्योऽसि कृतकृत्योऽसि पावितं ते कुलं त्वया ।” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 50 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 50</span>
+</div>
+<h1>Verse 50</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">श्रीगुरुः</span> &middot; the Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; the disciple</div><div class="metre">Chandas &middot; <span class="deva">Anuṣṭubh (8 × 4)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">धन्योऽसि कृतकृत्योऽसि पावितं ते कुलं त्वया ।<br>यदविद्याबन्धमुक्त्या ब्रह्मीभवितुमिच्छसि ॥</div>
+  <div class="verse-iast">dhanyo &#x27;si kṛtakṛtyo &#x27;si pāvitaṃ te kulaṃ tvayā |<br>yad avidyābandhamuktyā brahmībhavitum icchasi ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">धन्यः असि कृतकृत्यः असि पावितम् ते कुलम् त्वया ।<br>यत् अविद्या-बन्ध-मुक्त्या ब्रह्मीभवितुम् इच्छसि ॥</div><div class="vig-iast">dhanyaḥ asi kṛtakṛtyaḥ asi pāvitam te kulam tvayā /<br>yat avidyā-bandha-muktyā brahmībhavitum icchasi //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">धन्यः असि । कृतकृत्यः असि । त्वया ते कुलम् पावितम् (अस्ति) । यत् अविद्याबन्धमुक्त्या ब्रह्मीभवितुम् इच्छसि ॥</div><div class="vig-iast">dhanyaḥ asi | kṛtakṛtyaḥ asi | tvayā te kulam pāvitam (asti) | yat avidyābandhamuktyā brahmībhavitum icchasi ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Blessed art thou! Thou hast achieved thy life&#x27;s end and hast sanctified thy family, that thou wishest to attain Brahmanhood by getting free from the bondage of ignorance!</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तू धन्य आहेस! तू कृतकृत्य झाला आहेस; तुझ्यामुळे तुझे कुळ पावन झाले आहे, कारण अविद्याबंधातून मुक्त होऊन ब्रह्म होण्याची तुझी इच्छा आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धन्य</span>
+    <span class="word-iast">dhanya</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine nominative singular</span></div>
+  <div class="word-form">In this verse: धन्यः</div>
+  <p class="word-meaning lang-en">blessed, fortunate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धन्य</p>
+  <div class="word-usage">
+    <div class="deva">धन्योऽसि ।</div>
+    <div class="usage-iast">dhanyo &#x27;si.</div>
+    <div class="usage-meaning lang-en">Blessed art thou.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू धन्य आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्</span>
+    <span class="word-iast">as</span>
+  </div>
+  <div><span class="word-grammar">verb √as · present 2nd person singular</span></div>
+  <div class="word-form">In this verse: असि</div>
+  <p class="word-meaning lang-en">thou art</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू आहेस</p>
+  <div class="word-usage">
+    <div class="deva">धन्योऽसि ।</div>
+    <div class="usage-iast">dhanyo &#x27;si.</div>
+    <div class="usage-meaning lang-en">Thou art blessed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू धन्य आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृतकृत्य</span>
+    <span class="word-iast">kṛtakṛtya</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine nominative singular</span></div>
+  <div class="word-form">In this verse: कृतकृत्यः</div>
+  <p class="word-meaning lang-en">one who has achieved his life&#x27;s end, fulfilled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृतकृत्य</p>
+  <div class="word-usage">
+    <div class="deva">कृतकृत्योऽसि ।</div>
+    <div class="usage-iast">kṛtakṛtyo &#x27;si.</div>
+    <div class="usage-meaning lang-en">Thou hast achieved thy life&#x27;s end.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू कृतकृत्य झाला आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पावित</span>
+    <span class="word-iast">pāvita</span>
+  </div>
+  <div><span class="word-grammar">past participle (causative of √pū) · neuter nominative singular</span></div>
+  <div class="word-form">In this verse: पावितम्</div>
+  <p class="word-meaning lang-en">sanctified, purified</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पावन झाले</p>
+  <div class="word-usage">
+    <div class="deva">कुलं पावितम् ।</div>
+    <div class="usage-iast">kulaṃ pāvitam.</div>
+    <div class="usage-meaning lang-en">The family is sanctified.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुळ पावन झाले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युष्मद्</span>
+    <span class="word-iast">yuṣmad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · genitive singular</span></div>
+  <div class="word-form">In this verse: ते</div>
+  <p class="word-meaning lang-en">thy, your</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझे</p>
+  <div class="word-usage">
+    <div class="deva">ते कुलम् ।</div>
+    <div class="usage-iast">te kulam.</div>
+    <div class="usage-meaning lang-en">Thy family.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझे कुळ.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुल</span>
+    <span class="word-iast">kula</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter nominative singular</span></div>
+  <div class="word-form">In this verse: कुलम्</div>
+  <p class="word-meaning lang-en">family, lineage</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुळ</p>
+  <div class="word-usage">
+    <div class="deva">कुलं पावितं त्वया ।</div>
+    <div class="usage-iast">kulaṃ pāvitaṃ tvayā.</div>
+    <div class="usage-meaning lang-en">Thy family is sanctified by thee.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझ्यामुळे कुळ पावन झाले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युष्मद्</span>
+    <span class="word-iast">yuṣmad</span>
+  </div>
+  <div><span class="word-grammar">pronoun · instrumental singular</span></div>
+  <div class="word-form">In this verse: त्वया</div>
+  <p class="word-meaning lang-en">by thee</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझ्यामुळे; तुझ्याकडून</p>
+  <div class="word-usage">
+    <div class="deva">त्वया कुलं पावितम् ।</div>
+    <div class="usage-iast">tvayā kulaṃ pāvitam.</div>
+    <div class="usage-meaning lang-en">By thee the family is sanctified.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझ्यामुळे कुळ पावन झाले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यद्</span>
+    <span class="word-iast">yad</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun/conjunction · neuter nominative singular</span></div>
+  <div class="word-form">In this verse: यत्</div>
+  <p class="word-meaning lang-en">that, in that, since</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारण; की</p>
+  <div class="word-usage">
+    <div class="deva">यदिच्छसि मुक्तिम् ।</div>
+    <div class="usage-iast">yad icchasi muktim.</div>
+    <div class="usage-meaning lang-en">That thou wishest liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारण तुला मुक्तीची इच्छा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अविद्याबन्धमुक्ति</span>
+    <span class="word-iast">avidyābandhamukti</span>
+  </div>
+  <div><span class="word-grammar">compound noun · feminine instrumental singular</span></div>
+  <div class="word-form">In this verse: अविद्याबन्धमुक्त्या</div>
+  <p class="word-meaning lang-en">by freedom from the bondage of ignorance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविद्याबंधातून मुक्त होऊन</p>
+  <div class="word-usage">
+    <div class="deva">अविद्याबन्धमुक्त्या ब्रह्मीभवति ।</div>
+    <div class="usage-iast">avidyābandhamuktyā brahmībhavati.</div>
+    <div class="usage-meaning lang-en">By freedom from ignorance&#x27;s bondage he becomes Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविद्याबंधातून मुक्त होऊन तो ब्रह्म होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मीभवितुम्</span>
+    <span class="word-iast">brahmībhavitum</span>
+  </div>
+  <div><span class="word-grammar">infinitive of brahmī-√bhū</span></div>
+  <div class="word-form">In this verse: ब्रह्मीभवितुम्</div>
+  <p class="word-meaning lang-en">to become Brahman, to attain Brahmanhood</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म होण्यास</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मीभवितुमिच्छति ।</div>
+    <div class="usage-iast">brahmībhavitum icchati.</div>
+    <div class="usage-meaning lang-en">He wishes to become Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला ब्रह्म होण्याची इच्छा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इष्</span>
+    <span class="word-iast">iṣ</span>
+  </div>
+  <div><span class="word-grammar">verb √iṣ · present 2nd person singular</span></div>
+  <div class="word-form">In this verse: इच्छसि</div>
+  <p class="word-meaning lang-en">thou wishest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुला इच्छा आहे</p>
+  <div class="word-usage">
+    <div class="deva">मुक्तिमिच्छसि ।</div>
+    <div class="usage-iast">muktim icchasi.</div>
+    <div class="usage-meaning lang-en">Thou wishest liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुला मुक्तीची इच्छा आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The guru praises the question itself: the very desire to be free of ignorance and become Brahman already blesses the seeker and sanctifies his family. Mumukṣā is itself a fruit.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गुरू प्रश्नाचेच कौतुक करतात: अविद्येतून मुक्त होऊन ब्रह्म होण्याची इच्छाच साधकाला धन्य करते आणि त्याचे कुळ पावन करते. मुमुक्षा हेच एक फळ आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>अनया प्रश्नवैखर्या पूर्वज्ञातत्रिकरणशुद्ध्या च ब्रह्मविद्यायामुत्तमाधिकारिणं मत्वा ब्रह्मविचारे झटिति तस्य प्रवेशार्थं श्लाघते । ब्रह्मवित्तमेन महात्मना श्लाघितः स्वमनोगतं सकलं दुःखं दूरीकृत्य विचारोत्सुकमनाः परमात्मानं विचार्य झटिति कृतार्थः स्यादिति भावः ।</p><p>श्रीगुरुरुवाच । श्रीयुतश्चासौ गुरुश्च श्रीगुरुः, “ऋचः सामानि यजूंषि सा हि श्रीरमृता सताम्” इति श्रुत्या ऋगादीनां शब्दरूपाणामेवामृतसम्पद्रूपत्वे सकलवेदान्तांस्तत्प्रतिपाद्यमर्थं च साक्षात्कृतवतो गुरोः श्रीमत्त्वे किं वक्तव्यम्! सूर्यादिसकलतेजोभानहेतुभूतब्रह्मतेजसा सम्पन्नः । तादृशः शिष्यान्तरान्धकारनिरोधकः श्रीगुरुः शिष्येण पृष्टस्योत्तरमवाच ।</p><p>आदौ तन्मनोविकासार्थं श्लाघते धन्योऽसीति ।</p><p>धन्यो धनार्हः, “न खलु धनत्वं जातिर्यस्य यदिष्टं तदेव तस्य धनम् । तत्तदिव पामराणामाकिञ्चन्यं धनं विदुषाम्” इत्युक्तरीत्या विद्वद्भिर्धनत्वेन सम्मतवैराग्यादिभाग्यभागसीत्यर्थः । तत्र हेतुः कृतकृत्योऽसीति, शास्त्रविहितकर्मानुष्ठानेन शुद्धचित्तोऽसीत्यर्थस्तदभावे संसारे वैराग्यानुत्पत्तेः । कृतानि कृत्यानि शास्त्रविहितानि येन स्ववर्णाश्रमोचितानि कर्माणि साध्वनुष्ठाय चित्तं संशोध्य जाततीव्रवैराग्यो मुमुक्षुरसि । त्वयैतादृशेन ते कुलं वंशः सर्वोऽपि पावितं पवित्रीकृतः । उक्तं हि “कुलं पवित्रं जननी कृतार्था वसुन्धरा पुण्यवती च तेन । अपारसच्चित्सुखसागरेऽस्मिन् लीनं परे ब्रह्मणि यस्य चेतः” इति “स्नातं तेन समस्ततीर्थसलिले सर्वापि दत्तावनिर्यज्ञानां च सहस्रमिष्टमखिला देवाश्च सम्पूजिताः । संसाराच्च समुद्धृताः स्वपितरस्त्रैलोक्यपूज्योऽप्यसौ यस्य ब्रह्मविचारणे क्षणमपि स्थैर्यं मनः प्राप्नुयात्” इति च । यद्यपीदानीं तस्य ज्ञानं न जातम्, अथापि गुरूपदेशश्रवणसमनन्तरमेवोत्तमाधिकारित्वात् स जातज्ञानो भवति “परिपक्वमतेḥ सकृच्छ्रुतं जनयेदात्मधियं श्रुतेर्वचः” इति माधवीयशङ्करविजये श्रीमदाचार्योक्तेः । “अत्यन्तवैराग्यवतः समाधिः” इत्यत्रैव वक्ष्यमाणत्वाच्च । क्षिप्रमेव ब्रह्मविलीनमनस्को भूत्वा कुलं भुवं च पावयिष्यतीति भावः । “न विषयभोगो भाग्यं योग्यं खल्वत्र जन्तुमात्रमपि । ब्रह्मेन्द्ररुद्रमृग्यं भाग्यं विषयेषु वैराग्यम्” इति वैराग्यभाग्यवत्त्वेन महापुण्यशालित्त्वादिदानीमपि तस्य वंशपावयितृत्वमस्त्येव ।</p><p>तत्र हेतुं स्पष्टयति यद्यस्मात् कारणादविद्याबन्धमुक्त्याविद्याप्रयोज्याहंकारादिदेहान्तबन्धपरित्यागेन ब्रह्मीभवितुं ब्रह्मस्वरूपेणैव वर्तितुमिच्छसि तस्मादित्यनेन तीव्रवैराग्यानन्तरकालीकतीव्रमुमुक्षोक्ता । एतादृशोऽस्मिन्नेव जन्मनि परं ब्रह्म साक्षात्कृत्य कुलं जगच्च पवित्रयिष्यतीत्यभिप्रायः । ननु ब्रह्मीभवितुमित्यत्र “अभूततद्भावे च्विः” इत्यनुशासनानुसारेणाभूतः पूर्वमस्थितो ब्रह्मभावः पश्चाद्भविष्यतीति प्रतीयते, तर्हि ब्रह्मभावस्यागन्तुकत्वात् तद्रूपस्य मोक्षस्याप्यनित्यत्वमिति चेन्न, यद्यपि ब्रह्मैव जीवरूपेण वर्तत इति सर्वदा ब्रह्मभाव दृष्ट एव वर्तते, अथापीदानीमज्ञातत्वादज्ञातत्वज्ञातत्वकृतविशेषमाश्रित्य ब्रह्मीभवितुमिति च्विप्रत्ययप्रयोग इति मन्तव्यम् । इदानीमज्ञानवशादब्रह्मरूपेण ब्रह्मण एव सतः स्थितिः, ज्ञानानन्तरं तु ब्रह्मात्मनैवावस्थानमित्याशयः । एतेन ब्रह्मभावस्यागन्तुकत्वशङ्का परास्ता ।</p></div><div class="lang-en"><div class="trans-label">English</div><p>By this manner of questioning and by the previously known purity of his three instruments, regarding him as a highest aspirant for the knowledge of Brahman, he praises him for his speedy entry into inquiry into Brahman. Praised by the great soul, the most eminent knower of Brahman, removing all the suffering in his own mind and with mind eager for inquiry, having inquired into the supreme Self he would speedily attain his end; such is the purport.</p><p>The revered guru said. He who is endowed with śrī and is a guru is śrīguru: by the śruti “The Ṛks, the Sāmans, the Yajuses — that indeed is śrī, immortal, of the good”, if even the Ṛk and the rest, consisting of words, are of the form of immortal wealth, what need be said of the possessedness of śrī of a guru who has directly realised all the Vedāntas and the meaning set forth by them! He is endowed with the lustre of Brahman, which is the cause of the shining of all lustres, the sun and the rest. Such a śrīguru, who checks the inner darkness of the disciple, spoke the answer to what was asked by the disciple.</p><p>First, for the unfolding of his mind, he praises him, beginning “dhanyo&#x27;si”.</p><p>Blessed, worthy of wealth: in the manner stated — “Wealth-hood is not a class; whatever is dear to a person, that itself is his wealth; as this and that for the vulgar, so possessionlessness is wealth for the wise” — you share in the fortune of dispassion and the rest, approved as wealth by the wise; such is the sense. The reason there is “you have done what was to be done”: you are of purified mind through performance of actions enjoined by scripture; such is the sense, since in its absence dispassion towards saṃsāra does not arise. You by whom the duties, the actions enjoined by scripture and befitting your own varṇa and āśrama, have been done — having duly performed them, having purified the mind, with intense dispassion arisen, you are a mumukṣu. By you of such a kind your family, your whole lineage, has been purified, made holy. For it is said: “His family is holy, his mother has attained her end, and the earth is meritorious through him, whose mind is merged in that supreme Brahman, in this boundless ocean of existence, consciousness and bliss”; and “He has bathed in the waters of all holy places, the whole earth has been given by him, a thousand sacrifices have been offered and all the gods worshipped, his own forefathers have been lifted out of saṃsāra, and he is worshipful even in the three worlds, whose mind would attain steadiness even for a moment in inquiry into Brahman”. Although knowledge has not yet arisen for him now, nevertheless, immediately after hearing the guru&#x27;s instruction, because he is a highest aspirant, he becomes one in whom knowledge has arisen, by the revered teacher&#x27;s statement in the Mādhavīya Śaṅkaravijaya: “The word of śruti, heard once, would produce knowledge of the Self in one of ripe intellect”. And because it will be said here itself, “For one of extreme dispassion, samādhi”. Speedily, with mind merged in Brahman, he will purify his family and the earth; such is the purport. By “Enjoyment of objects is not fortune, fit indeed here even for a mere creature; fortune, to be sought by Brahmā, Indra and Rudra, is dispassion towards objects”, because, possessing the fortune of dispassion, he is possessed of great merit, even now his being a purifier of his lineage indeed exists.</p><p>He makes the reason there clear: since, for which reason, by release from the bondage of avidyā — by abandonment of the bondage extending from ahaṃkāra to the body, caused by avidyā — you desire to become Brahman, to abide in the very nature of Brahman, therefore; by this, intense mumukṣā, subsequent in time to intense dispassion, is stated. Such a one, in this very birth, having directly realised the supreme Brahman, will purify his family and the world; such is the intention. But in “brahmībhavitum”, in accordance with the teaching “cvi in the sense of becoming what it was not”, it appears that the state of Brahman, not having been, not existing before, will come later; then, since the state of Brahman is adventitious, release of that form too would be impermanent — if so, no: although, since Brahman itself abides in the form of the jīva, the state of Brahman abides always as seen, nevertheless, because it is now unknown, resorting to the distinction made by being unknown and being known, the use of the cvi suffix in “brahmībhavitum” is to be understood. Now, through ignorance, there is the abiding of Brahman itself, which exists, in a form other than Brahman; after knowledge, however, abiding in the very Self which is Brahman; such is the intention. By this, the doubt of the state of Brahman being adventitious is refuted.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>या प्रश्नवैखरीने व पूर्वज्ञात त्रिकरणशुद्धीने त्याला ब्रह्मविद्येचा उत्तम अधिकारी मानून, ब्रह्मविचारात त्याचा झटिति प्रवेश व्हावा म्हणून त्याची श्लाघा करतात. ब्रह्मवित्तम महात्म्याने श्लाघित झालेला, स्वमनोगत सकल दुःख दूर करून विचारोत्सुक मनाचा होऊन परमात्म्याचा विचार करून झटिति कृतार्थ होईल, असा भाव.</p><p>श्रीगुरु म्हणाले. श्रीयुत असलेला जो गुरु तो श्रीगुरु — ‘ऋचा, सामे, यजूषे, तीच सतांची श्री, अमृता’ या श्रुतीप्रमाणे शब्दरूप ऋगादींचेच अमृतसंपद्रूपत्व असताना, सकल वेदान्त व त्यांनी प्रतिपाद्य अर्थ साक्षात् केलेल्या गुरूच्या श्रीमत्त्वाविषयी काय सांगावे! सूर्यादी सकल तेजांच्या भानाचे कारण असलेल्या ब्रह्मतेजाने संपन्न. असा शिष्याच्या अंतरंधकाराचा निरोधक श्रीगुरु शिष्याने विचारलेल्याचे उत्तर म्हणाला.</p><p>आधी त्याच्या मनाच्या विकासासाठी ‘धन्योऽसि’ म्हणून श्लाघा करतात.</p><p>धन्य, धनार्ह — ‘धनत्व ही जात नाही; ज्याला जे इष्ट तेच त्याचे धन; पामरांना हे ते जसे, तसे विद्वानांना आकिंचन्य धन’ असे म्हटलेल्या रीतीने विद्वानांनी धनत्वाने संमत केलेल्या वैराग्यादी भाग्याचा भागी आहेस, असा अर्थ. तेथे हेतू ‘कृतकृत्योऽसि’ — शास्त्रविहित कर्मानुष्ठानाने शुद्धचित्त आहेस, असा अर्थ; त्याच्या अभावी संसारात वैराग्य उत्पन्न होत नाही म्हणून. ज्याने कृत्ये, शास्त्रविहित, स्ववर्णाश्रमोचित कर्मे केली आहेत — ती साधु अनुष्ठान करून, चित्त संशोधून, तीव्र वैराग्य उत्पन्न झालेला मुमुक्षू आहेस. अशा तुझ्याकडून तुझे कुल, सर्व वंश, पावित, पवित्रीकृत झाला आहे. म्हटले आहे — ‘त्याचे कुल पवित्र, जननी कृतार्थ व वसुंधरा पुण्यवती, ज्याचे चित्त या अपार सच्चित्सुखसागरात, परब्रह्मात, लीन आहे’; आणि ‘त्याने समस्त तीर्थसलिलात स्नान केले, सर्व अवनी दिली, यज्ञांचे सहस्र इष्ट केले व अखिल देव संपूजित केले, संसारातून स्वपितर समुद्धृत केले, तो त्रैलोक्यपूज्यही आहे, ज्याचे मन ब्रह्मविचारणात क्षणभरही स्थैर्य प्राप्त करील’. जरी आता त्याला ज्ञान झालेले नाही, तरी गुरूपदेशश्रवणानंतर लगेच, उत्तम अधिकारी असल्याने, तो जातज्ञान होतो — ‘परिपक्वमतीला एकदा श्रुत श्रुतीचे वचन आत्मधी उत्पन्न करील’ या माधवीय शंकरविजयातील श्रीमदाचार्यांच्या उक्तीप्रमाणे. आणि येथेच ‘अत्यंतवैराग्यवतः समाधिः’ असे म्हटले जाणार असल्याने. क्षिप्रच ब्रह्मविलीनमनस्क होऊन कुल व भू पावन करील, असा भाव. ‘विषयभोग भाग्य नाही, येथे जंतुमात्रालाही योग्य खरे; ब्रह्मा, इंद्र व रुद्र यांना मृग्य भाग्य विषयांतील वैराग्य आहे’ — वैराग्यभाग्यवत्त्वाने महापुण्यशाली असल्याने आताही त्याचे वंशपावयितृत्व आहेच.</p><p>तेथे हेतू स्पष्ट करतात — ज्या कारणाने अविद्याबंधमुक्तीने, अविद्याप्रयोज्य अहंकारापासून देहापर्यंतच्या बंधाच्या परित्यागाने, ब्रह्मीभवितुम्, ब्रह्मस्वरूपानेच वर्तण्याची इच्छा करतोस, म्हणून; याने तीव्र वैराग्यानंतरकालिक तीव्र मुमुक्षा सांगितली आहे. असा याच जन्मात परब्रह्म साक्षात् करून कुल व जगत् पवित्र करील, असा अभिप्राय. पण ‘ब्रह्मीभवितुम्’ येथे ‘अभूततद्भावे च्विः’ या अनुशासनानुसार अभूत, पूर्वी अस्थित, ब्रह्मभाव नंतर होईल असे प्रतीत होते; तेव्हा ब्रह्मभाव आगंतुक असल्याने तद्रूप मोक्षही अनित्य होईल — असे म्हणाल तर नाही: जरी ब्रह्मच जीवरूपाने वर्तते म्हणून ब्रह्मभाव सदा दृष्टच वर्ततो, तरी आता अज्ञात असल्याने अज्ञातत्व व ज्ञातत्व यांनी केलेल्या विशेषाचा आश्रय करून ‘ब्रह्मीभवितुम्’ असा च्विप्रत्ययप्रयोग आहे असे मानावे. आता अज्ञानवशाने सत् असलेल्या ब्रह्माचीच अब्रह्मरूपाने स्थिती आहे; ज्ञानानंतर मात्र ब्रह्मात्म्यानेच अवस्थान, असा आशय. याने ब्रह्मभावाच्या आगंतुकत्वाची शंका परास्त झाली.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Speaker marker śrīgurur uvāca precedes this verse in Madhavananda; the marker is not part of the verse. Vyākhyā recovery: Intro, śrīgurur uvāca gloss, and verse gloss all included as printed (5 paras).; brahmabhāva dṛṣṭa eva kept (OCR brahmabhāva dṛṣṭa eva; sandhi as printed).</div>
+
+<div class="pagenav"><a href="verse-49.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 49</div></a><a class="next" href="verse-51.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 51</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

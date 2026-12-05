@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 325 — Ādi Śaṅkarācārya: “लक्ष्यच्युतं चेद्यदि चित्तमीषद्” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 325 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 325</span>
+</div>
+<h1>Verse 325</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Upajāti (11, 12, 12, 12)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">लक्ष्यच्युतं चेद्यदि चित्तमीषद्<br>बहिर्मुखं सन्निपतेत्ततस्ततः ।<br>प्रमादतः प्रच्युतकेलिकन्दुकः<br>सोपानपङ्क्तौ पतितो यथा तथा ॥</div>
+  <div class="verse-iast">lakṣyacyutaṃ ced yadi cittam īṣad<br>bahirmukhaṃ sannipatet tatas tataḥ /<br>pramādataḥ pracyutakelikandukaḥ<br>sopānapaṅktau patito yathā tathā //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">लक्ष्यच्युतम् चेत् यदि चित्तम् ईषत् ।<br>बहिर्मुखम् सन्निपतेत् ततः ततः ।<br>प्रमादतः प्रच्युतकेलिकन्दुकः ।<br>सोपानपङ्क्तौ पतितः यथा तथा ॥</div><div class="vig-iast">lakṣyacyutam cet yadi cittam īṣat /<br>bahirmukham sannipatet tataḥ tataḥ /<br>pramādataḥ pracyutakelikandukaḥ /<br>sopānapaṅktau patitaḥ yathā tathā //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">यदि चित्तम् ईषत् लक्ष्यच्युतम् चेत् बहिर्मुखम् (सत्) ततः ततः सन्निपतेत्, तथा यथा प्रमादतः प्रच्युतकेलिकन्दुकः सोपानपङ्क्तौ पतितः (भवति) ॥</div><div class="vig-iast">yadi cittam īṣat lakṣyacyutam cet bahirmukham (sat) tataḥ tataḥ sannipatet, tathā yathā pramādataḥ pracyutakelikandukaḥ sopānapaṅktau patitaḥ (bhavati) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>If the mind ever so slightly strays from the Ideal and becomes outgoing, then it goes down and down, just as a play-ball inadvertently dropped on the staircase bounces down from one step to another.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चित्त लक्ष्यापासून थोडेसेही च्युत होऊन बहिर्मुख झाले, तर ते खाली खालीच जाते — जसा प्रमादाने सोडलेला खेळाचा चेंडू जिन्यावर पडून पायरीपायरीने खाली उसळत जातो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लक्ष्यच्युत</span>
+    <span class="word-iast">lakṣyacyuta</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: लक्ष्यच्युतम्</div>
+  <p class="word-meaning lang-en">strayed/fallen from the target, the Ideal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लक्ष्यापासून च्युत</p>
+  <div class="word-usage">
+    <div class="deva">लक्ष्यच्युतं चित्तं पतति ।</div>
+    <div class="usage-iast">lakṣyacyutaṃ cittaṃ patati.</div>
+    <div class="usage-meaning lang-en">The mind strayed from the target falls.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लक्ष्यच्युत चित्त पडते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चेत्</span>
+    <span class="word-iast">cet</span>
+  </div>
+  <div><span class="word-grammar">indeclinable conditional particle</span></div>
+  <div class="word-form">In this verse: चेत्</div>
+  <p class="word-meaning lang-en">if</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तर; जर</p>
+  <div class="word-usage">
+    <div class="deva">चित्तं लक्ष्यच्युतं चेत्पतति ।</div>
+    <div class="usage-iast">cittaṃ lakṣyacyutaṃ cet patati.</div>
+    <div class="usage-meaning lang-en">If the mind strays from the target, it falls.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चित्त लक्ष्यच्युत झाले तर पडते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यदि</span>
+    <span class="word-iast">yadi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable conditional particle</span></div>
+  <div class="word-form">In this verse: यदि</div>
+  <p class="word-meaning lang-en">if</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जर</p>
+  <div class="word-usage">
+    <div class="deva">यदि मनो बहिर्मुखं तर्हि बन्धः ।</div>
+    <div class="usage-iast">yadi mano bahirmukhaṃ tarhi bandhaḥ.</div>
+    <div class="usage-meaning lang-en">If the mind is outgoing, there is bondage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन बहिर्मुख झाले तर बंधन येते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चित्त</span>
+    <span class="word-iast">citta</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: चित्तम्</div>
+  <p class="word-meaning lang-en">mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चित्त; मन</p>
+  <div class="word-usage">
+    <div class="deva">चित्तं लक्ष्ये स्थिरं भवेत् ।</div>
+    <div class="usage-iast">cittaṃ lakṣye sthiraṃ bhavet.</div>
+    <div class="usage-meaning lang-en">The mind should be steady on the target.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चित्त लक्ष्यावर स्थिर असावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ईषत्</span>
+    <span class="word-iast">īṣat</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this verse: ईषत्</div>
+  <p class="word-meaning lang-en">slightly, ever so little</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>थोडेसे; किंचित</p>
+  <div class="word-usage">
+    <div class="deva">ईषदपि प्रमादो न कार्यः ।</div>
+    <div class="usage-iast">īṣad api pramādo na kāryaḥ.</div>
+    <div class="usage-meaning lang-en">Not even slight inadvertence should be practised.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>थोडासाही प्रमाद करू नये.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बहिर्मुख</span>
+    <span class="word-iast">bahirmukha</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · neuter · nominative singular</span></div>
+  <div class="word-form">In this verse: बहिर्मुखम्</div>
+  <p class="word-meaning lang-en">outgoing, turned outward</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बहिर्मुख</p>
+  <div class="word-usage">
+    <div class="deva">बहिर्मुखं चित्तं बध्यते ।</div>
+    <div class="usage-iast">bahirmukhaṃ cittaṃ badhyate.</div>
+    <div class="usage-meaning lang-en">The outgoing mind is bound.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बहिर्मुख चित्त बांधले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सन्निपतेत्</span>
+    <span class="word-iast">sannipatet</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular optative of sam-ni-√pat</span></div>
+  <div class="word-form">In this verse: सन्निपतेत्</div>
+  <p class="word-meaning lang-en">would fall down, goes down and down</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खाली खाली जाते</p>
+  <div class="word-usage">
+    <div class="deva">चित्तं ततस्ततः सन्निपतेत् ।</div>
+    <div class="usage-iast">cittaṃ tatas tataḥ sannipatet.</div>
+    <div class="usage-meaning lang-en">The mind would fall further and further down.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चित्त अधिकाधिक खाली जाईल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ततः</span>
+    <span class="word-iast">tataḥ</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (repeated: tataḥ tataḥ)</span></div>
+  <div class="word-form">In this verse: ततः ततः</div>
+  <p class="word-meaning lang-en">thence, further and further down</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेथून; अधिकाधिक खाली</p>
+  <div class="word-usage">
+    <div class="deva">ततस्ततः पतति कन्दुकः ।</div>
+    <div class="usage-iast">tatas tataḥ patati kandukaḥ.</div>
+    <div class="usage-meaning lang-en">The ball falls further and further down.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चेंडू अधिकाधिक खाली पडतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रमाद</span>
+    <span class="word-iast">pramāda</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · ablative singular with -tas (pramādataḥ)</span></div>
+  <div class="word-form">In this verse: प्रमादतः</div>
+  <p class="word-meaning lang-en">through inadvertence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रमादाने</p>
+  <div class="word-usage">
+    <div class="deva">प्रमादतः कन्दुकः पतितः ।</div>
+    <div class="usage-iast">pramādataḥ kandukaḥ patitaḥ.</div>
+    <div class="usage-meaning lang-en">The ball was dropped through inadvertence.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रमादाने चेंडू पडला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रच्युतकेलिकन्दुक</span>
+    <span class="word-iast">pracyutakelikanduka</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: प्रच्युतकेलिकन्दुकः</div>
+  <p class="word-meaning lang-en">a play-ball dropped/fallen (from the hand)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोडलेला खेळाचा चेंडू</p>
+  <div class="word-usage">
+    <div class="deva">प्रच्युतकेलिकन्दुकः सोपाने पतति ।</div>
+    <div class="usage-iast">pracyutakelikandukaḥ sopāne patati.</div>
+    <div class="usage-meaning lang-en">The dropped play-ball falls on the staircase.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोडलेला खेळाचा चेंडू जिन्यावर पडतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सोपानपङ्क्ति</span>
+    <span class="word-iast">sopānapaṅkti</span>
+  </div>
+  <div><span class="word-grammar">compound noun · feminine · locative singular</span></div>
+  <div class="word-form">In this verse: सोपानपङ्क्तौ</div>
+  <p class="word-meaning lang-en">on the flight/row of steps, the staircase</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जिन्यावर; पायऱ्यांच्या रांगेवर</p>
+  <div class="word-usage">
+    <div class="deva">कन्दुकः सोपानपङ्क्तौ पतितः ।</div>
+    <div class="usage-iast">kandukaḥ sopānapaṅktau patitaḥ.</div>
+    <div class="usage-meaning lang-en">The ball fell on the staircase.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चेंडू जिन्यावर पडला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पतित</span>
+    <span class="word-iast">patita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of √pat · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: पतितः</div>
+  <p class="word-meaning lang-en">fallen, dropped</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पडलेला</p>
+  <div class="word-usage">
+    <div class="deva">पतितः कन्दुकः पुनः पतति ।</div>
+    <div class="usage-iast">patitaḥ kandukaḥ punaḥ patati.</div>
+    <div class="usage-meaning lang-en">The fallen ball falls again.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पडलेला चेंडू पुन्हा पडतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यथा</span>
+    <span class="word-iast">yathā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this verse: यथा</div>
+  <p class="word-meaning lang-en">just as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा</p>
+  <div class="word-usage">
+    <div class="deva">यथा कन्दुकस्तथा चित्तम् ।</div>
+    <div class="usage-iast">yathā kandukas tathā cittam.</div>
+    <div class="usage-meaning lang-en">As the ball, so the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा चेंडू तसे चित्त.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तथा</span>
+    <span class="word-iast">tathā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this verse: तथा</div>
+  <p class="word-meaning lang-en">so, in the same way</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तसे</p>
+  <div class="word-usage">
+    <div class="deva">तथा चित्तं पतति ।</div>
+    <div class="usage-iast">tathā cittaṃ patati.</div>
+    <div class="usage-meaning lang-en">So the mind falls.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तसे चित्त पडते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The danger is measured by īṣat — ever so slightly. A ball does not need a push down the whole staircase; one inadvertent release and gravity does the rest, step after step. So with the mind: the first small outgoing turn contains the whole descent.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>धोका ईषत् — थोडेसेही — याने मोजला आहे. चेंडूला संपूर्ण जिन्यावर ढकलावे लागत नाही; एकदा प्रमादाने सोडला की गुरुत्वाकर्षण बाकीचे काम पायरीपायरीने करते. मनाचेही तसेच: पहिले लहानसे बहिर्मुख वळण संपूर्ण पतन सामावते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>“न प्रमादादनर्थोऽन्यः” इत्युक्तं दृष्टान्तान्तरेण स्फुटयति । लक्ष्यच्युतमिति ।</p><p>चित्तं यदीषत् लक्ष्यं ब्रह्म ततश्च्युतं चेत् बहिर्मुखं सत् अनात्मप्रवणं सत् ततस्ततः अहंकारबुद्धिमनःप्राणेन्द्रियदेहविषयेषु निपतेत् यथा प्रमादतः क्रीडतः पुरुषस्य इच्छाभावेऽपि प्रमादतोऽनवधानवशात् प्रच्युतकेलिकन्दुकः सोपानपङ्क्तौ पतितोऽधोऽधो गच्छति न ग्रहीतुं शक्यते तथा ॥३२६॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>He makes clear by another example what was stated, &#x27;there is no other harm than negligence&#x27;, beginning &#x27;fallen from the target&#x27;.</p><p>If the mind is even a little fallen from the target, Brahman, from that, being outward-facing, being inclined to the not-Self, it would fall down and down into ahaṃkāra, intellect, mind, prāṇa, senses, body and sense-objects, as, through negligence, even in the absence of intention of the playing man, through negligence, through inattention, the play-ball that has fallen, fallen on a row of steps, goes lower and lower and cannot be caught: so too.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;न प्रमादादनर्थोऽन्यः&#x27; हे उक्त दृष्टान्तान्तराने स्फुट करतात. &#x27;लक्ष्यच्युतम्&#x27; इति —</p><p>चित्त जर ईषत् लक्ष्य, ब्रह्म, त्यापासून च्युत झाले तर, बहिर्मुख होऊन, अनात्मप्रवण होऊन, ततस्ततः अहंकारबुद्धिमनःप्राणेन्द्रियदेहविषयांत निपतित होईल, जसा प्रमादाने, क्रीडणाऱ्या पुरुषाच्या इच्छाभावातही, प्रमादाने, अनवधानवशात्, प्रच्युतकेलिकन्दुक सोपानपङ्क्तीवर पतित होऊन अधोऽधो जातो, ग्रहण करता येत नाही, तसा.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda: the Ideal is Brahman; cf. Muṇḍaka II.ii.3–4. cet and yadi both mark the condition (&#x27;if ... if&#x27;). Pāda counts 11, 12, 12, 12.</div>
+
+<div class="pagenav"><a href="verse-324.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 324</div></a><a class="next" href="verse-326.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 326</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

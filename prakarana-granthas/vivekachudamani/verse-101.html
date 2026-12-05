@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 101 — Ādi Śaṅkarācārya: “अन्धत्वमन्दत्वपटुत्वधर्माः” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 101 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 101</span>
+</div>
+<h1>Verse 101</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Upajāti (mixed Indravajrā/Indravaṃśā; 11, 12, 11, 12)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अन्धत्वमन्दत्वपटुत्वधर्माः<br>सौगुण्यवैगुण्यवशाद्धि चक्षुषः ।<br>बाधिर्यमूकत्वमुखास्तथैव<br>श्रोत्रादिधर्मा न तु वेत्तुरात्मनः ॥</div>
+  <div class="verse-iast">andhatvamandatvapaṭutvadharmāḥ<br>sauguṇyavaiguṇyavaśād dhi cakṣuṣaḥ /<br>bādhiryamūkatvamukhās tathaiva<br>śrotrādidharmā na tu vettur ātmanaḥ //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अन्धत्वमन्दत्वपटुत्वधर्माः सौगुण्यवैगुण्यवशात् हि चक्षुषः ।<br>बाधिर्यमूकत्वमुखाः तथा एव श्रोत्रादिधर्माः न तु वेत्तुः आत्मनः ॥</div><div class="vig-iast">andhatvamandatvapaṭutvadharmāḥ sauguṇyavaiguṇyavaśāt hi cakṣuṣaḥ /<br>bādhiryamūkatvamukhāḥ tathā eva śrotrādidharmāḥ na tu vettur ātmanaḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">चक्षुषः सौगुण्यवैगुण्यवशात् हि अन्धत्वमन्दत्वपटुत्वधर्माः (भवन्ति) । तथा एव बाधिर्यमूकत्वमुखाः श्रोत्रादिधर्माः (भवन्ति), वेत्तुः आत्मनः तु न (भवन्ति) ॥</div><div class="vig-iast">cakṣuṣaḥ sauguṇyavaiguṇyavaśāt hi andhatvamandatvapaṭutvadharmāḥ (bhavanti) | tathā eva bādhiryamūkatvamukhāḥ śrotrādidharmāḥ (bhavanti), vettur ātmanaḥ tu na (bhavanti) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Blindness, weakness, and sharpness are conditions of the eye, due merely to its fitness or defectiveness; so are deafness, dumbness, etc., of the ear and so forth — but never of the Ātman, the Knower.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अंधत्व, मंदत्व व पटुत्व हे डोळ्याचेच धर्म आहेत, ते त्याच्या सुस्थितीवर किंवा दोषावर अवलंबून असतात; तसेच बहिरेपणा, मुकेपणा इत्यादी कान इत्यादींचे धर्म आहेत — पण ज्ञाता आत्म्याचे कधीच नाहीत.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्धत्वमन्दत्वपटुत्वधर्म</span>
+    <span class="word-iast">andhatvamandatvapaṭutvadharma</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · nominative plural</span></div>
+  <div class="word-form">In this verse: अन्धत्वमन्दत्वपटुत्वधर्माः</div>
+  <p class="word-meaning lang-en">blindness, weakness and sharpness as properties</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंधत्व, मंदत्व व पटुत्व हे धर्म</p>
+  <div class="word-usage">
+    <div class="deva">अन्धत्वादयो धर्माश्चक्षुषः ।</div>
+    <div class="usage-iast">andhatvādayo dharmāś cakṣuṣaḥ.</div>
+    <div class="usage-meaning lang-en">Blindness and the rest are properties of the eye.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंधत्व इत्यादी डोळ्याचे धर्म आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सौगुण्यवैगुण्यवश</span>
+    <span class="word-iast">sauguṇyavaiguṇyavaśa</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · ablative singular</span></div>
+  <div class="word-form">In this verse: सौगुण्यवैगुण्यवशात्</div>
+  <p class="word-meaning lang-en">owing to fitness or defectiveness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुस्थितीमुळे किंवा दोषामुळे</p>
+  <div class="word-usage">
+    <div class="deva">सौगुण्यवैगुण्यवशाद्दृष्टिर्भिद्यते ।</div>
+    <div class="usage-iast">sauguṇyavaiguṇyavaśād dṛṣṭir bhidyate.</div>
+    <div class="usage-meaning lang-en">Vision differs owing to fitness or defect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुस्थिती वा दोष यामुळे दृष्टी बदलते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: हि</div>
+  <p class="word-meaning lang-en">indeed, merely, for</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर; केवळ</p>
+  <div class="word-usage">
+    <div class="deva">चक्षुषो हि धर्मा एते ।</div>
+    <div class="usage-iast">cakṣuṣo hi dharmā ete.</div>
+    <div class="usage-meaning lang-en">These are indeed properties of the eye.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे खरोखर डोळ्याचेच धर्म आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चक्षुस्</span>
+    <span class="word-iast">cakṣus</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · genitive singular</span></div>
+  <div class="word-form">In this verse: चक्षुषः</div>
+  <p class="word-meaning lang-en">of the eye</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>डोळ्याचा</p>
+  <div class="word-usage">
+    <div class="deva">चक्षुषो धर्मो दृष्टिः ।</div>
+    <div class="usage-iast">cakṣuṣo dharmo dṛṣṭiḥ.</div>
+    <div class="usage-meaning lang-en">Seeing is the eye&#x27;s function.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दृष्टी हा डोळ्याचा धर्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बाधिर्यमूकत्वमुख</span>
+    <span class="word-iast">bādhiryamūkatvamukha</span>
+  </div>
+  <div><span class="word-grammar">compound adjective · masculine · nominative plural</span></div>
+  <div class="word-form">In this verse: बाधिर्यमूकत्वमुखाः</div>
+  <p class="word-meaning lang-en">deafness, dumbness and the like</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बहिरेपणा, मुकेपणा इत्यादी</p>
+  <div class="word-usage">
+    <div class="deva">बाधिर्यमुखा धर्मा इन्द्रियाणाम् ।</div>
+    <div class="usage-iast">bādhiryamukhā dharmā indriyāṇām.</div>
+    <div class="usage-meaning lang-en">Deafness and the like are properties of the senses.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बहिरेपणा इत्यादी इंद्रियांचे धर्म आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तथा</span>
+    <span class="word-iast">tathā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this verse: तथा</div>
+  <p class="word-meaning lang-en">so, likewise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तसेच</p>
+  <div class="word-usage">
+    <div class="deva">तथा श्रोत्रस्यापि धर्माः ।</div>
+    <div class="usage-iast">tathā śrotrasyāpi dharmāḥ.</div>
+    <div class="usage-meaning lang-en">So too are the ear&#x27;s properties.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तसेच कानाचेही धर्म आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: एव</div>
+  <p class="word-meaning lang-en">just, likewise (emphatic)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च; तसेच</p>
+  <div class="word-usage">
+    <div class="deva">तथैव मनसो धर्माः ।</div>
+    <div class="usage-iast">tathaiva manaso dharmāḥ.</div>
+    <div class="usage-meaning lang-en">Just so are the mind&#x27;s properties.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तसेच मनाचेही धर्म आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रोत्रादिधर्म</span>
+    <span class="word-iast">śrotrādidharma</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · nominative plural</span></div>
+  <div class="word-form">In this verse: श्रोत्रादिधर्माः</div>
+  <p class="word-meaning lang-en">properties of the ear and so forth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कान इत्यादींचे धर्म</p>
+  <div class="word-usage">
+    <div class="deva">श्रोत्रादिधर्मा नात्मनः ।</div>
+    <div class="usage-iast">śrotrādidharmā nātmanaḥ.</div>
+    <div class="usage-meaning lang-en">The ear&#x27;s etc. properties are not the Self&#x27;s.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कान इत्यादींचे धर्म आत्म्याचे नाहीत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable negative particle</span></div>
+  <div class="word-form">In this verse: न</div>
+  <p class="word-meaning lang-en">not, never</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही; कधीच नाही</p>
+  <div class="word-usage">
+    <div class="deva">आत्मनो न धर्मा एते ।</div>
+    <div class="usage-iast">ātmano na dharmā ete.</div>
+    <div class="usage-meaning lang-en">These are not properties of the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे आत्म्याचे धर्म नाहीत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तु</span>
+    <span class="word-iast">tu</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: तु</div>
+  <p class="word-meaning lang-en">but, however</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण; मात्र</p>
+  <div class="word-usage">
+    <div class="deva">वेत्तुस्तु न कश्चिद्धर्मः ।</div>
+    <div class="usage-iast">vettus tu na kaścid dharmaḥ.</div>
+    <div class="usage-meaning lang-en">But the Knower has no such property.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण ज्ञात्याला असा धर्म नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेत्तृ</span>
+    <span class="word-iast">vettṛ</span>
+  </div>
+  <div><span class="word-grammar">agent noun · masculine · genitive singular</span></div>
+  <div class="word-form">In this verse: वेत्तुः</div>
+  <p class="word-meaning lang-en">of the Knower</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञात्याचा</p>
+  <div class="word-usage">
+    <div class="deva">वेत्तुरात्मनो न दोषः ।</div>
+    <div class="usage-iast">vettur ātmano na doṣaḥ.</div>
+    <div class="usage-meaning lang-en">The Knower-Self has no defect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञाता आत्म्याला दोष नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · genitive singular</span></div>
+  <div class="word-form">In this verse: आत्मनः</div>
+  <p class="word-meaning lang-en">of the Ātman, the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्याचा</p>
+  <div class="word-usage">
+    <div class="deva">आत्मनो धर्मो नान्धत्वम् ।</div>
+    <div class="usage-iast">ātmano dharmo nāndhatvam.</div>
+    <div class="usage-meaning lang-en">Blindness is not a property of the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंधत्व हा आत्म्याचा धर्म नाही.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Every defect or excellence we ascribe to ourselves belongs to an instrument: the eye is blind or keen, the ear deaf. The Knower by whose light the instrument is known shares none of its conditions — as the seer of a broken mirror is not himself broken.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आपण स्वतःला लावतो तो प्रत्येक दोष वा उत्कर्ष एखाद्या साधनाचाच असतो: डोळा अंध वा तीक्ष्ण असतो, कान बहिरा असतो. ज्या ज्ञात्याच्या प्रकाशाने साधन कळते, त्याला साधनाची कोणतीही अवस्था लागत नाही — फुटलेल्या आरशाला पाहणारा स्वतः फुटलेला नसतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>नन्वहंप्रतीतिविषयस्यैवात्मत्वादहमन्धोऽहं बधिरोऽहं मूकोऽहमुच्छ्वसिमि क्षुत्पिपासापीडितोऽस्म्यहं करोमि सुखी दुःखीत्यादिबहुतरधर्मसंबन्धादसङ्गत्वमनुपपन्नमात्मन इति चेत्, तेषां सर्वेषां धर्माणां तत्तदुपाधिगतत्वादात्मनः कोऽपि धर्मः सांसारिको नास्तीति वक्तुमुपाधिधर्मान् विभजते । अन्धत्वेत्यादिना ।</p><p>आदौ बहिरिन्द्रियधर्मानाह । चक्षुषः सौगुण्यवशात् पटुत्वं, वैगुण्यवशादन्धत्वं मन्दत्वम् । एवं श्रोत्रवैगुण्याद् बाधिर्यं मन्दत्वं, तत्सौगुण्यात् पटुत्वम् । वागिन्द्रियवैगुण्ये मूकत्वं, तत्सौगुण्ये पटुत्वम् । एवं त्वग्घ्राणरसनरूपेषु ज्ञानेन्द्रियेषु पाणिपादादिषु कर्मेन्द्रियेषु च वेदितव्यम् । एतत् सर्वं नात्मनः । तत्र हेतुमाह वेत्तुरिति । चक्षुरादौ मन्दत्वपटुत्वादिकं वर्तमानं साक्षिणात्मना वेद्यत इति न वेद्यस्य वेत्तृधर्मत्वं सम्भवतीति भावः । तुर्वधारणे नैवेत्यर्थः ॥१०३॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>But if it be objected: because the Self is precisely the object of the cognition &#x27;I&#x27;, from connection with very many properties such as &#x27;I am blind, I am deaf, I am dumb, I breathe, I am afflicted by hunger and thirst, I act, I am happy, I am sorrowful&#x27;, unattachedness of the Self is impossible — to say that because all those properties belong to the respective adjuncts the Self has no saṃsāric property at all, he divides the adjunct-properties, beginning &#x27;blindness&#x27;.</p><p>First he states properties of the outer senses. &#x27;Of the eye&#x27;, by force of good quality, sharpness; by force of bad quality, blindness and dullness. Likewise by bad quality of ear, deafness and dullness; by its good quality, sharpness. In bad quality of the speech-sense, dumbness; in its good quality, sharpness. Likewise it is to be known in the senses of knowledge in the form of skin, smell and taste, and in the senses of action, hand, foot and the rest. All this is &#x27;not of the Self&#x27;. He states the reason there by &#x27;of the knower&#x27;: dullness, sharpness and the like present in eye and the rest are known by the Self as witness, so the known cannot be a property of the knower — this is the purport. &#x27;Tu&#x27; is for restriction, meaning &#x27;not at all&#x27;.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पण अहंप्रतीतिविषयच आत्मा असल्यामुळे &#x27;अहमन्धः अहं बधिरः अहं मूकः अहमुच्छ्वसिमि क्षुत्पिपासापीडितोऽस्मि अहं करोमि सुखी दुःखी&#x27; इत्यादी बहुतरधर्मसंबंधामुळे आत्म्याचे असंगत्व अनुपपन्न आहे असे म्हटल्यास, ते सर्व धर्म तत्तदुपाधिगत असल्यामुळे आत्म्याचा कोणताही सांसारिक धर्म नाही हे सांगण्यासाठी उपाधिधर्मांचे विभाजन &#x27;अन्धत्व&#x27; इत्यादीने करतात.</p><p>आधी बहिरिन्द्रियधर्म सांगतात. &#x27;चक्षुषः&#x27; सौगुण्यवशात् पटुत्व, वैगुण्यवशात् अन्धत्व व मन्दत्व. अशा प्रकारे श्रोत्रवैगुण्याने बाधिर्य व मन्दत्व, त्याच्या सौगुण्याने पटुत्व. वागिन्द्रियवैगुण्यात मूकत्व, त्याच्या सौगुण्यात पटुत्व. अशा प्रकारे त्वग्घ्राणरसनरूप ज्ञानेन्द्रियांत व पाणिपादादी कर्मेन्द्रियांत जाणावे. हे सर्व &#x27;नात्मनः&#x27;. तेथे हेतू &#x27;वेत्तुः&#x27; याने सांगतात: चक्षुरादींत वर्तमान मन्दत्वपटुत्वादी साक्षी आत्म्याने वेद्य होतात म्हणून वेद्याचे वेत्तृधर्मत्व संभवत नाही, असा भाव आहे. &#x27;तुः&#x27; अवधारणार्थक, नैव असा अर्थ आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda reading bādhiryamūkatvamukhāḥ (बाधिर्यमूकत्वमुखाः) retained from mula-base; ambuda OCR&#x27;s truncated वामित्वमुखा- is a misreading, and its &#x27;car&#x27; for &#x27;ear&#x27; is corrected. Pāda counts 11, 12, 11, 12.</div>
+
+<div class="pagenav"><a href="verse-100.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 100</div></a><a class="next" href="verse-102.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 102</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

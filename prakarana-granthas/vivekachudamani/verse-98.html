@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vivekacūḍāmaṇi 98 — Ādi Śaṅkarācārya: “स्वप्नो भवत्यस्य विभक्त्यवस्था” — English and Marathi translation, word-by-word analysis and commentary. Ādi Śaṅkarācārya Study.">
+<title>Vivekacūḍāmaṇi 98 — Ādi Śaṅkarācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Ādi Śaṅkarācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Śaṅkara</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vivekacūḍāmaṇi</a><span>&rsaquo;</span>
+  <span class="here">Verse 98</span>
+</div>
+<h1>Verse 98</h1>
+<p class="meta">Vivekacūḍāmaṇi &middot; <span class="deva">विवेकचूडामणिः</span></p>
+<div class="speaker"><span class="deva">गुरुः</span> &middot; Guru</div><div class="speaker">&rarr; <span class="deva">शिष्यः</span> &middot; Disciple</div><div class="metre">Chandas &middot; <span class="deva">Upajāti (11 × 4)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">स्वप्नो भवत्यस्य विभक्त्यवस्था<br>स्वमात्रशेषेण विभाति यत्र ।<br>स्वप्ने तु बुद्धिः स्वयमेव जाग्र-<br>त्कालीननानाविधवासनाभिः ॥</div>
+  <div class="verse-iast">svapno bhavaty asya vibhaktyavasthā<br>svamātraśeṣeṇa vibhāti yatra /<br>svapne tu buddhiḥ svayam eva jāgrat-<br>kālīnanānāvidhavāsanābhiḥ //</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">स्वप्नः भवति अस्य विभक्त्यवस्था ।<br>स्वमात्रशेषेण विभाति यत्र ।<br>स्वप्ने तु बुद्धिः स्वयम् एव जाग्रत्कालीननानाविधवासनाभिः ॥</div><div class="vig-iast">svapnaḥ bhavati asya vibhaktyavasthā /<br>svamātraśeṣeṇa vibhāti yatra /<br>svapne tu buddhiḥ svayam eva jāgratkālīnanānāvidhavāsanābhiḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f;&#x0903; &middot; anvaya (prose order)</div><div class="deva">स्वप्नः अस्य विभक्त्यवस्था भवति यत्र स्वमात्रशेषेण विभाति । स्वप्ने तु बुद्धिः स्वयम् एव जाग्रत्कालीननानाविधवासनाभिः ॥</div><div class="vig-iast">svapnaḥ asya vibhaktyavasthā bhavati yatra svamātraśeṣeṇa vibhāti | svapne tu buddhiḥ svayam eva jāgratkālīnanānāvidhavāsanābhiḥ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Dream is a state of the soul distinct from the waking state, where it shines by itself. In dreams buddhi, by itself, owing to various latent impressions of the waking state —</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्वप्न ही याची जाग्रतीहून वेगळी अवस्था आहे, जिथे तो केवळ स्वतःच्याच रूपाने प्रकाशतो; स्वप्नात बुद्धी स्वतःच जाग्रत्कालीन विविध वासनांमुळे —</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वप्न</span>
+    <span class="word-iast">svapna</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular</span></div>
+  <div class="word-form">In this verse: स्वप्नः</div>
+  <p class="word-meaning lang-en">dream, the dream state</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्न</p>
+  <div class="word-usage">
+    <div class="deva">स्वप्नो विभक्त्यवस्था ।</div>
+    <div class="usage-iast">svapno vibhaktyavasthā.</div>
+    <div class="usage-meaning lang-en">Dream is a distinct state.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्न ही वेगळी अवस्था आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भू</span>
+    <span class="word-iast">bhū</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present</span></div>
+  <div class="word-form">In this verse: भवति</div>
+  <p class="word-meaning lang-en">is, becomes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहे; होते</p>
+  <div class="word-usage">
+    <div class="deva">स्वप्नोऽवस्था भवति ।</div>
+    <div class="usage-iast">svapno&#x27;vasthā bhavati.</div>
+    <div class="usage-meaning lang-en">Dream is a state.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्न अवस्था आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">pronoun · masculine · genitive singular</span></div>
+  <div class="word-form">In this verse: अस्य</div>
+  <p class="word-meaning lang-en">of this (soul/subtle body)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>याची</p>
+  <div class="word-usage">
+    <div class="deva">अस्यावस्था स्वप्नः ।</div>
+    <div class="usage-iast">asyāvasthā svapnaḥ.</div>
+    <div class="usage-meaning lang-en">Its state is dream.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>याची अवस्था स्वप्न आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विभक्त्यवस्था</span>
+    <span class="word-iast">vibhaktyavasthā</span>
+  </div>
+  <div><span class="word-grammar">compound noun · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: विभक्त्यवस्था</div>
+  <p class="word-meaning lang-en">a distinct/separate state</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेगळी अवस्था</p>
+  <div class="word-usage">
+    <div class="deva">विभक्त्यवस्था स्वप्नो जागरात् ।</div>
+    <div class="usage-iast">vibhaktyavasthā svapno jāgarāt.</div>
+    <div class="usage-meaning lang-en">Dream is a state distinct from waking.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्न जाग्रतीहून वेगळी अवस्था आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वमात्रशेष</span>
+    <span class="word-iast">svamātraśeṣa</span>
+  </div>
+  <div><span class="word-grammar">compound noun · masculine · instrumental singular</span></div>
+  <div class="word-form">In this verse: स्वमात्रशेषेण</div>
+  <p class="word-meaning lang-en">with itself alone remaining, by itself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ स्वतःच उरल्याने</p>
+  <div class="word-usage">
+    <div class="deva">स्वमात्रशेषेण विभात्यात्मा ।</div>
+    <div class="usage-iast">svamātraśeṣeṇa vibhāty ātmā.</div>
+    <div class="usage-meaning lang-en">The Self shines with itself alone remaining.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा केवळ स्वतःच उरून प्रकाशतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विभा</span>
+    <span class="word-iast">vibhā</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present</span></div>
+  <div class="word-form">In this verse: विभाति</div>
+  <p class="word-meaning lang-en">shines, manifests</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकाशतो</p>
+  <div class="word-usage">
+    <div class="deva">स्वप्ने आत्मा विभाति ।</div>
+    <div class="usage-iast">svapne ātmā vibhāti.</div>
+    <div class="usage-meaning lang-en">In dream the Self shines.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्नात आत्मा प्रकाशतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्र</span>
+    <span class="word-iast">yatra</span>
+  </div>
+  <div><span class="word-grammar">indeclinable relative adverb</span></div>
+  <div class="word-form">In this verse: यत्र</div>
+  <p class="word-meaning lang-en">where, in which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जिथे</p>
+  <div class="word-usage">
+    <div class="deva">यत्र स्वप्नस्तत्र बुद्धिः ।</div>
+    <div class="usage-iast">yatra svapnas tatra buddhiḥ.</div>
+    <div class="usage-meaning lang-en">Where there is dream, there is buddhi.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जिथे स्वप्न तिथे बुद्धी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वप्न</span>
+    <span class="word-iast">svapna</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · locative singular</span></div>
+  <div class="word-form">In this verse: स्वप्ने</div>
+  <p class="word-meaning lang-en">in dream</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्नात</p>
+  <div class="word-usage">
+    <div class="deva">स्वप्ने बुद्धी राजते ।</div>
+    <div class="usage-iast">svapne buddhī rājate.</div>
+    <div class="usage-meaning lang-en">In dream buddhi shines forth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्नात बुद्धी प्रकट होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तु</span>
+    <span class="word-iast">tu</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: तु</div>
+  <p class="word-meaning lang-en">but, as for</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तर; मात्र</p>
+  <div class="word-usage">
+    <div class="deva">स्वप्ने तु बुद्धिः ।</div>
+    <div class="usage-iast">svapne tu buddhiḥ.</div>
+    <div class="usage-meaning lang-en">In dream, however, buddhi.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्नात तर बुद्धी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धि</span>
+    <span class="word-iast">buddhi</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative singular</span></div>
+  <div class="word-form">In this verse: बुद्धिः</div>
+  <p class="word-meaning lang-en">buddhi, the inner organ</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धिः स्वयमेव राजते ।</div>
+    <div class="usage-iast">buddhiḥ svayam eva rājate.</div>
+    <div class="usage-meaning lang-en">Buddhi shines forth by itself.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी स्वतःच प्रकट होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वयम्</span>
+    <span class="word-iast">svayam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable pronoun/adverb</span></div>
+  <div class="word-form">In this verse: स्वयम्</div>
+  <p class="word-meaning lang-en">by itself, independently</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःच</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धिः स्वयमेव कर्त्री ।</div>
+    <div class="usage-iast">buddhiḥ svayam eva kartrī.</div>
+    <div class="usage-meaning lang-en">Buddhi itself is the agent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी स्वतःच कर्ती होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable emphatic particle</span></div>
+  <div class="word-form">In this verse: एव</div>
+  <p class="word-meaning lang-en">indeed, itself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च</p>
+  <div class="word-usage">
+    <div class="deva">स्वयमेव विभाति ।</div>
+    <div class="usage-iast">svayam eva vibhāti.</div>
+    <div class="usage-meaning lang-en">It shines by itself alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते स्वतःच प्रकाशते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जाग्रत्कालीननानाविधवासना</span>
+    <span class="word-iast">jāgratkālīnanānāvidhavāsanā</span>
+  </div>
+  <div><span class="word-grammar">compound noun · feminine · instrumental plural</span></div>
+  <div class="word-form">In this verse: जाग्रत्कालीननानाविधवासनाभिः</div>
+  <p class="word-meaning lang-en">owing to various latent impressions of the waking state</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाग्रत्कालीन विविध वासनांमुळे</p>
+  <div class="word-usage">
+    <div class="deva">जाग्रत्कालीननानाविधवासनाभिः स्वप्नः ।</div>
+    <div class="usage-iast">jāgratkālīnanānāvidhavāsanābhiḥ svapnaḥ.</div>
+    <div class="usage-meaning lang-en">Dream is from waking-state impressions.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाग्रतीच्या वासनांमुळे स्वप्न पडते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>In dream the outer world withdraws and the soul shines by itself, while buddhi stages a world from waking impressions. Dream thus reveals both the Self&#x27;s self-luminosity and the mind&#x27;s power to project.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्वप्नात बाह्य जग मागे हटते व आत्मा स्वतःच प्रकाशतो, तर बुद्धी जाग्रतीच्या वासनांतून जग उभे करते. म्हणून स्वप्न आत्म्याची स्वयंप्रकाशता व मनाची प्रक्षेपणशक्ती दोन्ही दाखवते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Candrasekhara Bhāratī&#x27;s Vyākhyā (Śṛṅgeri)</div><div class="trans-label">Sanskrit</div><div class="deva" style="font-size:1.08rem;line-height:2"><p>अस्य सूक्ष्मशरीरस्यासाधारणीमवस्थामाह । स्वप्न इति ।</p><p>अस्य सूक्ष्मशरीरस्य विभक्त्यवस्था भेदकावस्था स्वप्नो भवति । जागरस्य स्थूलसाधारणत्वात् सुषुप्तावस्यैव लीनत्वात् स्वप्न एव सूक्ष्मस्य प्राधान्यमिति भावः । तत्र हेतुं संगृह्णाति स्वमात्रेत्यादिना । स्वमेव स्वमात्रं तस्य शेषोऽवशिष्टत्वमभिमन्यमानेन स्वेनैव केवलमित्यर्थः । तदा स्थूलदेहेऽभिमानाभावात् सूक्ष्मदेहस्यैकस्यैव विशेषतोऽभिमन्यमानत्वमिति । यत्र स्वप्ने स्वमात्रपरिशेषेण स्थूलाभिमानं परित्यज्य सूक्ष्मशरीरमात्रविषयकेणाभिमानेन विभाति प्रकाशत आत्मेति शेषः । संगृहीतमर्थं स्वमात्रशेषत्वं विवृणोति स्वप्ने त्वित्यादिना । स्वप्ने तु स्वप्नावस्थायां बुद्धिरन्तःकरणं स्वयमेव कारकान्तरनिरपेक्षं जाग्रत्कालीननानाविधवासनाभिर्जाग्रदवस्थायां जातैर्बहुविधैः संस्कारैः कर्त्रादिभावं कर्तृत्वं कर्मत्वं क्रियात्वं करणत्वमधिकरणत्वं सकलक्रियाकारकभावमिति यावत् प्रतिपद्य प्राप्य राजते प्रकाशते । ननु जडस्यान्तःकरणस्य कथमीदृशी शक्तिः? शरीरान्तर्गतनाडीषु हिताभिधानासु यदा मनः संचरति तदा स्वप्न इति श्रुत्या प्रतीतेस्तत्र प्रकाशस्य दूरापास्तत्वादिति चेत्तत्राह यत्र स्वयंज्योतिरयं परात्मेति । &#x27;न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः । तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति&#x27; &#x27;यदादित्यगतं तेजो जगद् भासयतेऽखिलम् । यच्चन्द्रमसि यच्चाग्नौ तत्तेजो विद्धि मामकम्&#x27; इति श्रुतिस्मृतिभ्यां जेगीयमानमहिम्नः पराप्रकाश्यस्य ज्योतीरूपस्य चैतन्यज्योतिषः परमात्मनः संबन्धादन्तःकरणस्येयं शक्तिः जाग्रत्कालिकवासनासहकृतस्य ।</p><p>ननु &#x27;सत्यं ज्ञानम्&#x27; &#x27;विज्ञानमानन्दं ब्रह्म&#x27; &#x27;अयमात्मा ब्रह्म सर्वानुभूः&#x27; &#x27;प्रज्ञानं ब्रह्म&#x27; &#x27;कृत्स्नः प्रज्ञानघन एव&#x27; इत्यादिश्रुतिभ्य आत्मनः सार्वदिकचैतन्यज्योतीरूपत्वेन स्वयंज्योतिष्ट्वस्य सर्वदा सत्त्वेन किं विशेषतो यत्र स्वयंज्योतिरयं परात्मेति स्वप्न एव तदुच्यत इति । शृणु तत्र कारणम् । बृहदारण्यकगतज्योतिर्ब्राह्मणस्यामूलचूडं परिशीलनेनैतत् स्पष्टं सुज्ञानम् । तत्र हि &#x27;किञ्ज्योतिरयं पुरुषः&#x27; इति जनकेन पृष्टो भगवान् याज्ञवल्क्य आदौ सर्वलोकप्रसिद्धं सूर्यं, तस्मिन्नस्तमिते चन्द्रमसं, तस्मिन्नस्तं यातेऽग्निं, तस्मिन् शान्ते वाचं, शान्तायां च तस्यामात्मानं ज्योतिरुवाच, &#x27;शान्तायां वाचि किञ्ज्योतिरेवायं पुरुष इत्यात्मैवास्य ज्योतिर्भवतीत्यात्मनैवायं ज्योतिषास्ते पल्ययते कर्म कुरुते विपल्येति&#x27; इत्यन्तेन । यद्यपीदं ज्योतिष्ट्वं सदातनं, तथापि जाग्रति करणाद्यनुग्राहकाणामितरेषामादित्यादीनां बाह्यानां ज्योतिषां सत्त्वदशायामान्तरबाह्यकरणसंघातव्यवहारस्य संकुलतायां च न विविक्तं दर्शयितुं शक्यते । सुषुप्तौ विविक्तत्वेऽपि प्रकाश्यवस्तुनोऽभावात् तदा सर्वस्य दृश्यस्य लीनत्वात् । यदप्यस्त्यज्ञानं तथापि तदभावरूपत्वेन विवादास्पदमतो जाग्रत्काल इव यत्र व्यवहारः सर्वो वर्ततेऽपितु स्वप्ने बाह्यज्योतींषि न सन्ति स्थूलशरीरं नास्ति बाह्यकरणानां चोपरतव्यापारत्वं तदा मन एकमेवात्मज्योतिःप्रतिफलनमहिम्ना जाग्रद्वासनाविशिष्टं सर्वाकारतां भजत इति विविक्ते तस्मिन् काले स्वयंज्योतिष्ट्वमुपदिश्यमानं सुग्रहं भवतीत्यभिप्रायेण &#x27;अत्रायं पुरुषः स्वयंज्योतिः&#x27; इत्युक्तिः । यथा सर्वदापि सजातीयविजातीयस्वगतभेदरहिताबाधितब्रह्मरूपेण जगतः सत्त्वेऽपि सृष्टेः प्राक् &#x27;सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम्&#x27; इति श्रोतृबुद्ध्यारोहाय छान्दोग्य उपदिष्टं तद्वत् स्वप्ने मनसो जाग्रत्संस्कारयुक्तस्यापि जडस्य परप्रकाश्यत्वनियमाच्चैतन्यज्योतिःस्वरूपपरमात्मप्रतिफलनवशादेव सूर्यचन्द्रादिप्रकाशकरूपेण घटपटादिप्रकाश्यरूपेण परिणममानत्वयोग्यता । अत एवान्धादयोऽपि स्वप्ने पदार्थान् पश्यन्ति । तेषां जागरे चक्षुरभावात् कथं दर्शनम्? मन एव चक्षूरूपेणात्मशक्त्या परिणमत इत्येव वक्तव्यम् । एवं चक्षुरादित्यादिज्योतिरभावदशायां प्रतिभासमानसकलपदार्थभासकत्वमात्मन एवेति श्रोतृबुद्धौ स्फुटमारोहयितुं शक्यत्वाद् यत्र स्वयंज्योतिरयं परात्मेति श्रुत्यनुसारेणोक्तं मूले ॥१००॥</p></div><div class="lang-en"><div class="trans-label">English</div><p>He states the peculiar state of this subtle body, beginning &#x27;dream&#x27;.</p><p>&#x27;Of this&#x27; subtle body, &#x27;the distinct state&#x27;, the distinguishing state, &#x27;is dream&#x27;. Because waking is common to the gross and in deep sleep this itself is merged, dream alone is the prominence of the subtle — this is the purport. He gathers the reason there by &#x27;by itself alone remaining&#x27; and the rest. &#x27;Itself alone&#x27; is just itself; &#x27;remaining&#x27; of that is residuality, by the self alone as identified — this is the meaning. Then, because there is no identification in the gross body, the subtle body alone is specially identified. &#x27;Where&#x27;, in dream, &#x27;by itself alone remaining&#x27;, abandoning identification with the gross, by identification having the subtle body alone as object, &#x27;it shines&#x27;, is manifest — the Self, this is to be supplied. He explains the gathered meaning, being itself alone remaining, beginning &#x27;but in dream&#x27;. &#x27;But in dream&#x27;, in the dream state, &#x27;intellect&#x27;, the inner organ, &#x27;by itself&#x27;, independent of another factor, &#x27;by the manifold impressions of waking time&#x27;, by the manifold dispositions produced in the waking state, &#x27;having attained the state of agent and the rest&#x27; — agency, objecthood, actionhood, instrumenthood, locushood, that is, the state of all factors of action — &#x27;having attained&#x27;, having reached, &#x27;shines&#x27;, is manifest. But how can the insentient inner organ have such power? When mind moves in the channels within the body called hitā, then there is dream, as known from śruti, and manifestation there is far removed — if so, to that he says &#x27;where this supreme Self is self-luminous&#x27;. By connection with the supreme Self, whose greatness is sung in śruti and smṛti — &#x27;There the sun does not shine, nor moon and stars, these lightnings do not shine, whence this fire? All shines after Him shining; by His light all this shines&#x27;, &#x27;Know that light which is in the sun and illumines the whole world, and which is in the moon and in fire, to be Mine&#x27; — unilluminable by another, of the nature of light, the light of consciousness, this power belongs to the inner organ assisted by impressions of waking time.</p><p>But from śrutis such as &#x27;Truth, knowledge&#x27;, &#x27;Consciousness, bliss is Brahman&#x27;, &#x27;This Self is Brahman, experiencing all&#x27;, &#x27;Consciousness is Brahman&#x27;, &#x27;Wholly just a mass of consciousness&#x27;, because the Self is always of the nature of the light of consciousness and self-luminosity always exists, why is it stated specially in dream alone, &#x27;where this supreme Self is self-luminous&#x27;? Hear the reason there. By study from root to crest of the Light Brāhmaṇa in the Bṛhadāraṇyaka this is clear and easily known. There, asked by Janaka &#x27;What light has this person?&#x27;, the venerable Yājñavalkya first said the sun well known to all the world; when it had set, the moon; when it had gone to setting, fire; when it was quenched, speech; and when it was quenched, the Self as light, ending with &#x27;When speech is quenched, what light indeed has this person? The Self itself is his light; by the Self itself as light he sits, moves about, does work and returns.&#x27; Although this luminosity is everlasting, still in waking, in the condition of existence of other outer lights, sun and the rest, favouring the senses and the rest, and in the crowdedness of the activity of the aggregate of inner and outer instruments, it cannot be shown distinct. In deep sleep, though distinct, because there is no object to be illumined, since then all the seen is merged — and though ignorance exists, still, as it is of the nature of absence, it is a matter of dispute — therefore where all activity proceeds as in waking time, but in dream outer lights do not exist, the gross body does not exist and the outer instruments have ceased operation, then mind alone, by the greatness of reflection of the Self-light, endowed with waking impressions, assumes all forms; so at that distinct time self-luminosity, when taught, becomes easily grasped: with this intention is the saying &#x27;Here this person is self-luminous&#x27;. As, although the world always exists in the form of unsublated Brahman free of homogeneous, heterogeneous and internal difference, still before creation &#x27;Being alone, dear one, this was in the beginning, one only without a second&#x27; is taught in the Chāndogya for ascent into the hearer&#x27;s understanding, so in dream mind too, though endowed with waking dispositions and insentient, because of the rule that it is illumined by another, only by force of reflection of the supreme Self whose nature is the light of consciousness has fitness to be transformed in the form of illuminators such as sun and moon and in the form of the illumined such as pot and cloth. Hence even the blind and the rest see objects in dream. Since in waking they have no eye, how is seeing? It must be said that mind alone is transformed in the form of eye by the power of the Self. Thus, because it can be made to ascend clearly into the hearer&#x27;s understanding that in the condition of absence of lights such as eye and sun, illuminating all appearing objects belongs to the Self alone, &#x27;where this supreme Self is self-luminous&#x27; is said in the root text in accordance with śruti.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>या सूक्ष्मशरीराची असाधारण अवस्था &#x27;स्वप्नः&#x27; इत्यादीने सांगतात.</p><p>&#x27;अस्य&#x27; सूक्ष्मशरीराची &#x27;विभक्त्यवस्था&#x27; भेदकावस्था &#x27;स्वप्नो भवति&#x27;. जागर स्थूलसाधारण असल्यामुळे व सुषुप्तीत हेच लीन असल्यामुळे स्वप्नच सूक्ष्माचे प्राधान्य आहे, असा भाव आहे. तेथे हेतू &#x27;स्वमात्र&#x27; इत्यादीने संगृहीत करतात. &#x27;स्वमेव स्वमात्रम्&#x27;, त्याचा &#x27;शेषः&#x27; अवशिष्टत्व, अभिमन्यमान स्वानेच केवल, असा अर्थ आहे. तेव्हा स्थूलदेहात अभिमान नसल्यामुळे सूक्ष्मदेहाचेच विशेषतः अभिमन्यमानत्व आहे. &#x27;यत्र&#x27; स्वप्नात &#x27;स्वमात्रपरिशेषेण&#x27; स्थूलाभिमान परित्यागून सूक्ष्मशरीरमात्रविषयक अभिमानाने &#x27;विभाति&#x27; प्रकाशते, आत्मा असा शेष आहे. संगृहीत अर्थ, स्वमात्रशेषत्व, &#x27;स्वप्ने तु&#x27; इत्यादीने विवृत करतात. &#x27;स्वप्ने तु&#x27; स्वप्नावस्थेत &#x27;बुद्धिः&#x27; अन्तःकरण &#x27;स्वयमेव&#x27; कारकान्तरनिरपेक्ष &#x27;जाग्रत्कालीननानाविधवासनाभिः&#x27; जाग्रदवस्थेत जात बहुविध संस्कारांनी &#x27;कर्त्रादिभावं&#x27; कर्तृत्व, कर्मत्व, क्रियात्व, करणत्व, अधिकरणत्व, अर्थात सकलक्रियाकारकभाव, &#x27;प्रतिपद्य&#x27; प्राप्त करून &#x27;राजते&#x27; प्रकाशते. पण जड अन्तःकरणाची अशी शक्ती कशी? शरीरान्तर्गत हिताभिधान नाड्यांत जेव्हा मन संचरते तेव्हा स्वप्न, असे श्रुतीने प्रतीत असल्यामुळे तेथे प्रकाश दूरापास्त आहे असे म्हटल्यास त्यावर &#x27;यत्र स्वयंज्योतिरयं परात्मा&#x27; सांगतात. &#x27;न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः । तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति&#x27; &#x27;यदादित्यगतं तेजो जगद् भासयतेऽखिलम् । यच्चन्द्रमसि यच्चाग्नौ तत्तेजो विद्धि मामकम्&#x27; या श्रुतिस्मृतींनी जेगीयमानमहिमा, पराप्रकाश्य, ज्योतीरूप चैतन्यज्योती परमात्म्याच्या संबंधामुळे अन्तःकरणाची ही शक्ती आहे, जाग्रत्कालिकवासनासहकृत त्याची.</p><p>पण &#x27;सत्यं ज्ञानम्&#x27; &#x27;विज्ञानमानन्दं ब्रह्म&#x27; &#x27;अयमात्मा ब्रह्म सर्वानुभूः&#x27; &#x27;प्रज्ञानं ब्रह्म&#x27; &#x27;कृत्स्नः प्रज्ञानघन एव&#x27; इत्यादी श्रुतींमुळे आत्म्याचे सार्वदिक चैतन्यज्योतीरूपत्वाने स्वयंज्योतिष्ट्व सर्वदा असल्यामुळे विशेषतः &#x27;यत्र स्वयंज्योतिरयं परात्मा&#x27; असे स्वप्नातच का सांगितले? तेथे कारण ऐक. बृहदारण्यकगत ज्योतिर्ब्राह्मणाच्या आमूलचूड परिशीलनाने हे स्पष्ट सुज्ञान आहे. तेथे &#x27;किञ्ज्योतिरयं पुरुषः&#x27; असे जनकाने विचारल्यावर भगवान् याज्ञवल्क्यांनी आधी सर्वलोकप्रसिद्ध सूर्य, तो अस्तमित झाल्यावर चंद्रमा, तो अस्ताला गेल्यावर अग्नी, तो शान्त झाल्यावर वाक्, ती शान्त झाल्यावर आत्म्याला ज्योती सांगितले, &#x27;शान्तायां वाचि किञ्ज्योतिरेवायं पुरुष इत्यात्मैवास्य ज्योतिर्भवतीत्यात्मनैवायं ज्योतिषास्ते पल्ययते कर्म कुरुते विपल्येति&#x27; येथपर्यंत. जरी हे ज्योतिष्ट्व सदातन आहे तरी जाग्रतीत करणाद्यनुग्राहक इतर आदित्यादी बाह्य ज्योतींच्या सत्त्वदशेत व आन्तरबाह्यकरणसंघातव्यवहाराच्या संकुलतेत विविक्त दाखवता येत नाही. सुषुप्तीत विविक्त असले तरी प्रकाश्यवस्तूचा अभाव असल्यामुळे, तेव्हा सर्व दृश्य लीन असल्यामुळे — अज्ञान असले तरी ते अभावरूप असल्यामुळे विवादास्पद आहे — म्हणून जेथे जाग्रत्कालाप्रमाणे सर्व व्यवहार वर्ततो पण स्वप्नात बाह्यज्योती नाहीत, स्थूलशरीर नाही व बाह्यकरणांचा व्यापार उपरत आहे, तेव्हा मनच एकटे आत्मज्योतिःप्रतिफलनमहिम्याने जाग्रद्वासनाविशिष्ट सर्वाकारता भजते, म्हणून विविक्त त्या काळी उपदिश्यमान स्वयंज्योतिष्ट्व सुग्रह होते या अभिप्रायाने &#x27;अत्रायं पुरुषः स्वयंज्योतिः&#x27; ही उक्ती आहे. जसे सर्वदाही सजातीयविजातीयस्वगतभेदरहित अबाधित ब्रह्मरूपाने जगत् असले तरी सृष्टीपूर्वी &#x27;सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम्&#x27; असे श्रोतृबुद्ध्यारोहासाठी छान्दोग्यात उपदिष्ट आहे तसे स्वप्नात मन जाग्रत्संस्कारयुक्त असले तरी जड असल्यामुळे परप्रकाश्यत्वनियमाने चैतन्यज्योतिःस्वरूप परमात्मप्रतिफलनवशानेच सूर्यचन्द्रादी प्रकाशकरूपाने व घटपटादी प्रकाश्यरूपाने परिणममानत्वयोग्यता आहे. म्हणूनच अंधादीही स्वप्नात पदार्थ पाहतात. जागरात त्यांना चक्षू नसल्यामुळे दर्शन कसे? मनच चक्षूरूपाने आत्मशक्तीने परिणत होते असेच म्हणावे लागते. अशा प्रकारे चक्षुरादित्यादी ज्योतींच्या अभावदशेत प्रतिभासमान सकलपदार्थभासकत्व आत्म्याचेच आहे हे श्रोतृबुद्धीत स्फुट आरोहवता येत असल्यामुळे &#x27;यत्र स्वयंज्योतिरयं परात्मा&#x27; असे श्रुत्यनुसार मूळात सांगितले आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Textual note</span><span class="bl-mr lang-mr">पाठ-टीप</span></h2>
+<div class="recnote">Madhavananda translates 98–99 together; the sentence begun here (buddhiḥ … vāsanābhiḥ) completes in v.99 (kartrādibhāvaṃ pratipadya rājate), and the translation is split accordingly. Vyākhyā recovery: Sringeri 100 = Madhavananda 98 + first half of 99 (कर्त्रादिभावं...परात्मा); gloss assigned to 98, second half glossed at Sringeri 101 under v.99.; OCR चचस्पिदमतः read विवादास्पदमतः (uncertain, flagged).</div>
+
+<div class="pagenav"><a href="verse-97.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 97</div></a><a class="next" href="verse-99.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 99</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीशङ्करार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ādi Śaṅkarācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आदि शंकराचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shankara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
